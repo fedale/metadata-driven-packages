@@ -5,7 +5,7 @@
     "license": "MIT",
     "require": {
         "php": ">=8.4",
-        "fedale/metadata-driven-package-format": "^2.1",
+        "fedale/metadata-driven-package-format": "^2.10.1",
         "league/commonmark": "^2.7",
         "symfony/console": "^8.0",
         "symfony/http-client": "^8.0",

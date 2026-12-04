@@ -1,0 +1,12 @@
+format: metadata-driven/v2
+kind: Role
+id: fedale.role.registrar
+spec:
+  name: ROLE_REGISTRAR
+  label: Registrar
+  description: 'Registers users and keeps their profiles, phones and qualifications.'
+  records:
+    - { object: fedale.account, actions: [read, create, update] }
+    - { object: fedale.profile, actions: [read, create, update] }
+    - { object: fedale.phone, actions: [read, create, update, delete] }
+    - { object: fedale.qualification, actions: [read, create, update, delete] }
