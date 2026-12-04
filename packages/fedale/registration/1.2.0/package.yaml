@@ -1,0 +1,17 @@
+format: metadata-driven/v2
+kind: Package
+id: fedale/registration
+spec:
+  version: 1.2.0
+  label: Registration
+  description: 'User accounts with their profile, phones and qualifications, the form to sign up, a registrar role and a Registration section of the home page, on top of the Italian regions, provinces and municipalities of fedale/geo-italy.'
+  license: MIT
+  requires:
+    format: metadata-driven/v2
+    fedale/geo-italy: ^1.0
+  resources:
+    - 'objects/*.yaml'
+    - 'forms/*.yaml'
+    - 'roles/*.yaml'
+    - 'navigation/*.yaml'
+    - 'translations/*.yaml'
