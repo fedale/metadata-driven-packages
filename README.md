@@ -82,9 +82,11 @@ The pull request must come from an owner of the vendor, and may only add version
   manifest's `id` and `version`.
 - **The number fits the changes** against the highest version listed, with the rules
   metadata-driven applies when it upgrades: a **patch** changes labels, layouts, forms and
-  translations only; a **minor** may also add objects and fields and change their settings,
-  conditions, search and unique sets; removing or renaming anything, or carrying migration
-  steps, needs a **major**. Seed records are not compared.
+  translations only (a workflow's description, a role's label and description, the navigation
+  too); a **minor** may also add items and change their settings, conditions, a field's
+  restriction (added, lifted or changed), search, unique sets, a workflow's definition and a
+  role's rights (its restricted fields included); removing or renaming anything, or carrying
+  migration steps, needs a **major**. Seed records are not compared.
 - **The package is valid**: every document against its schema, ids, references, seeds and
   files, as metadata-driven checks them.
 - **The packages it requires are published here** (`spec.requires`), each in a version that
