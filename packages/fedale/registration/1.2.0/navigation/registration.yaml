@@ -1,0 +1,17 @@
+format: metadata-driven/v2
+kind: Navigation
+id: fedale.navigation
+spec:
+  sections:
+    -
+      id: fedale.navigation.registration
+      name: registration
+      label: Registration
+      items:
+        - { form: fedale.registration }
+        - { object: fedale.account }
+  # Reached through an account, never opened on their own.
+  hidden:
+    - fedale.phone
+    - fedale.profile
+    - fedale.qualification
