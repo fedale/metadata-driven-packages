@@ -148,6 +148,24 @@ final class PullRequestCheckTest extends TestCase
         self::assertSame([], $this->check($this->added($minor)));
     }
 
+    /**
+     * The roles and the navigation of format 2.10 are checked as the other documents: a role is
+     * an addition (a minor version), a section is shown only (a patch is enough).
+     */
+    public function testChecksTheRolesAndTheNavigation(): void
+    {
+        $this->published[] = $this->addVersion('1.0.0');
+
+        $patch = $this->withRoleAndSection($this->addVersion('1.0.1'));
+        self::assertSame(
+            ['packages/acme/shop/1.0.1/roles/viewer.yaml: role acme.role.viewer: an addition needs a new minor version, 1.0.1 is not one.'],
+            $this->check($this->added($patch)),
+        );
+
+        $minor = $this->withRoleAndSection($this->addVersion('1.1.0'));
+        self::assertSame([], $this->check($this->added($minor)));
+    }
+
     public function testARenameNeedsAMajorVersion(): void
     {
         $this->published[] = $this->addVersion('1.0.0');
@@ -429,6 +447,22 @@ final class PullRequestCheckTest extends TestCase
         );
 
         return $check->check($this->root, $changes, new BaseBranch(Vendors::fromYaml($vendors), $this->published, Yanked::fromYaml($this->yanked), Maintainers::fromCodeowners("* @fedale\n")), $author);
+    }
+
+    /**
+     * The version given a role and a navigation section over its objects.
+     */
+    private function withRoleAndSection(string $directory): string
+    {
+        $root = $this->root.'/'.$directory;
+        $manifest = (string) file_get_contents($root.'/package.yaml');
+        file_put_contents($root.'/package.yaml', str_replace("    - seeds/*.yaml\n", "    - seeds/*.yaml\n    - roles/*.yaml\n    - navigation/*.yaml\n", $manifest));
+        mkdir($root.'/roles');
+        file_put_contents($root.'/roles/viewer.yaml', "format: metadata-driven/v2\nkind: Role\nid: acme.role.viewer\nspec:\n  name: ROLE_SHOP_VIEWER\n  label: Shop viewer\n  records:\n    - { object: acme.product, actions: [read] }\n");
+        mkdir($root.'/navigation');
+        file_put_contents($root.'/navigation/shop.yaml', "format: metadata-driven/v2\nkind: Navigation\nid: acme.navigation\nspec:\n  sections:\n    - id: acme.navigation.shop\n      name: shop\n      label: Shop\n      items: [{ object: acme.product }, { form: acme.catalogue }]\n  hidden: [acme.tag]\n");
+
+        return $directory;
     }
 
     /**
