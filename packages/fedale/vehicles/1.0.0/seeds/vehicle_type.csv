@@ -1,0 +1,7 @@
+code,name,position
+bus,Bus,6
+car,Car,1
+moped,Moped,3
+motorcycle,Motorcycle,2
+truck,Truck,5
+van,Van,4
