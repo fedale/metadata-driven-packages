@@ -66,6 +66,89 @@
 </ul>
 {% endif %}
 
+{% if page.parts.dashboards is not empty %}
+<h2>Dashboards</h2>
+{% for dashboard in page.parts.dashboards %}
+<h3>{{ dashboard.label }} <code>{{ dashboard.name }}</code></h3>
+{% if dashboard.description %}<p>{{ dashboard.description }}</p>{% endif %}
+<ul>
+    <li>Shows: {{ dashboard.tiles|join(', ') }}</li>
+    <li>Seen by: {{ dashboard.roles is empty ? 'every member' : dashboard.roles|join(', ') }}</li>
+</ul>
+{% endfor %}
+{% endif %}
+
+{% if page.parts.sections is not empty %}
+<h2>Navigation</h2>
+<p>The sections it adds to the home page of a workspace.</p>
+<div class="table-wrap">
+<table>
+    <thead><tr><th>Section</th><th>Opens</th></tr></thead>
+    <tbody>
+    {% for section in page.parts.sections %}
+        <tr>
+            <td>{{ section.label }}</td>
+            <td>{% for item in section.items %}{{ item.label }} <span class="kind">{{ item.kind }}</span>{% if not loop.last %}<br>{% endif %}{% endfor %}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+{% endif %}
+
+{% if page.parts.workflows is not empty %}
+<h2>Workflows</h2>
+<p>Installed as drafts: none runs until an administrator activates it.</p>
+<div class="table-wrap">
+<table>
+    <thead><tr><th>Workflow</th><th>Starts</th></tr></thead>
+    <tbody>
+    {% for workflow in page.parts.workflows %}
+        <tr>
+            <td>{{ workflow.name }}{% if workflow.description %}<div class="kind">{{ workflow.description }}</div>{% endif %}</td>
+            <td>{{ {
+                created: 'when a record is created',
+                updated: 'when a record is updated',
+                created_or_updated: 'when a record is created or updated',
+                deleted: 'when a record is deleted',
+                transitioned: 'when a record changes state',
+                manual: 'by hand',
+                schedule: 'on a schedule',
+                webhook: 'when another system calls it',
+                called: 'when another workflow calls it',
+            }[workflow.on] ?? workflow.on }}{% if workflow.object is not null %} ({{ workflow.object }}){% endif %}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+{% endif %}
+
+{% if page.parts.roles is not empty %}
+<h2>Roles</h2>
+{% for role in page.parts.roles %}
+<h3>{{ role.label }} <code>{{ role.name }}</code></h3>
+{% if role.description %}<p>{{ role.description }}</p>{% endif %}
+{% if role.records is not empty or role.fields is not empty %}
+<div class="table-wrap">
+<table>
+    <thead><tr><th>On</th><th>May</th></tr></thead>
+    <tbody>
+    {% for right in role.records %}
+        <tr><td>{{ right.on }}</td><td>{{ right.actions|join(', ') }}</td></tr>
+    {% endfor %}
+    {% for right in role.fields %}
+        <tr><td>{{ right.on }} <span class="kind">restricted field</span></td><td>{{ right.actions|join(', ') }}</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+{% endif %}
+{% if role.workflows is not empty %}<p>Runs by hand: {{ role.workflows|join(', ') }}.</p>{% endif %}
+{% if role.includes is not empty %}<p>Has the rights of: {{ role.includes|join(', ') }}.</p>{% endif %}
+{% endfor %}
+{% endif %}
+
 {% if page.seeds is not empty %}
 <h2>Data</h2>
 <div class="table-wrap">

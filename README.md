@@ -107,7 +107,7 @@ When it passes, a maintainer reviews the package and merges it.
 Once merged, the **Publish** action packs every version, lists it in the signed index and
 deploys them on GitHub Pages with the catalog's pages, within a few minutes: the home page
 (every package, searchable), a page per package at `packages/<vendor>/<name>/` (its README,
-objects and fields, forms, data, versions) and `search.json`, the same list for tools. Your
+objects and fields, forms, dashboards, navigation, workflows, roles, data, versions) and `search.json`, the same list for tools. Your
 version is then installable:
 
 ```bash
