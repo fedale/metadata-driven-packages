@@ -63,6 +63,37 @@ final class SiteBuilderTest extends TestCase
         self::assertStringContainsString('href="../../../archives/acme/shop-1.0.0.tar.gz"', $page);
     }
 
+    public function testAPageShowsTheDashboardsNavigationWorkflowsAndRoles(): void
+    {
+        $this->addParts();
+        $page = $this->build()['packages/acme/shop/index.html'];
+
+        self::assertStringContainsString('The shop at a glance <code>overview</code>', $page);
+        self::assertStringContainsString('<li>Shows: All products, By category</li>', $page);
+        self::assertStringContainsString('<li>Seen by: Shop viewer</li>', $page);
+        // The items by their labels, with what each opens, in order.
+        self::assertMatchesRegularExpression('~<td>Catalogue</td>\s*<td>Categories <span class="kind">object</span><br>Catalogue entry <span class="kind">form</span><br>The shop at a glance <span class="kind">dashboard</span></td>~', $page);
+        self::assertStringContainsString('Installed as drafts', $page);
+        self::assertMatchesRegularExpression('~<td>Discontinue<div class="kind">Leaves no seats\.</div></td>\s*<td>by hand \(Products\)</td>~', $page);
+        self::assertMatchesRegularExpression('~<td>Nightly</td>\s*<td>on a schedule</td>~', $page);
+        self::assertStringContainsString('Shop clerk <code>ROLE_SHOP_CLERK</code>', $page);
+        self::assertStringContainsString('<tr><td>Products</td><td>read, update</td></tr>', $page);
+        self::assertStringContainsString('<p>Runs by hand: Discontinue.</p>', $page);
+        self::assertStringContainsString('<p>Has the rights of: Shop viewer.</p>', $page);
+        // Escaped, as all the authors write.
+        self::assertStringContainsString('&lt;b&gt;Sells&lt;/b&gt;', $page);
+        self::assertStringNotContainsString('<b>Sells</b>', $page);
+    }
+
+    public function testAPageLeavesOutWhatThePackageDoesNotHave(): void
+    {
+        $page = $this->build()['packages/acme/shop/index.html'];
+
+        foreach (['Dashboards', 'Navigation', 'Workflows', 'Roles'] as $heading) {
+            self::assertStringNotContainsString('<h2>'.$heading.'</h2>', $page);
+        }
+    }
+
     public function testAPageLinksThePackagesItRequiresAndThoseRequiringIt(): void
     {
         $this->addFixture('places', '1.2.0');
@@ -157,6 +188,81 @@ final class SiteBuilderTest extends TestCase
         touch($this->root.'/packages/acme/shop/1.0.0/package.yaml', time() - 3600);
 
         self::assertSame($first, $this->build());
+    }
+
+    /**
+     * Adds to version 1.1.0 of the example a dashboard, a navigation, two workflows and two roles.
+     */
+    private function addParts(): void
+    {
+        $root = $this->root.'/packages/acme/shop/1.1.0';
+        $manifest = (string) file_get_contents($root.'/package.yaml');
+        file_put_contents($root.'/package.yaml', str_replace("    - seeds/*.yaml\n", "    - seeds/*.yaml\n    - parts/*.yaml\n", $manifest));
+        mkdir($root.'/parts');
+        foreach ([
+            'dashboard' => <<<'YAML'
+                kind: Dashboard
+                id: acme.dashboard.overview
+                spec:
+                  name: overview
+                  definition:
+                    label: The shop at a glance
+                    roles: [acme.role.viewer]
+                    tiles:
+                      - { type: number, label: All products, object: acme.product }
+                      - { type: table, label: By category, object: acme.product, group_by: category.title }
+                YAML,
+            'navigation' => <<<'YAML'
+                kind: Navigation
+                id: acme.navigation
+                spec:
+                  sections:
+                    - id: acme.navigation.catalogue
+                      name: catalogue
+                      label: Catalogue
+                      items: [{ object: acme.category }, { form: acme.catalogue }, { dashboard: acme.dashboard.overview }]
+                YAML,
+            'discontinue' => <<<'YAML'
+                kind: Workflow
+                id: acme.workflow.discontinue
+                spec:
+                  name: Discontinue
+                  description: Leaves no seats.
+                  definition:
+                    trigger: { on: manual, object: acme.product }
+                    steps: [{ key: empty, type: update_record, object: acme.product, record: '{{ $trigger.record.id }}', values: { seats: 0 } }]
+                YAML,
+            'nightly' => <<<'YAML'
+                kind: Workflow
+                id: acme.workflow.nightly
+                spec:
+                  name: Nightly
+                  definition:
+                    trigger: { on: schedule, cron: '0 3 * * *' }
+                    steps: [{ key: tag, type: create_record, object: acme.tag, values: { name: night } }]
+                YAML,
+            'viewer' => <<<'YAML'
+                kind: Role
+                id: acme.role.viewer
+                spec:
+                  name: ROLE_SHOP_VIEWER
+                  label: Shop viewer
+                  records: [{ object: acme.category, actions: [read] }]
+                YAML,
+            'clerk' => <<<'YAML'
+                kind: Role
+                id: acme.role.clerk
+                spec:
+                  name: ROLE_SHOP_CLERK
+                  label: Shop clerk
+                  description: <b>Sells</b>
+                  records: [{ object: acme.product, actions: [read, update] }]
+                  workflows: [acme.workflow.discontinue]
+                  includes: [acme.role.viewer]
+                YAML,
+        ] as $name => $yaml) {
+            file_put_contents($root.'/parts/'.$name.'.yaml', "format: metadata-driven/v2\n".$yaml."\n");
+        }
     }
 
     /**
