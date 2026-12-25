@@ -1,0 +1,15 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.vehicle.form.main
+spec:
+  object: fedale.vehicle
+  kind: form
+  name: main
+  default: true
+  source: |
+    <div class="md-columns">
+      <fieldset><legend>{t:vehicle_what}</legend>{type} {make} {model}</fieldset>
+      <fieldset><legend>{t:vehicle_registration}</legend>{plate} {year}</fieldset>
+    </div>
+    {notes}
+    <p><small><a href="https://vehiclesdb.com">{t:vehicle_data_credit}</a> · <a href="https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/">{t:vehicle_fleet_credit}</a></small></p>

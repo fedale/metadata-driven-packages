@@ -1,0 +1,17 @@
+format: metadata-driven/v2
+kind: Navigation
+id: fedale.vehicles_navigation
+spec:
+  sections:
+    - id: fedale.vehicles_navigation.vehicles
+      name: vehicles
+      label: Vehicles
+      items:
+        - { form: fedale.vehicle_registration }
+        - { object: fedale.vehicle }
+        - { object: fedale.vehicle_make }
+        - { object: fedale.vehicle_model }
+  # Behind the make's menu, never opened on their own.
+  hidden:
+    - fedale.vehicle_line
+    - fedale.vehicle_type

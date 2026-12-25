@@ -1,0 +1,11 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.vehicle.grid.main
+spec:
+  object: fedale.vehicle
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns: [plate, type, make, model, year]
+    sort: { plate: asc }

@@ -1,0 +1,22 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.vehicle_model.grid.main
+spec:
+  object: fedale.vehicle_model
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns:
+      - name
+      - line
+      - type
+      - body_types
+      - popularity
+      - italian_fleet
+      - { field: countries, hidden: true }
+      - { field: first_registered, hidden: true }
+      - { field: last_registered, hidden: true }
+      - { field: aliases, hidden: true }
+      - { field: code, hidden: true }
+    sort: { name: asc }

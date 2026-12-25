@@ -1,0 +1,11 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.vehicle_line.grid.main
+spec:
+  object: fedale.vehicle_line
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns: [name, type, { field: make, hidden: true }, { field: code, hidden: true }]
+    sort: { name: asc }

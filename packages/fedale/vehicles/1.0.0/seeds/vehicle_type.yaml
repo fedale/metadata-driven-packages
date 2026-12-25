@@ -1,0 +1,8 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.vehicle_type
+spec:
+  object: fedale.vehicle_type
+  key: code
+  mode: managed
+  source: seeds/vehicle_type.csv

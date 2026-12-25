@@ -53,7 +53,7 @@ const HEADERS = [
     'vehicle_type' => ['code', 'name', 'position'],
     'vehicle_make' => ['code', 'name', 'country', 'aliases'],
     'vehicle_line' => ['code', 'name', 'type', 'make'],
-    'vehicle_model' => ['code', 'name', 'line', 'body_types', 'countries', 'popularity', 'first_registered', 'last_registered', 'italian_fleet', 'aliases'],
+    'vehicle_model' => ['code', 'name', 'type', 'line', 'body_types', 'countries', 'popularity', 'first_registered', 'last_registered', 'italian_fleet', 'aliases'],
 ];
 
 const TABLE_NS = 'urn:oasis:names:tc:opendocument:xmlns:table:1.0';
@@ -299,6 +299,7 @@ foreach (array_keys(KINDS) as $position => $kind) {
         $models[$code] = [
             'code' => $code,
             'name' => text($model['name'] ?? null),
+            'type' => $kind,
             'line' => $kind.'/'.$make,
             'body_types' => tags(texts($model['body_types'] ?? null)),
             'countries' => tags($countries),
@@ -378,7 +379,7 @@ foreach ($fleet as $fabbrica => $tipi) {
                 $makes[$make] = ['code' => $make, 'name' => $new['name'], 'country' => $new['country'], 'aliases' => ''];
             }
             $lines[$kind.'/'.$make] ??= ['code' => $kind.'/'.$make, 'name' => $makes[$make]['name'], 'type' => $kind, 'make' => $make];
-            $models[$code] = ['code' => $code, 'name' => $name, 'line' => $kind.'/'.$make] + array_fill_keys(HEADERS['vehicle_model'], '');
+            $models[$code] = ['code' => $code, 'name' => $name, 'type' => $kind, 'line' => $kind.'/'.$make] + array_fill_keys(HEADERS['vehicle_model'], '');
             $added[] = $code;
         }
         $counts[$code] = ($counts[$code] ?? 0) + $count;

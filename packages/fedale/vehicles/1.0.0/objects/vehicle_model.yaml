@@ -1,0 +1,91 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.vehicle_model
+spec:
+  name: vehicle_model
+  label: Model
+  plural: Models
+  label_field: fedale.vehicle_model.name
+  fields:
+    - id: fedale.vehicle_model.code
+      name: code
+      type: text
+      label: Code
+      required: true
+      unique: true
+      settings:
+        maxLength: 100
+    - id: fedale.vehicle_model.name
+      name: name
+      type: text
+      label: Name
+      required: true
+      settings:
+        maxLength: 100
+    - id: fedale.vehicle_model.type
+      name: type
+      type: relation
+      label: Type
+      required: true
+      settings:
+        target: fedale.vehicle_type
+        onDelete: restrict
+        inverseName: models
+        inverseLabel: Models
+    - id: fedale.vehicle_model.line
+      name: line
+      type: relation
+      label: Make
+      required: true
+      settings:
+        target: fedale.vehicle_line
+        onDelete: restrict
+        inverseName: models
+        inverseLabel: Models
+        dependsOn: fedale.vehicle_model.type
+        dependsVia: fedale.vehicle_line.type
+    - id: fedale.vehicle_model.body_types
+      name: body_types
+      type: tags
+      label: Body types
+      settings:
+        options: [hatchback, sedan, wagon, suv, mpv, coupe, convertible, roadster, pickup, van, trike]
+    - id: fedale.vehicle_model.countries
+      name: countries
+      type: tags
+      label: Countries it is found in
+    - id: fedale.vehicle_model.popularity
+      name: popularity
+      type: number
+      label: Popularity (1 most common, 10 least)
+      settings:
+        min: 1
+        max: 10
+    - id: fedale.vehicle_model.italian_fleet
+      name: italian_fleet
+      type: number
+      label: Cars in Italy
+      settings:
+        min: 0
+    - id: fedale.vehicle_model.first_registered
+      name: first_registered
+      type: text
+      label: First registered in
+      settings:
+        maxLength: 4
+        # A text: a number would read 2,019.
+        pattern: '^(18|19|20)[0-9]{2}$'
+        patternMessage: A year of four digits (e.g. 2019).
+    - id: fedale.vehicle_model.last_registered
+      name: last_registered
+      type: text
+      label: Last registered in
+      settings:
+        maxLength: 4
+        # A text: a number would read 2,019.
+        pattern: '^(18|19|20)[0-9]{2}$'
+        patternMessage: A year of four digits (e.g. 2019).
+    - id: fedale.vehicle_model.aliases
+      name: aliases
+      type: tags
+      label: Other names

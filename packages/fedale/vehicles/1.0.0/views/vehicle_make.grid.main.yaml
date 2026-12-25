@@ -1,0 +1,11 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.vehicle_make.grid.main
+spec:
+  object: fedale.vehicle_make
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns: [name, country, aliases, { field: code, hidden: true }]
+    sort: { name: asc }

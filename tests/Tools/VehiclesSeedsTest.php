@@ -46,7 +46,7 @@ final class VehiclesSeedsTest extends TestCase
         self::assertSame(['code' => 'motorcycle/honda', 'name' => 'Honda', 'type' => 'motorcycle', 'make' => 'honda'], $lines['motorcycle/honda']);
         self::assertCount(8, $lines);
         self::assertSame([
-            'code' => 'car/honda/civic', 'name' => 'Civic', 'line' => 'car/honda', 'body_types' => 'hatchback', 'countries' => 'GB|NL',
+            'code' => 'car/honda/civic', 'name' => 'Civic', 'type' => 'car', 'line' => 'car/honda', 'body_types' => 'hatchback', 'countries' => 'GB|NL',
             'popularity' => '1', 'first_registered' => '1973', 'last_registered' => '2026', 'italian_fleet' => '', 'aliases' => '',
         ], $this->rows('vehicle_model')['car/honda/civic']);
     }
