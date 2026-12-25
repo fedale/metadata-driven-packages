@@ -166,6 +166,34 @@ final class PullRequestCheckTest extends TestCase
         self::assertSame([], $this->check($this->added($minor)));
     }
 
+    /**
+     * The dashboards of format 2.13: adding one needs a minor version, changing one a patch, and
+     * the objects of its tiles are looked up as any other reference.
+     */
+    public function testChecksTheDashboards(): void
+    {
+        $this->published[] = $this->addVersion('1.0.0');
+
+        $patch = $this->withDashboard($this->addVersion('1.0.1'));
+        self::assertSame(
+            ['packages/acme/shop/1.0.1/dashboards/overview.yaml: dashboard acme.dashboard.overview: an addition needs a new minor version, 1.0.1 is not one.'],
+            $this->check($this->added($patch)),
+        );
+
+        $unknown = $this->withDashboard($this->addVersion('1.1.0'), object: 'acme.nothing');
+        self::assertSame(
+            ['packages/acme/shop/1.1.0/dashboards/overview.yaml: spec.definition.tiles.0.object: No object of the package has the id "acme.nothing".'],
+            $this->check($this->added($unknown)),
+        );
+
+        $minor = $this->withDashboard($this->addVersion('1.2.0'));
+        self::assertSame([], $this->check($this->added($minor)));
+
+        $this->published[] = $minor;
+        $changed = $this->withDashboard($this->addVersion('1.2.1'), label: 'All the products');
+        self::assertSame([], $this->check($this->added($changed)));
+    }
+
     public function testARenameNeedsAMajorVersion(): void
     {
         $this->published[] = $this->addVersion('1.0.0');
@@ -461,6 +489,17 @@ final class PullRequestCheckTest extends TestCase
         file_put_contents($root.'/roles/viewer.yaml', "format: metadata-driven/v2\nkind: Role\nid: acme.role.viewer\nspec:\n  name: ROLE_SHOP_VIEWER\n  label: Shop viewer\n  records:\n    - { object: acme.product, actions: [read] }\n");
         mkdir($root.'/navigation');
         file_put_contents($root.'/navigation/shop.yaml', "format: metadata-driven/v2\nkind: Navigation\nid: acme.navigation\nspec:\n  sections:\n    - id: acme.navigation.shop\n      name: shop\n      label: Shop\n      items: [{ object: acme.product }, { form: acme.catalogue }]\n  hidden: [acme.tag]\n");
+
+        return $directory;
+    }
+
+    private function withDashboard(string $directory, string $object = 'acme.product', string $label = 'Products'): string
+    {
+        $root = $this->root.'/'.$directory;
+        $manifest = (string) file_get_contents($root.'/package.yaml');
+        file_put_contents($root.'/package.yaml', str_replace("    - seeds/*.yaml\n", "    - seeds/*.yaml\n    - dashboards/*.yaml\n", $manifest));
+        mkdir($root.'/dashboards');
+        file_put_contents($root.'/dashboards/overview.yaml', "format: metadata-driven/v2\nkind: Dashboard\nid: acme.dashboard.overview\nspec:\n  name: overview\n  definition:\n    label: The shop at a glance\n    tiles:\n      - { type: number, label: $label, object: $object }\n");
 
         return $directory;
     }
