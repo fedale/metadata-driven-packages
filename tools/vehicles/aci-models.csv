@@ -1,0 +1,183 @@
+fabbrica,tipo,model,name
+ABARTH,124,car/abarth/spider,
+ABARTH,GRANDE PUNTO,car/abarth/punto,
+ALFA ROMEO,2000N,car/alfa-romeo/2000,
+ALFA ROMEO,6,car/alfa-romeo/alfa-6,
+ALFA ROMEO,ALSU,-,
+ALFA ROMEO,CROSSWAGON,car/alfa-romeo/156,
+ARO,10,car/aro/10,10
+ARO,10.*,car/aro/10,10
+AUTOBIANCHI,500,car/autobianchi/500,500
+AUTOBIANCHI,A111,car/autobianchi/a111,A111
+AUTOBIANCHI,A112,car/autobianchi/a112,A112
+AUTOBIANCHI,BIANCHINA,car/autobianchi/bianchina,Bianchina
+AUTOBIANCHI,BINACHINA,car/autobianchi/bianchina,Bianchina
+AUTOBIANCHI,PRIMULA,car/autobianchi/primula,Primula
+AUTOBIANCHI,Y10,car/autobianchi/y10,Y10
+BMW,1600,-,
+BMW,2000,-,
+BMW,315,car/bmw/3-series,
+BMW,316,car/bmw/3-series,
+BMW,318,car/bmw/3-series,
+BMW,320,car/bmw/3-series,
+BMW,323,car/bmw/3-series,
+BMW,324,car/bmw/3-series,
+BMW,325,car/bmw/3-series,
+BMW,518,car/bmw/5-series,
+BMW,520,car/bmw/5-series,
+BMW,524,car/bmw/5-series,
+BMW,525,car/bmw/5-series,
+BMW,728,car/bmw/7-series,
+BMW,735,car/bmw/7-series,
+BMW,SERIE 2 GC,car/bmw/2-series,
+BMW,SERIE 3 GT,car/bmw/3-series,
+BMW,SERIE 4 GC,car/bmw/4-series,
+BMW,SERIE 5 GT,car/bmw/5-series,
+BMW,SERIE 6 GC,car/bmw/6-series,
+BMW,SERIE 6 GT,car/bmw/6-series,
+BMW,SERIE 8 GC,car/bmw/8-series,
+BMW,SERIE 8,car/bmw/8-series,
+CHEVROLET,ESPERO,car/daewoo/espero,
+CHEVROLET,LANOS,car/daewoo/lanos,
+CHEVROLET,LEGANZA,car/daewoo/leganza,
+CHEVROLET,NEXIA,car/daewoo/nexia,
+CITROEN,1200,-,
+CITROEN,JUMPER *,van/citroen/jumper,
+DR,CITY CROSS,car/dr/city-cross,City Cross
+DR,DR 1.0,car/dr/dr-1,DR 1
+DR,DR 3.0,car/dr/dr-3,DR 3
+DR,DR 4.0,car/dr/dr-4,DR 4
+DR,DR 5.0,car/dr/dr-5,
+DR,DR 6.0,car/dr/dr-6,
+DR,DR1,car/dr/dr-1,DR 1
+DR,DR2,car/dr/dr-2,DR 2
+DR,DR3,car/dr/dr-3,DR 3
+DR,DR4,car/dr/dr-4,DR 4
+DR,F35,car/dr/f35,F35
+DR,ZERO,car/dr/zero,Zero
+DS,DS3 CROSSBAC,car/ds/ds-3,
+DS,DS7 CROSSBAC,car/ds/ds-7,
+EMC,WAVE 2,car/emc/wave-2,Wave 2
+EMC,WAVE 3,car/emc/wave-3,Wave 3
+EVO,EVO 3,car/evo/evo3,EVO3
+EVO,EVO 4,car/evo/evo4,EVO4
+EVO,EVO 5,car/evo/evo5,EVO5
+FERRARI,208,car/ferrari/208,208
+FIAT,131 *,car/fiat/131,
+FIAT,147,car/fiat/147,147
+FIAT,35,-,
+FIAT,900 T,car/fiat/900,
+FIAT,CAMPAGNOLA,car/fiat/campagnola,Campagnola
+FIAT,DUCATO *,van/fiat/ducato,
+FIAT,DUNA,car/fiat/duna,Duna
+FIAT,PALIO,car/fiat/palio,Palio
+FIAT,TOPOLINO,car/fiat/topolino,Topolino
+FORD,EXPLORER-E,car/ford/explorer,
+FORD,KA PLUS,car/ford/ka,
+FORD,MUSTANG MK-E,car/ford/mustang-mach-e,
+FORD,TOURNEO CONN,car/ford/tourneo-connect,
+FORD,TOURNEO COUR,car/ford/tourneo-courier,
+FORD,TRANSIT *,van/ford/transit,
+GREAT WALL,HAVAL H2,car/haval/h2,
+GREAT WALL,HAVAL H6,car/haval/h6,
+INNOCENTI,3 CILINDRI,car/innocenti/mini,
+INNOCENTI,3CIL,car/innocenti/mini,
+INNOCENTI,ELBA,car/innocenti/elba,Elba
+INNOCENTI,MILLE,car/innocenti/mille,Mille
+INNOCENTI,MINO,-,
+INNOCENTI,SMALL,car/innocenti/small,Small
+IVECO,DAILY *,van/iveco/daily,
+JEEP,GR.CHEROKEE,car/jeep/grand-cherokee,
+LANCIA,ARDEA,car/lancia/ardea,Ardea
+LANCIA,BETA *,car/lancia/beta,
+LANCIA,FULVIA 1.3,car/lancia/fulvia,
+LANCIA,K,car/lancia/kappa,
+LANCIA,PRISMA 2.0,car/lancia/prisma,
+LANCIA,Z,car/lancia/zeta,Zeta
+LAND ROVER,DISCOVERY SP,car/land-rover/discovery-sport,
+LAND ROVER,FREELANDER2W,car/land-rover/freelander,
+LAND ROVER,RANGE EVOQUE,car/land-rover/range-rover-evoque,
+LAND ROVER,RANGE SPORT,car/land-rover/range-rover-sport,
+LAND ROVER,RANGE VELAR,car/land-rover/range-rover-velar,
+LAND ROVER,RANGE,car/land-rover/range-rover,
+LYNK & CO,1,car/lynk-co/01,
+MAHINDRA,KUV 100,car/mahindra/kuv100,KUV100
+MASERATI,422,car/maserati/422,422
+MERCEDES,200,car/mercedes-benz/200,200
+MERCEDES,CITAN *,car/mercedes-benz/citan,
+MERCEDES,CLASSE A,car/mercedes-benz/a-class,
+MERCEDES,CLASSE B,car/mercedes-benz/b-class,
+MERCEDES,CLASSE C,car/mercedes-benz/c-class,
+MERCEDES,CLASSE E,car/mercedes-benz/e-class,
+MERCEDES,CLASSE G,car/mercedes-benz/g-class,
+MERCEDES,CLASSE GL,car/mercedes-benz/gl,
+MERCEDES,CLASSE M,car/mercedes-benz/ml,
+MERCEDES,CLASSE R 2WD,car/mercedes-benz/r-class,
+MERCEDES,CLASSE R,car/mercedes-benz/r-class,
+MERCEDES,CLASSE S,car/mercedes-benz/s-class,
+MERCEDES,CLASSE T,car/mercedes-benz/t-class,
+MERCEDES,CLASSE V,car/mercedes-benz/v-class,
+MERCEDES,EQE SUV,car/mercedes-benz/eqe,
+MERCEDES,EQS SUV,car/mercedes-benz/eqs,
+MERCEDES,GLE COUPE,car/mercedes-benz/gle,
+MERCEDES,GT COUPE 4,car/mercedes-benz/amg-gt,
+MERCEDES,MB 100,car/mercedes-benz/mb-100,MB 100
+MERCEDES,SERIE 190,car/mercedes-benz/190,
+MERCEDES,SERIE W115,car/mercedes-benz/115,115
+MERCEDES,SERIE W123,car/mercedes-benz/123,
+MERCEDES,SPRINTER *,van/mercedes-benz/sprinter,
+MERCEDES,VITO *,car/mercedes-benz/vito,
+MINI,MINI,car/mini/mini,Mini
+MORGAN,4-4,car/morgan/4-4-series,
+NISSAN,EVALIA,car/nissan/evalia,Evalia
+NISSAN,PRIMASTAR *,car/nissan/primastar,
+NISSAN,TERRANO II,car/nissan/terrano,
+OPEL,2000,-,
+OPEL,2300,-,
+OPEL,COMBO TOUR,car/opel/combo,
+OPEL,CROSSLAND X,car/opel/crossland,
+OPEL,GRANDLAND X,car/opel/grandland,
+OPEL,MOVANO *,van/opel/movano,
+PEUGEOT,BIPPER TEPEE,car/peugeot/bipper,
+PEUGEOT,BOXER *,van/peugeot/boxer,
+PEUGEOT,EXPERT TEPEE,van/peugeot/expert,
+PEUGEOT,PARTNER TEPE,car/peugeot/partner,
+PORSCHE,718 *,car/porsche/718,
+RENAULT,MASTER *,van/renault/master,
+RENAULT,R17,car/renault/17,
+RENAULT,R20,car/renault/20,
+RENAULT,R30,car/renault/30,
+RENAULT,R6,car/renault/6,
+RENAULT,TRAFIC *,van/renault/trafic,
+ROVER,111,car/rover/100,
+ROVER,DISCOVERY,car/land-rover/discovery,
+ROVER,RANGE,car/land-rover/range-rover,
+ROVER,RANGEROVER,car/land-rover/range-rover,
+ROVER,SERIE 100,car/rover/100,
+ROVER,SERIE 200,car/rover/200,
+ROVER,SERIE 400,car/rover/400,
+ROVER,SERIE 600,car/rover/600,
+ROVER,SERIE 800,car/rover/800,
+SEAT,ALTEA XL,car/seat/altea,
+SEAT,FURA,car/seat/fura,Fura
+SEAT,RONDA,car/seat/ronda,Ronda
+SIMCA,HORIZON,car/simca/horizon,Horizon
+SPORTEQUIPE,6,car/sportequipe/6,6
+SPORTEQUIPE,7,car/sportequipe/7,7
+SPORTEQUIPE,8,car/sportequipe/8,8
+SUZUKI,SJ41,car/suzuki/sj,
+TATA ENG,INDICA,car/tata/indica,Indica
+TATA ENG,INDIGO,car/tata/indigo,Indigo
+TATA ENG,VISTA,car/tata/vista,Vista
+TOYOTA,COROLLA CROS,car/toyota/corolla-cross,
+TOYOTA,COROLLA VERS,car/toyota/corolla-verso,
+TOYOTA,PROACE VERSO,car/toyota/proace,
+VOLKSWAGEN,FURGONE,-,
+VOLKSWAGEN,GOLF 1600,car/volkswagen/golf,
+VOLKSWAGEN,MAGGIOLINO,car/volkswagen/beetle,
+VOLKSWAGEN,MAGGIOLONE,car/volkswagen/beetle,
+VOLKSWAGEN,PASSAT CC,car/volkswagen/cc,
+VOLVO,S60C.COUNTRY,car/volvo/s60-cross-country,
+VOLVO,V40C.COUNTRY,car/volvo/v40-cross-country,V40 Cross Country
+VOLVO,V60C.COUNTRY,car/volvo/v60-cross-country,
+VOLVO,V90C.COUNTRY,car/volvo/v90-cross-country,

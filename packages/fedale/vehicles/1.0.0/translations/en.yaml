@@ -1,0 +1,10 @@
+format: metadata-driven/v2
+kind: Translations
+id: fedale.vehicles_translations.en
+spec:
+  locale: en
+  entries:
+    text.vehicle_data_credit: Vehicle data by VehiclesDB
+    text.vehicle_fleet_credit: 'Italian fleet: ACI, Autoritratto'
+    text.vehicle_registration: Registration
+    text.vehicle_what: Vehicle

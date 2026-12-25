@@ -1,0 +1,29 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.vehicle_type
+spec:
+  name: vehicle_type
+  label: Vehicle type
+  plural: Vehicle types
+  label_field: fedale.vehicle_type.name
+  fields:
+    - id: fedale.vehicle_type.code
+      name: code
+      type: text
+      label: Code
+      required: true
+      unique: true
+      settings:
+        maxLength: 50
+    - id: fedale.vehicle_type.name
+      name: name
+      type: text
+      label: Name
+      required: true
+      unique: true
+      settings:
+        maxLength: 100
+    - id: fedale.vehicle_type.position
+      name: position
+      type: number
+      label: Position

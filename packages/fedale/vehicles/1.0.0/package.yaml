@@ -1,0 +1,22 @@
+format: metadata-driven/v2
+kind: Package
+id: fedale/vehicles
+spec:
+  version: 1.0.0
+  label: Vehicles
+  description: >-
+    Vehicles by plate, with their type, make and model chosen one after the other: 16,499 models of
+    981 makes of cars, motorcycles, mopeds, vans, trucks and buses, and how many of each car are on
+    the Italian register. The catalogue is managed: new versions of the package follow its sources.
+    Data: VehiclesDB (https://vehiclesdb.com) and ACI, Autoritratto 2025, both CC BY 4.0.
+  license: CC-BY-4.0
+  requires:
+    format: metadata-driven/v2
+  resources:
+    - 'objects/*.yaml'
+    - 'views/*.yaml'
+    - 'forms/*.yaml'
+    - 'roles/*.yaml'
+    - 'navigation/*.yaml'
+    - 'translations/*.yaml'
+    - 'seeds/*.yaml'

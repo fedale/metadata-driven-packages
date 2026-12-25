@@ -1,0 +1,17 @@
+format: metadata-driven/v2
+kind: Form
+id: fedale.vehicle_registration
+spec:
+  name: vehicle_registration
+  definition:
+    label: Vehicle registration
+    object: fedale.vehicle
+    description: Choose the type, then a make of that type, then one of its models.
+    fields: [type, make, model, plate, year, notes]
+    layout: |
+      <div class="md-columns">
+        <fieldset><legend>{t:vehicle_what}</legend>{type} {make} {model}</fieldset>
+        <fieldset><legend>{t:vehicle_registration}</legend>{plate} {year}</fieldset>
+      </div>
+      {notes}
+      <p><small><a href="https://vehiclesdb.com">{t:vehicle_data_credit}</a> · <a href="https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/">{t:vehicle_fleet_credit}</a></small></p>

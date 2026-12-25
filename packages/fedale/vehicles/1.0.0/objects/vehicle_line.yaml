@@ -1,0 +1,46 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.vehicle_line
+spec:
+  name: vehicle_line
+  label: Make within a type
+  plural: Makes by type
+  label_field: fedale.vehicle_line.name
+  unique_together:
+    - [fedale.vehicle_line.type, fedale.vehicle_line.make]
+  fields:
+    - id: fedale.vehicle_line.code
+      name: code
+      type: text
+      label: Code
+      required: true
+      unique: true
+      settings:
+        maxLength: 100
+    - id: fedale.vehicle_line.name
+      name: name
+      type: text
+      label: Name
+      required: true
+      settings:
+        maxLength: 100
+    - id: fedale.vehicle_line.type
+      name: type
+      type: relation
+      label: Type
+      required: true
+      settings:
+        target: fedale.vehicle_type
+        onDelete: restrict
+        inverseName: lines
+        inverseLabel: Makes
+    - id: fedale.vehicle_line.make
+      name: make
+      type: relation
+      label: Make
+      required: true
+      settings:
+        target: fedale.vehicle_make
+        onDelete: restrict
+        inverseName: lines
+        inverseLabel: Types of vehicle

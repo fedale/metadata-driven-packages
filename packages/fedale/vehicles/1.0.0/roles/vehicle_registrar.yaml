@@ -1,0 +1,14 @@
+format: metadata-driven/v2
+kind: Role
+id: fedale.role.vehicle_registrar
+spec:
+  name: ROLE_VEHICLE_REGISTRAR
+  label: Vehicle registrar
+  description: 'Registers vehicles and keeps them; reads the catalogue of types, makes and models they are chosen from.'
+  records:
+    - { object: fedale.vehicle, actions: [read, create, update, delete] }
+    # The registration form looks them up.
+    - { object: fedale.vehicle_type, actions: [read] }
+    - { object: fedale.vehicle_make, actions: [read] }
+    - { object: fedale.vehicle_line, actions: [read] }
+    - { object: fedale.vehicle_model, actions: [read] }

@@ -1,0 +1,32 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.vehicle_make
+spec:
+  name: vehicle_make
+  label: Make
+  plural: Makes
+  label_field: fedale.vehicle_make.name
+  fields:
+    - id: fedale.vehicle_make.code
+      name: code
+      type: text
+      label: Code
+      required: true
+      unique: true
+      settings:
+        maxLength: 50
+    - id: fedale.vehicle_make.name
+      name: name
+      type: text
+      label: Name
+      required: true
+      settings:
+        maxLength: 100
+    - id: fedale.vehicle_make.country
+      name: country
+      type: country
+      label: Country of origin
+    - id: fedale.vehicle_make.aliases
+      name: aliases
+      type: tags
+      label: Other names

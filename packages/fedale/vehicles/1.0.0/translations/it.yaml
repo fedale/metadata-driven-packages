@@ -1,0 +1,62 @@
+format: metadata-driven/v2
+kind: Translations
+id: fedale.vehicles_translations.it
+spec:
+  locale: it
+  entries:
+    description.vehicle_registration: 'Scegli il tipo, poi una marca di quel tipo, poi uno dei suoi modelli.'
+    field.vehicle.make: Marca
+    field.vehicle.model: Modello
+    field.vehicle.notes: Note
+    field.vehicle.plate: Targa
+    field.vehicle.type: Tipo
+    field.vehicle.year: 'Anno di prima immatricolazione'
+    field.vehicle_line.code: Codice
+    field.vehicle_line.make: Marca
+    field.vehicle_line.name: Nome
+    field.vehicle_line.type: Tipo
+    field.vehicle_make.aliases: 'Altri nomi'
+    field.vehicle_make.code: Codice
+    field.vehicle_make.country: "Paese d'origine"
+    field.vehicle_make.name: Nome
+    field.vehicle_model.aliases: 'Altri nomi'
+    field.vehicle_model.body_types: Carrozzerie
+    field.vehicle_model.code: Codice
+    field.vehicle_model.countries: 'Paesi in cui è presente'
+    field.vehicle_model.first_registered: 'Prima immatricolazione nel'
+    field.vehicle_model.italian_fleet: 'Auto in Italia'
+    field.vehicle_model.last_registered: 'Ultima immatricolazione nel'
+    field.vehicle_model.line: Marca
+    field.vehicle_model.name: Nome
+    field.vehicle_model.popularity: 'Diffusione (1 la massima, 10 la minima)'
+    field.vehicle_model.type: Tipo
+    field.vehicle_type.code: Codice
+    field.vehicle_type.name: Nome
+    field.vehicle_type.position: Posizione
+    form.vehicle_registration: 'Registrazione veicolo'
+    inverse.vehicle.make: Veicoli
+    inverse.vehicle.model: Veicoli
+    inverse.vehicle.type: Veicoli
+    inverse.vehicle_line.make: 'Tipi di veicolo'
+    inverse.vehicle_line.type: Marche
+    inverse.vehicle_model.line: Modelli
+    inverse.vehicle_model.type: Modelli
+    message.vehicle.plate: 'Lettere maiuscole e cifre, senza spazi (es. AB123CD).'
+    message.vehicle.year: 'Un anno di quattro cifre (es. 2019).'
+    message.vehicle_model.first_registered: 'Un anno di quattro cifre (es. 2019).'
+    message.vehicle_model.last_registered: 'Un anno di quattro cifre (es. 2019).'
+    navigation.vehicles: Veicoli
+    object.vehicle.plural: Veicoli
+    object.vehicle.singular: Veicolo
+    object.vehicle_line.plural: 'Marche per tipo'
+    object.vehicle_line.singular: 'Marca di un tipo'
+    object.vehicle_make.plural: Marche
+    object.vehicle_make.singular: Marca
+    object.vehicle_model.plural: Modelli
+    object.vehicle_model.singular: Modello
+    object.vehicle_type.plural: 'Tipi di veicolo'
+    object.vehicle_type.singular: 'Tipo di veicolo'
+    text.vehicle_data_credit: 'Dati sui veicoli forniti da VehiclesDB'
+    text.vehicle_fleet_credit: 'Parco italiano: ACI, Autoritratto'
+    text.vehicle_registration: Immatricolazione
+    text.vehicle_what: Veicolo
