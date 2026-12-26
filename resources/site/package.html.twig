@@ -12,6 +12,8 @@
     <li class="badge">{{ page.name }}</li>
     {% if page.verified %}<li class="badge" title="The maintainers know who is behind this vendor">verified vendor</li>{% endif %}
     <li class="badge">{{ page.version }}</li>
+    {% if page.category %}<li><a class="badge" href="{{ root }}?category={{ page.category|url_encode }}">{{ categories[page.category] }}</a></li>{% endif %}
+    {% for tag in page.tags %}<li><a class="badge" href="{{ root }}?tag={{ tag|url_encode }}">#{{ tag }}</a></li>{% endfor %}
     {% if page.license %}<li class="badge">{{ page.license }}</li>{% endif %}
     {% for locale in page.locales %}<li class="badge">{{ locale }}</li>{% endfor %}
     {% if page.removed %}<li class="badge warn">removed from the catalog</li>{% elseif page.yanked %}<li class="badge warn">every version yanked</li>{% endif %}

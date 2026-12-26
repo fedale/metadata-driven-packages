@@ -33,6 +33,8 @@ final readonly class PackagePage
      * @param list<string>                                                                                                                                                            $locales    the languages its translations add
      * @param array<string, string>                                                                                                                                                   $requires   the packages its current version requires: name => constraint
      * @param list<string>                                                                                                                                                            $requiredBy the packages listed whose current version requires it
+     * @param string|null                                                                                                                                                             $category   the name of its category (categories.yaml)
+     * @param list<string>                                                                                                                                                            $tags
      */
     public function __construct(
         public string $name,
@@ -52,6 +54,8 @@ final readonly class PackagePage
         public bool $verified = false,
         public array $requires = [],
         public array $requiredBy = [],
+        public ?string $category = null,
+        public array $tags = [],
     ) {
     }
 
@@ -88,8 +92,10 @@ final readonly class PackagePage
     /**
      * @param non-empty-list<array{Package, IndexEntry}> $versions   every version of one package, any order
      * @param list<string>                               $requiredBy the packages listed whose current version requires it
+     * @param string|null                                $category   the name of its category (categories.yaml)
+     * @param list<string>                               $tags
      */
-    public static function of(array $versions, SeedRecords $records, bool $removed = false, bool $verified = false, array $requiredBy = []): self
+    public static function of(array $versions, SeedRecords $records, bool $removed = false, bool $verified = false, array $requiredBy = [], ?string $category = null, array $tags = []): self
     {
         usort($versions, static fn (array $a, array $b): int => version_compare($b[0]->version(), $a[0]->version()));
         [$package, $entry] = self::current($versions);
@@ -150,6 +156,8 @@ final readonly class PackagePage
             $verified,
             self::requirementsOf($entry),
             $requiredBy,
+            $category,
+            $tags,
         );
     }
 

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Fedale\PackageCatalog\Tests;
 
 use Fedale\PackageCatalog\BaseBranch;
+use Fedale\PackageCatalog\Categories;
 use Fedale\PackageCatalog\ChangedFile;
 use Fedale\PackageCatalog\Owners\Maintainers;
 use Fedale\PackageCatalog\PullRequestCheck;
@@ -27,6 +28,9 @@ final class PullRequestCheckTest extends TestCase
 
     /** @var list<string> the version directories the base branch has */
     private array $published = [];
+
+    /** categories.yaml on the base branch */
+    private string $categories = "categories: { commerce: Commerce }\n";
 
     /** yanked.yaml on the base branch */
     private string $yanked = '';
@@ -293,6 +297,43 @@ final class PullRequestCheckTest extends TestCase
         self::assertSame(['vendors.yaml: acme: verified is true or false.'], $this->check([new ChangedFile('M', 'vendors.yaml')]));
     }
 
+    public function testAnOwnerClassifiesPublishedPackages(): void
+    {
+        $changes = [new ChangedFile('M', 'categories.yaml')];
+        file_put_contents($this->root.'/categories.yaml', "categories: { commerce: Commerce }\npackages:\n  acme/shop: { category: commerce, tags: [orders] }\n");
+
+        self::assertSame(['categories.yaml: acme/shop is not published.'], $this->check($changes));
+        // Published already, or by the same pull request.
+        self::assertSame([], $this->check([...$changes, ...$this->added($this->addVersion('1.0.0'))]));
+        $this->published = ['packages/acme/shop/1.0.0'];
+        self::assertSame([], $this->check($changes));
+
+        self::assertSame(
+            ['categories.yaml: anna is not an owner of the vendor "acme": only its owners classify its packages.'],
+            $this->check($changes, author: 'anna'),
+        );
+        self::assertSame([], $this->check($changes, author: 'fedale'), 'A maintainer classifies any package.');
+    }
+
+    public function testOnlyAMaintainerChangesTheListOfCategories(): void
+    {
+        file_put_contents($this->root.'/categories.yaml', "categories: { commerce: Commerce, mine: Mine }\n");
+        $changes = [new ChangedFile('M', 'categories.yaml')];
+
+        self::assertSame(
+            ['categories.yaml: only the maintainers (.github/CODEOWNERS) change the list of categories.'],
+            $this->check($changes),
+        );
+        self::assertSame([], $this->check($changes, author: 'fedale'));
+    }
+
+    public function testCategoriesYamlMustStayValid(): void
+    {
+        file_put_contents($this->root.'/categories.yaml', "categories: { commerce: Commerce }\npackages: { acme/shop: { category: other } }\n");
+
+        self::assertSame(['categories.yaml: acme/shop needs a category among: commerce.'], $this->check([new ChangedFile('M', 'categories.yaml')]));
+    }
+
     public function testTheManifestMustMatchItsDirectory(): void
     {
         $this->published[] = $this->addVersion('1.0.0');
@@ -474,7 +515,7 @@ final class PullRequestCheckTest extends TestCase
             $members ?? new PublicMembers(),
         );
 
-        return $check->check($this->root, $changes, new BaseBranch(Vendors::fromYaml($vendors), $this->published, Yanked::fromYaml($this->yanked), Maintainers::fromCodeowners("* @fedale\n")), $author);
+        return $check->check($this->root, $changes, new BaseBranch(Vendors::fromYaml($vendors), $this->published, Yanked::fromYaml($this->yanked), Maintainers::fromCodeowners("* @fedale\n"), Categories::fromYaml($this->categories)), $author);
     }
 
     /**

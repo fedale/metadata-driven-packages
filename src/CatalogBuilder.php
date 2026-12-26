@@ -55,6 +55,7 @@ final readonly class CatalogBuilder
         $packages = $this->versions($root);
         $yanked = $this->yanked($root, $packages);
         $this->checkRequirements($packages, $yanked);
+        $categories = $this->categories($root, $packages);
         $publicKey = null === $secretKey ? null : $this->publicKey($root);
         if (file_exists($output) && (!is_dir($output) || [] !== array_diff(scandir($output) ?: [], ['.', '..']))) {
             throw new BuildFailed([\sprintf('%s: The site is built into a new or empty directory.', $output)]);
@@ -99,7 +100,7 @@ final readonly class CatalogBuilder
                 throw new BuildFailed([\sprintf('%s/%s: The file cannot be written.', $output, $file)]);
             }
         }
-        $this->site->build($packages, $entries, $output, $siteUrl, $publicKey, $yanked->removed(), $this->vendors($root));
+        $this->site->build($packages, $entries, $output, $siteUrl, $publicKey, $yanked->removed(), $this->vendors($root), $categories);
 
         return $entries;
     }
@@ -209,6 +210,28 @@ final readonly class CatalogBuilder
         }
 
         return $yanked;
+    }
+
+    /**
+     * @param array<string, Package> $packages
+     *
+     * @throws BuildFailed categories.yaml is invalid, or names a package the catalog does not have
+     */
+    private function categories(string $root, array $packages): Categories
+    {
+        $file = $root.'/'.PullRequestCheck::CATEGORIES;
+        try {
+            $categories = Categories::fromYaml(is_file($file) && !is_link($file) ? (string) file_get_contents($file) : '');
+        } catch (\InvalidArgumentException $e) {
+            throw new BuildFailed([$e->getMessage()]);
+        }
+        $published = array_map(static fn (Package $package): string => $package->name(), $packages);
+        $unknown = array_values(array_diff($categories->packages(), $published));
+        if ([] !== $unknown) {
+            throw new BuildFailed(array_map(static fn (string $name): string => \sprintf('%s: %s is not published.', PullRequestCheck::CATEGORIES, $name), $unknown));
+        }
+
+        return $categories;
     }
 
     /**

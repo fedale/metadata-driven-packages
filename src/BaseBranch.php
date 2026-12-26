@@ -22,6 +22,7 @@ final readonly class BaseBranch
         public array $published,
         public Yanked $yanked,
         public ?Maintainers $maintainers = null,
+        public ?Categories $categories = null,
     ) {
     }
 
@@ -36,6 +37,7 @@ final readonly class BaseBranch
                 $git->versionDirectories($base),
                 Yanked::fromYaml($git->show($base, 'yanked.yaml') ?? ''),
                 Maintainers::fromCodeowners($git->show($base, Maintainers::CODEOWNERS) ?? ''),
+                Categories::fromYaml($git->show($base, 'categories.yaml') ?? ''),
             );
         } catch (\InvalidArgumentException $e) {
             throw new \RuntimeException(\sprintf('The base branch is invalid: %s', $e->getMessage()), 0, $e);

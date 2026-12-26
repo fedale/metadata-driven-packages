@@ -7,11 +7,21 @@
 
 <input type="search" id="search" placeholder="Search {{ pages|length }} package{{ pages|length == 1 ? '' : 's' }}…" aria-label="Search the packages">
 
+{# Shown by the script: without it nothing would filter. #}
+<div class="filters" id="filters" hidden>
+    <button type="button" data-category="" aria-pressed="true">All</button>
+{% for name, label in categories|filter((label, name) => used[name] is defined) %}
+    <button type="button" data-category="{{ name }}" aria-pressed="false">{{ label }} ({{ used[name] }})</button>
+{% endfor %}
+    <button type="button" id="tag" aria-pressed="true" title="Stop filtering on this tag" hidden></button>
+</div>
+
 <div id="packages">
 {% for page in pages %}
-    <a class="card" href="{{ page.path }}" data-search="{{ [page.name, page.label, page.description, page.objects|map(o => o.name ~ ' ' ~ o.plural)|join(' ')]|join(' ')|lower }}">
+    <a class="card" href="{{ page.path }}" data-search="{{ [page.name, page.label, page.description, page.objects|map(o => o.name ~ ' ' ~ o.plural)|join(' '), page.category ? categories[page.category] : '', page.tags|join(' ')]|join(' ')|lower }}" data-category="{{ page.category }}" data-tags="{{ page.tags|join(' ') }}">
         <strong>{{ page.label }}</strong><span class="name">{{ page.name }} {{ page.version }}{% if page.verified %} · verified vendor{% endif %}</span>
         {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+        {% if page.category or page.tags %}<span class="tags">{{ (page.category ? [categories[page.category]] : [])|merge(page.tags|map(tag => '#' ~ tag))|join(' · ') }}</span>{% endif %}
     </a>
 {% else %}
     <p>No package is published yet.</p>
@@ -26,22 +36,60 @@ PACKAGE_CATALOG_KEY={{ public_key ?? 'the content of catalog.pub' }}</code></pre
 <p>then install a package by its name: <code>symfony console metadata:package:install vendor/name</code>.</p>
 
 <script>
-    // Filters the list as you type; without JavaScript every package stays listed.
+    // Filters the list as you type, by category and by tag, both kept in the address
+    // (?category=geography&tag=italy); without JavaScript every package stays listed.
     (function () {
         var input = document.getElementById('search');
+        var filters = document.getElementById('filters');
+        var buttons = Array.prototype.slice.call(filters.querySelectorAll('[data-category]'));
+        var tagButton = document.getElementById('tag');
         var cards = Array.prototype.slice.call(document.querySelectorAll('#packages .card'));
         var none = document.getElementById('none');
-        input.addEventListener('input', function () {
+        var query = new URLSearchParams(location.search);
+        var category = query.get('category') || '';
+        var tag = query.get('tag') || '';
+        if (!buttons.some(function (button) { return button.getAttribute('data-category') === category; })) {
+            category = '';
+        }
+
+        function apply() {
             var words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
             var shown = 0;
             cards.forEach(function (card) {
                 var text = card.getAttribute('data-search');
-                var match = words.every(function (word) { return text.indexOf(word) !== -1; });
+                var match = (category === '' || card.getAttribute('data-category') === category)
+                    && (tag === '' || card.getAttribute('data-tags').split(' ').indexOf(tag) !== -1)
+                    && words.every(function (word) { return text.indexOf(word) !== -1; });
                 card.hidden = !match;
                 shown += match ? 1 : 0;
             });
             none.hidden = shown !== 0 || cards.length === 0;
+            buttons.forEach(function (button) {
+                button.setAttribute('aria-pressed', String(button.getAttribute('data-category') === category));
+            });
+            tagButton.hidden = tag === '';
+            tagButton.textContent = '#' + tag + ' ×';
+            // Only "All" to choose, and no tag: nothing to filter on.
+            filters.hidden = buttons.length < 2 && tag === '';
+        }
+
+        function choose() {
+            var chosen = new URLSearchParams();
+            if (category !== '') { chosen.set('category', category); }
+            if (tag !== '') { chosen.set('tag', tag); }
+            history.replaceState(null, '', location.pathname + (chosen.toString() ? '?' + chosen : ''));
+            apply();
+        }
+
+        buttons.forEach(function (button) {
+            button.addEventListener('click', function () {
+                category = button.getAttribute('data-category');
+                choose();
+            });
         });
+        tagButton.addEventListener('click', function () { tag = ''; choose(); });
+        input.addEventListener('input', apply);
+        apply();
     })();
 </script>
 {% endblock %}
