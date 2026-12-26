@@ -1,0 +1,29 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.stage_history
+spec:
+  name: stage_history
+  label: Stage change
+  plural: Stage history
+  label_field: fedale.stage_history.summary
+  fields:
+    - id: fedale.stage_history.opportunity
+      name: opportunity
+      type: relation
+      label: Opportunity
+      required: true
+      settings: { target: fedale.opportunity, onDelete: cascade, inverseName: stage_history, inverseLabel: Stage history }
+    # Texts, not a choice: a stage taken out of the opportunity later stays readable here.
+    - { id: fedale.stage_history.from_stage, name: from_stage, type: text, label: From, settings: { maxLength: 100 } }
+    - { id: fedale.stage_history.to_stage, name: to_stage, type: text, label: To, required: true, settings: { maxLength: 100 } }
+    - { id: fedale.stage_history.changed_at, name: changed_at, type: date, label: Changed on, required: true, settings: { includeTime: true } }
+    - id: fedale.stage_history.changed_by
+      name: changed_by
+      type: relation
+      label: Changed by
+      settings: { target: fedale.member, onDelete: set_null, inverseName: stage_changes, inverseLabel: Stage changes }
+    - id: fedale.stage_history.summary
+      name: summary
+      type: formula
+      label: Summary
+      settings: { expression: 'if(is_empty({from_stage}), "", {from_stage} & " > ") & {to_stage}', returns: text }

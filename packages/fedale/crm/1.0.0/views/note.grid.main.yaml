@@ -1,0 +1,16 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.note.grid.main
+spec:
+  object: fedale.note
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns:
+      - title
+      - { field: body, renderer: truncate, options: { length: 80 } }
+      - companies
+      - people
+      - opportunities
+    sort: { created_at: desc }

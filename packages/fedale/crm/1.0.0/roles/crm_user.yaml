@@ -1,0 +1,18 @@
+format: metadata-driven/v2
+kind: Role
+id: fedale.role.crm_user
+spec:
+  name: ROLE_CRM_USER
+  label: CRM user
+  description: 'Works on companies, people, opportunities, activities, tasks and notes; deletes activities, tasks, notes and the contacts of an opportunity only.'
+  records:
+    - { object: fedale.member, actions: [read] }
+    - { object: fedale.company, actions: [read, create, update] }
+    - { object: fedale.person, actions: [read, create, update] }
+    - { object: fedale.opportunity, actions: [read, create, update] }
+    - { object: fedale.opportunity_contact, actions: [read, create, update, delete] }
+    # Written by the workflows only.
+    - { object: fedale.stage_history, actions: [read] }
+    - { object: fedale.activity, actions: [read, create, update, delete] }
+    - { object: fedale.task, actions: [read, create, update, delete] }
+    - { object: fedale.note, actions: [read, create, update, delete] }

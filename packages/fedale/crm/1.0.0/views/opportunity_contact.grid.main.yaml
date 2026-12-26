@@ -1,0 +1,11 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.opportunity_contact.grid.main
+spec:
+  object: fedale.opportunity_contact
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns: [opportunity, person, role, is_primary]
+    sort: { opportunity: asc }

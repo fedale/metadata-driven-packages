@@ -1,0 +1,11 @@
+format: metadata-driven/v2
+kind: Workflow
+id: fedale.workflow.stage_history_append_only
+spec:
+  name: 'CRM: stage history is append-only'
+  description: 'Refuses any change of a line of the stage history.'
+  definition:
+    trigger: { on: updated, object: fedale.stage_history, when: before }
+    steps:
+      # Who changed it is emptied by the application, not by a write, when a member is deleted.
+      - { key: no, type: refuse, message: 'The stage history cannot be changed.' }

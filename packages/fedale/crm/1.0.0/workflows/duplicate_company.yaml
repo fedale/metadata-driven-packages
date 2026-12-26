@@ -1,0 +1,25 @@
+format: metadata-driven/v2
+kind: Workflow
+id: fedale.workflow.duplicate_company
+spec:
+  name: 'CRM: possible duplicate company'
+  description: 'Tells whoever saved a company that another one has the same domain. The record is saved all the same.'
+  definition:
+    trigger: { on: created_or_updated, object: fedale.company, when: after, fields: [domain] }
+    steps:
+      - { key: given, type: filter, when: { all: [{ field: $trigger.record.domain_key, op: not_empty }, { field: $user.email, op: contains, value: '@' }] } }
+      - key: same
+        type: search_records
+        object: fedale.company
+        where:
+          - { field: domain_key, op: eq, value: '{{ $trigger.record.domain_key }}' }
+          - { field: id, op: neq, value: '{{ $trigger.record.id }}' }
+        limit: 1
+        act_as: ROLE_CRM_AUTOMATION
+      - { key: found, type: filter, when: { field: same.count, op: gt, value: 0 } }
+      - key: tell
+        type: notify
+        to: [{ member: '{{ $user.email }}' }]
+        title: 'Possible duplicate: {{ $trigger.record.name }}'
+        text: '{{ same.first.name }} has the same domain: {{ $trigger.record.domain_key }}.'
+        link: { object: fedale.company, id: '{{ same.first.id }}' }

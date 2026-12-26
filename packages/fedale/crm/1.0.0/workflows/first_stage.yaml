@@ -1,0 +1,19 @@
+format: metadata-driven/v2
+kind: Workflow
+id: fedale.workflow.first_stage
+spec:
+  name: 'CRM: first stage'
+  description: 'The first line of the stage history of a new opportunity, written in the background.'
+  definition:
+    trigger: { on: created, object: fedale.opportunity, when: after }
+    steps:
+      - { key: who, type: search_records, object: fedale.member, where: [{ field: login, op: eq, value: '{{ $user.email }}' }], limit: 1, act_as: ROLE_CRM_AUTOMATION }
+      - key: line
+        type: create_record
+        object: fedale.stage_history
+        act_as: ROLE_CRM_AUTOMATION
+        values:
+          opportunity: '{{ $trigger.record.id }}'
+          to_stage: '{{ $trigger.record.stage }}'
+          changed_at: '{{ $now }}'
+          changed_by: '{{ who.first.id }}'

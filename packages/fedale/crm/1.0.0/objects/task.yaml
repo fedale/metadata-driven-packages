@@ -1,0 +1,42 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.task
+spec:
+  name: task
+  label: Task
+  plural: Tasks
+  label_field: fedale.task.title
+  fields:
+    - { id: fedale.task.title, name: title, type: text, label: Title, required: true }
+    - id: fedale.task.status
+      name: status
+      type: select
+      label: Status
+      settings:
+        default: todo
+        options:
+          - { value: todo, label: To do }
+          - { value: in_progress, label: In progress }
+          - { value: done, label: Done }
+    - { id: fedale.task.due_at, name: due_at, type: date, label: Due, settings: { includeTime: true } }
+    - id: fedale.task.assignee
+      name: assignee
+      type: relation
+      label: Assignee
+      settings: { target: fedale.member, onDelete: set_null, inverseName: tasks, inverseLabel: Tasks }
+    - { id: fedale.task.body, name: body, type: text, label: Text, settings: { multiline: true, maxLength: 10000 } }
+    - id: fedale.task.companies
+      name: companies
+      type: many_to_many
+      label: Companies
+      settings: { target: fedale.company, inverseName: tasks, inverseLabel: Tasks }
+    - id: fedale.task.people
+      name: people
+      type: many_to_many
+      label: People
+      settings: { target: fedale.person, inverseName: tasks, inverseLabel: Tasks }
+    - id: fedale.task.opportunities
+      name: opportunities
+      type: many_to_many
+      label: Opportunities
+      settings: { target: fedale.opportunity, inverseName: tasks, inverseLabel: Tasks }

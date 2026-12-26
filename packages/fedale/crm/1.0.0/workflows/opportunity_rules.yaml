@@ -1,0 +1,81 @@
+format: metadata-driven/v2
+kind: Workflow
+id: fedale.workflow.opportunity_rules
+spec:
+  name: 'CRM: opportunity rules'
+  description: >-
+    Before an opportunity is written: an amount needs its currency, a lost one its reason; a new stage sets the probability
+    (the percentages are here, change them to yours), the date it was closed on and a line of the
+    stage history. Won is always 100%, lost always 0%.
+  definition:
+    # One workflow for all of it: it counts as one run, and its steps see each other's order.
+    trigger: { on: created_or_updated, object: fedale.opportunity, when: before, fields: [stage, probability, amount, currency, lost_reason] }
+    steps:
+      - key: money
+        type: if
+        branches:
+          - when: { all: [{ field: $trigger.record.amount, op: not_empty }, { field: $trigger.record.currency, op: empty }] }
+            steps:
+              - { key: no_currency, type: refuse, message: 'An amount needs its currency.' }
+      # The field is required too, but an update is checked on the fields it sends only: one that
+      # sends the stage alone would pass.
+      - key: reason
+        type: if
+        branches:
+          - when: { all: [{ field: $trigger.record.stage, op: eq, value: lost }, { field: $trigger.record.lost_reason, op: empty }] }
+            steps:
+              - { key: no_reason, type: refuse, message: 'A lost opportunity needs the reason of the loss.' }
+      # Won and lost: whatever was typed, on creation as on any change.
+      - key: closed
+        type: if
+        branches:
+          - when: { field: $trigger.record.stage, op: eq, value: won }
+            steps: [{ key: won, type: set_values, values: { probability: 100 } }]
+          - when: { field: $trigger.record.stage, op: eq, value: lost }
+            steps: [{ key: lost, type: set_values, values: { probability: 0 } }]
+      # The other stages: when the stage changes, or for a new opportunity with no probability.
+      - key: open
+        type: if
+        branches:
+          - when:
+              any:
+                - { all: [{ field: $trigger.action, op: eq, value: update }, { field: $trigger.changed, op: contains, value: stage }] }
+                - { all: [{ field: $trigger.action, op: eq, value: create }, { field: $trigger.record.probability, op: empty }] }
+            steps:
+              - key: percentage
+                type: if
+                branches:
+                  # A stage left out is its default, set after this workflow.
+                  - when: { any: [{ field: $trigger.record.stage, op: empty }, { field: $trigger.record.stage, op: eq, value: new }] }
+                    steps: [{ key: new, type: set_values, values: { probability: 10 } }]
+                  - when: { field: $trigger.record.stage, op: eq, value: screening }
+                    steps: [{ key: screening, type: set_values, values: { probability: 20 } }]
+                  - when: { field: $trigger.record.stage, op: eq, value: meeting }
+                    steps: [{ key: meeting, type: set_values, values: { probability: 40 } }]
+                  - when: { field: $trigger.record.stage, op: eq, value: proposal }
+                    steps: [{ key: proposal, type: set_values, values: { probability: 60 } }]
+      # Closed now, unless the write says when (an import of past opportunities).
+      - key: closing
+        type: if
+        branches:
+          - when:
+              all:
+                - { field: $trigger.record.stage, op: in, value: [won, lost] }
+                - { field: $trigger.changed, op: contains, value: stage }
+                - any:
+                    - { field: $trigger.record.closed_at, op: empty }
+                    - { field: $trigger.changed, op: not_contains, value: closed_at }
+            steps: [{ key: closed_now, type: set_values, values: { closed_at: '{{ $now }}' } }]
+      # The first line, for a new opportunity, is written after it: its record is not there yet.
+      - { key: moved, type: filter, when: { all: [{ field: $trigger.action, op: eq, value: update }, { field: $trigger.changed, op: contains, value: stage }] } }
+      - { key: who, type: search_records, object: fedale.member, where: [{ field: login, op: eq, value: '{{ $user.email }}' }], limit: 1, act_as: ROLE_CRM_AUTOMATION }
+      - key: line
+        type: create_record
+        object: fedale.stage_history
+        act_as: ROLE_CRM_AUTOMATION
+        values:
+          opportunity: '{{ $trigger.record.id }}'
+          from_stage: '{{ $trigger.before.stage }}'
+          to_stage: '{{ $trigger.record.stage }}'
+          changed_at: '{{ $now }}'
+          changed_by: '{{ who.first.id }}'

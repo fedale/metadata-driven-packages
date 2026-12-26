@@ -1,0 +1,55 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.company
+spec:
+  name: company
+  label: Company
+  plural: Companies
+  label_field: fedale.company.name
+  search:
+    fields: [fedale.company.name, fedale.company.domain, fedale.company.vat_number, fedale.company.city]
+  fields:
+    - { id: fedale.company.name, name: name, type: text, label: Name, required: true }
+    - id: fedale.company.status
+      name: status
+      type: select
+      label: Status
+      settings:
+        default: prospect
+        options:
+          - { value: prospect, label: Prospect }
+          - { value: customer, label: Customer }
+          - { value: former_customer, label: Former customer }
+    - id: fedale.company.owner
+      name: owner
+      type: relation
+      label: Owner
+      settings: { target: fedale.member, onDelete: set_null, inverseName: companies, inverseLabel: Companies }
+    # A bare domain, no protocol nor path: a formula could not take them off.
+    - id: fedale.company.domain
+      name: domain
+      type: text
+      label: Domain
+      settings:
+        maxLength: 253
+        pattern: '([A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?\.)+[A-Za-z]([A-Za-z0-9-]*[A-Za-z0-9])'
+        patternMessage: 'The domain alone, without https:// nor a path (e.g. example.com).'
+    # What two companies are compared on.
+    - id: fedale.company.domain_key
+      name: domain_key
+      type: formula
+      label: Domain compared
+      settings:
+        expression: 'if(left(lower({domain}), 4) = "www.", right(lower({domain}), length({domain}) - 4), lower({domain}))'
+        returns: text
+    - { id: fedale.company.linkedin, name: linkedin, type: url, label: LinkedIn }
+    - { id: fedale.company.industry, name: industry, type: text, label: Industry }
+    - { id: fedale.company.vat_number, name: vat_number, type: text, label: VAT number, settings: { maxLength: 30 } }
+    - { id: fedale.company.annual_revenue, name: annual_revenue, type: number, label: Annual revenue, settings: { decimals: 2 } }
+    - { id: fedale.company.revenue_currency, name: revenue_currency, type: currency, label: Revenue currency, settings: { preferred: [EUR, USD, GBP] } }
+    - { id: fedale.company.street, name: street, type: text, label: Street }
+    - { id: fedale.company.street2, name: street2, type: text, label: Street (more) }
+    - { id: fedale.company.city, name: city, type: text, label: City }
+    - { id: fedale.company.postcode, name: postcode, type: text, label: Postal code, settings: { maxLength: 20 } }
+    - { id: fedale.company.state, name: state, type: text, label: State or province }
+    - { id: fedale.company.country, name: country, type: country, label: Country }

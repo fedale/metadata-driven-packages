@@ -1,0 +1,18 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.member
+spec:
+  name: member
+  label: Member
+  plural: Members
+  label_field: fedale.member.name
+  fields:
+    - { id: fedale.member.name, name: name, type: text, label: Name, required: true }
+    # The address of the member's account: what ties the two together.
+    - { id: fedale.member.email, name: email, type: email, label: Email, required: true, unique: true }
+    # An account's address is in lower case: compared with this one, not with the email as typed.
+    - id: fedale.member.login
+      name: login
+      type: formula
+      label: Account
+      settings: { expression: 'lower(trim({email}))', returns: text }

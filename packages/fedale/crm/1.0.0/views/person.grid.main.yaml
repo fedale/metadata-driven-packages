@@ -1,0 +1,20 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.person.grid.main
+spec:
+  object: fedale.person
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns:
+      - full_name
+      - company
+      - job_title
+      - email
+      - phone
+      - owner
+      - { field: contactable, hidden: true }
+      - { field: do_not_contact, hidden: true }
+      - { field: marketing_consent, hidden: true }
+    sort: { full_name: asc }

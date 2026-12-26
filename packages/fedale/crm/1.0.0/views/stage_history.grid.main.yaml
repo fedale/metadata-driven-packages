@@ -1,0 +1,11 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.stage_history.grid.main
+spec:
+  object: fedale.stage_history
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns: [opportunity, from_stage, to_stage, changed_at, changed_by]
+    sort: { changed_at: desc }

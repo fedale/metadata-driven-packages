@@ -1,0 +1,23 @@
+format: metadata-driven/v2
+kind: Package
+id: fedale/crm
+spec:
+  version: 1.0.0
+  label: CRM
+  description: >-
+    Companies, people and sales opportunities, with the contacts of each opportunity and their role,
+    the history of its stages, the activities done, the tasks to do and the notes; two roles, a
+    dashboard of the pipeline and one of each member's own work. Its rules are workflows: an admin
+    activates them after the install (see the README).
+  license: MIT
+  requires:
+    format: metadata-driven/v2
+  resources:
+    - 'objects/*.yaml'
+    - 'views/*.yaml'
+    - 'forms/*.yaml'
+    - 'workflows/*.yaml'
+    - 'roles/*.yaml'
+    - 'dashboards/*.yaml'
+    - 'navigation/*.yaml'
+    - 'translations/*.yaml'

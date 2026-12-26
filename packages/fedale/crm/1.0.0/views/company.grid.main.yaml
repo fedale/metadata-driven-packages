@@ -1,0 +1,21 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.company.grid.main
+spec:
+  object: fedale.company
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns:
+      - name
+      - { field: status, renderer: badge, options: { tones: { prospect: info, customer: success, former_customer: neutral } } }
+      - domain
+      - industry
+      - city
+      - country
+      - owner
+      - { field: vat_number, hidden: true }
+      - { field: annual_revenue, hidden: true }
+      - { field: revenue_currency, hidden: true }
+    sort: { name: asc }
