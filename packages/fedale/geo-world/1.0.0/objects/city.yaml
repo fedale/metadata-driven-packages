@@ -1,0 +1,85 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.city
+spec:
+  name: city
+  label: City
+  plural: Cities
+  label_field: fedale.city.name
+  fields:
+    - id: fedale.city.name
+      name: name
+      type: text
+      label: Name
+      required: true
+      settings:
+        maxLength: 100
+    - id: fedale.city.country
+      name: country
+      type: relation
+      label: Country
+      required: true
+      settings:
+        target: fedale.country
+        onDelete: restrict
+        inverseName: cities
+        inverseLabel: Cities
+    - id: fedale.city.subdivision
+      name: subdivision
+      type: relation
+      label: Region or state
+      required: true
+      settings:
+        target: fedale.subdivision
+        onDelete: restrict
+        inverseName: cities
+        inverseLabel: Cities
+        dependsOn: fedale.city.country
+        dependsVia: fedale.subdivision.country
+    - id: fedale.city.capital
+      name: capital
+      type: select
+      label: Capital of
+      settings:
+        options:
+          - { value: country, label: Its country }
+          - { value: subdivision, label: Its region or state }
+    - id: fedale.city.population
+      name: population
+      type: number
+      label: Population
+      settings:
+        min: 0
+    - id: fedale.city.latitude
+      name: latitude
+      type: number
+      label: Latitude
+      settings:
+        decimals: 5
+        min: -90
+        max: 90
+    - id: fedale.city.longitude
+      name: longitude
+      type: number
+      label: Longitude
+      settings:
+        decimals: 5
+        min: -180
+        max: 180
+    - id: fedale.city.timezone
+      name: timezone
+      type: text
+      label: Time zone
+      settings:
+        maxLength: 50
+    - id: fedale.city.other_names
+      name: other_names
+      type: tags
+      label: Other names
+    - id: fedale.city.code
+      name: code
+      type: text
+      label: GeoNames code
+      unique: true
+      settings:
+        maxLength: 20

@@ -1,0 +1,11 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.country.grid.main
+spec:
+  object: fedale.country
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns: [name, code, continent, currency, other_names, { field: iso3, hidden: true }]
+    sort: { name: asc }

@@ -1,0 +1,3832 @@
+code,name,country,other_names
+AD.02,Canillo,AD,"parrocchia di Canillo|Parròquia de Canillo"
+AD.03,Encamp,AD,"parrocchia di Encamp|Parròquia d'Encamp"
+AD.04,"La Massana",AD,"parrocchia di La Massana|Parròquia de la Massana"
+AD.05,Ordino,AD,"parrocchia di Ordino|Parròquia d'Ordino"
+AD.06,"Sant Julià de Loria",AD,"Sant Julià de Lòria|Parròquia de Sant Julià de Lòria|Sant Julia de Loria"
+AD.07,"Andorra la Vella",AD,"Parròquia d'Andorra la Vella"
+AD.08,Escaldes-Engordany,AD,"parrocchia di Escaldes-Engordany|Parròquia d'Escaldes-Engordany"
+AE.01,"Abu Dhabi",AE,"Emirato di Abu Dhabi|أبو ظبي|ابوظبی"
+AE.02,Ajman,AE,"إمارة عجمان|امارت عجمان"
+AE.03,Dubai,AE,"دبي|امارت دبی"
+AE.04,Fujairah,AE,"إِمَـارَة ٱلْفُجَيْرَة|امارت فجیرة"
+AE.05,"Ras Al Khaimah",AE,"إمارة رأس الخيمة|امارت راس الخیمة"
+AE.06,Sharjah,AE,"إِمَارَة ٱلشَّارِقَة|امارت شارجه"
+AE.07,"Umm Al Quwain",AE,"أم القيوين|امارت ام القیوین"
+AF.01,Badakhshan,AF,"ولایت بدخشان|بدخشان ولايت"
+AF.02,Badghis,AF,"ولایت بادغیس|بادغيس ولايت"
+AF.03,Baghlan,AF,"ولایت بغلان|بغلان ولايت"
+AF.05,Bamyan,AF,"provincia di Bamiyan|ولایت بامیان|باميان ولايت"
+AF.06,Farah,AF,"provincia di Farah|ولایت فراه|فراه ولايت"
+AF.07,Faryab,AF,"ولایت فاریاب|فارياب ولايت"
+AF.08,Ghazni,AF,"provincia di Ghazni|ولایت غزنی|غزني ولايت"
+AF.09,Ghowr,AF,"ولایت غور|غور ولايت"
+AF.10,Helmand,AF,"ولایت هلمند|هلمند ولايت"
+AF.11,Herat,AF,"provincia di Herat|ولایت هرات|هرات ولايت"
+AF.13,Kabul,AF,"provincia di Kabul|ولایت کابل|کابل ولايت"
+AF.14,Kapisa,AF,"ولایت کاپیسا|کاپيسا ولايت"
+AF.17,Logar,AF,"Lowgar|ولایت لوگر|لوګر ولايت"
+AF.18,Nangarhar,AF,"ولایت ننگرهار|د ننګرهار ولايت"
+AF.19,Nimroz,AF,نیمروز
+AF.23,Kandahar,AF,"provincia di Kandahar|ولایت قندهار"
+AF.24,Kunduz,AF,"provincia di Konduz|ولایت کندوز|کندوز ولايت"
+AF.26,Takhar,AF,"ولایت تخار|تخار ولايت"
+AF.27,"Maidan Wardak Province",AF,"ولایت میدان وردک|د میدان وردک ولایت"
+AF.28,Zabul,AF,"Zabol|ولایت زابل|زابل ولايت"
+AF.29,Paktika,AF,"ولایت پکتیکا|پکتيکا ولايت"
+AF.30,Balkh,AF,"ولایت بلخ|بلخ ولايت"
+AF.31,Jowzjan,AF,"ولایت جوزجان|جوزجان ولايت"
+AF.32,Samangan,AF,"ولایت سمنگان|سمنګان ولايت"
+AF.33,"Sar-e Pol Province",AF,"Provincia di Sar-e Pol|ولایت سرپل|سرپل ولايت"
+AF.34,Kunar,AF,"Konar|ولایت کنر|کونړ ولايت"
+AF.35,Laghman,AF,"ولایت لغمان|لغمان ولايت"
+AF.36,Paktia,AF,"ولایت پکتیا|پکتيا ولايت"
+AF.37,Khowst,AF,"provincia di Khowst|ولایت خوست|خوست ولايت"
+AF.38,Nuristan,AF,"Nurestan|ولایت نورستان|نورستان ولايت"
+AF.39,Oruzgan,AF,"ولایت اروزگان|اروزگان ولايت"
+AF.40,Parwan,AF,"ولایت پروان|پروان"
+AF.41,Daykundi,AF,Daikondi|دایکندی|دايکندي
+AF.42,Panjshir,AF,"ولایت پنجشیر|پنجشېر ولايت"
+AG.01,Barbuda,AG,
+AG.03,"Saint George Parish",AG,"Saint George"
+AG.04,"Saint John Parish",AG,"Saint John"
+AG.05,"Saint Mary Parish",AG,"Saint Mary"
+AG.06,"Saint Paul Parish",AG,"Saint Paul"
+AG.07,"Saint Peter Parish",AG,"Saint Peter"
+AG.08,"Saint Philip Parish",AG,"Saint Philip"
+AG.09,Redonda,AG,
+AI.11205389,"Blowing Point",AI,
+AI.11205392,"Sandy Ground",AI,
+AI.11205393,"Sandy Hill",AI,
+AI.11205396,"The Valley",AI,
+AI.11205433,"East End",AI,
+AI.11205436,"North Hill",AI,
+AI.11205437,"West End",AI,
+AI.11205438,"South Hill",AI,
+AI.11205439,"The Quarter",AI,
+AI.11205440,"North Side",AI,
+AI.11205441,"Island Harbour",AI,
+AI.11205442,"George Hill",AI,
+AI.11205443,"Stoney Ground",AI,
+AI.11205444,"The Farrington",AI,
+AL.40,"Berat County",AL,
+AL.41,"Dibër County",AL,"Diber County"
+AL.42,"Durrës County",AL,"Durres County"
+AL.43,"Elbasan County",AL,
+AL.44,"Fier County",AL,
+AL.45,"Gjirokastër County",AL,"Gjirokaster County"
+AL.46,"Korçë County",AL,"Korce County"
+AL.47,"Kukës County",AL,"Kukes County"
+AL.48,"Lezhë County",AL,"Lezhe County"
+AL.49,"Shkodër County",AL,"Shkoder County"
+AL.50,Tirana,AL,
+AL.51,"Vlorë County",AL,"Vlore County"
+AM.01,Aragatsotn,AM,"Aragatsotni Marz"
+AM.02,Ararat,AM,"provincia di Ararat|Արարատի Մարզ"
+AM.03,Armavir,AM,"provincia di Armavir|Արմավիրի Մարզ"
+AM.04,Gegharkunik,AM,Գեղարքունիք
+AM.05,Kotayk,AM,"provincia di Kotayk'|Կոտայքի Մարզ"
+AM.06,Lori,AM,"Լոռու Մարզ"
+AM.07,Shirak,AM,"provincia di Shirak|Շիրակ"
+AM.08,Syunik,AM,"Syunik’i Marz"
+AM.09,Tavush,AM,"provincia di Tavowš|Տավուշի"
+AM.10,"Vayots Dzor",AM,"Vayots’ Dzori Marz"
+AM.11,Yerevan,AM,"Erevan|Քաղաք Երէվան"
+AO.01,Benguela,AO,"provincia di Benguela|Província de Benguela"
+AO.02,Bíe,AO,Bie
+AO.03,Cabinda,AO,"Provincia di Cabinda"
+AO.05,"Cuanza Norte",AO,"provincia di Cuanza Nord"
+AO.06,"Kwanza Sul",AO,"provincia di Cuanza Sud|Cuanza-Sul"
+AO.07,Cunene,AO,"provincia del Cunene"
+AO.08,Huambo,AO,"provincia di Huambo|Província do Huambo"
+AO.09,Huíla,AO,"provincia di Huíla|Huila"
+AO.12,Malanje,AO,"provincia di Malanje|Província de Malanje"
+AO.13,Namibe,AO,"provincia di Namibe"
+AO.14,Moxico,AO,"provincia di Moxico"
+AO.15,Uíge,AO,"provincia di Uíge|Província do Uíge|Uige"
+AO.16,Zaire,AO,"provincia dello Zaire"
+AO.17,"Luanda Norte",AO,"provincia di Lunda Nord|Lunda Norte"
+AO.18,"Lunda Sul",AO,"provincia di Lunda Sud|Lunda-Sul"
+AO.19,Bengo,AO,"provincia del Bengo"
+AO.20,Luanda,AO,"provincia di Luanda|Província de Luanda"
+AO.CBG,Cubango,AO,
+AO.CUB,"Cuando Province",AO,
+AO.ICB,"Icolo e Bengo Province",AO,
+AO.MLE,"Moxico Leste Province",AO,
+AR.01,"Buenos Aires",AR,
+AR.02,Catamarca,AR,"Provincia de Catamarca"
+AR.03,Chaco,AR,"Provincia del Chaco"
+AR.04,Chubut,AR,"Provincia del Chubut"
+AR.05,Cordoba,AR,"Córdoba|Provincia de Córdoba|Provinz Córdoba"
+AR.06,Corrientes,AR,"Provincia de Corrientes"
+AR.07,"Buenos Aires F.D.",AR,"Ciudad Autónoma de Buenos Aires"
+AR.08,"Entre Rios",AR,"Entre Ríos|Provincia de Entre Ríos"
+AR.09,Formosa,AR,"Provincia de Formosa"
+AR.10,Jujuy,AR,"Provincia de Jujuy"
+AR.11,"La Pampa",AR,"Provincia de La Pampa"
+AR.12,"La Rioja",AR,"Provincia de La Rioja"
+AR.13,Mendoza,AR,"Provincia de Mendoza"
+AR.14,Misiones,AR,"Provincia de Misiones"
+AR.15,Neuquen,AR,"Neuquén|Provincia del Neuquén"
+AR.16,"Rio Negro",AR,"Río Negro|Provincia de Río Negro"
+AR.17,Salta,AR,"Provincia de Salta"
+AR.18,"San Juan",AR,"Provincia de San Juan"
+AR.19,"San Luis",AR,"Provincia de San Luis"
+AR.20,"Santa Cruz",AR,"Provincia de Santa Cruz"
+AR.21,"Santa Fe",AR,"Provincia de Santa Fe"
+AR.22,"Santiago del Estero",AR,"Provincia de Santiago del Estero"
+AR.23,"Tierra del Fuego",AR,"provincia di Terra del Fuoco|Provinz Tierra del Fuego"
+AR.24,Tucuman,AR,"Tucumán|Provincia de Tucumán"
+AS.010,"Eastern District",AS,
+AS.020,Manu'a,AS,
+AS.030,"Rose Island",AS,
+AS.040,"Swains Island",AS,
+AS.050,"Western District",AS,
+AT.01,Burgenland,AT,Gradišće
+AT.02,Carinthia,AT,Carinzia|Kärnten|Koruška
+AT.03,"Lower Austria",AT,"Bassa Austria|Niederösterreich|Donja Austrija"
+AT.04,"Upper Austria",AT,"Alta Austria|Oberösterreich|Gornja Austrija"
+AT.05,Salzburg,AT,"Stato di Salisburgo|Land Salzburg"
+AT.06,Styria,AT,Stiria|Steiermark|Štajerska
+AT.07,Tyrol,AT,Tirolo|Tirol
+AT.08,Vorarlberg,AT,
+AT.09,Vienna,AT,"Stato di Vienna|Bundesland Wien|Beč"
+AU.01,"Australian Capital Territory",AU,"Territorio della Capitale Australiana"
+AU.02,"New South Wales",AU,"Nuovo Galles del Sud"
+AU.03,"Northern Territory",AU,"Territorio del Nord"
+AU.04,Queensland,AU,
+AU.05,"South Australia",AU,
+AU.06,Tasmania,AU,
+AU.07,Victoria,AU,
+AU.08,"Western Australia",AU,"Australia Occidentale"
+AW.00,Aruba,AW,
+AX.211,Mariehamn,AX,
+AX.212,"Ålands landsbygd",AX,"Alands landsbygd"
+AX.213,"Ålands skärgård",AX,"Alands skaergard"
+AZ.01,Abşeron,AZ,"Апшеронский район|Abseron"
+AZ.02,Ağcabǝdi,AZ,"Aghjabadi Rayon"
+AZ.03,Ağdam,AZ,"Ağdam Rayonu|Agdam"
+AZ.04,Ağdaş,AZ,Agdas
+AZ.05,Ağstafa,AZ,Agstafa
+AZ.06,"Agsu District",AZ,"distretto di Ağsu|Ağsu rayonu|Ахсуйский район"
+AZ.07,Shirvan,AZ,Şirvan
+AZ.08,Astara,AZ,"distretto di Astara|Astara rayonu|Астаринский район"
+AZ.09,Baki,AZ,Баку
+AZ.10,"Balakan District",AZ,"distretto di Balakən|Balakən rayonu|Балакенский район"
+AZ.11,Barda,AZ,"distretto di Bərdə|Bərdə Rayonu|Бардинский район"
+AZ.12,Beyləqan,AZ,Beylaqan
+AZ.13,"Bilasuvar District",AZ,"distretto di Biləsuvar|Biləsuvar rayonu|Билясуварский район"
+AZ.14,Jabrayil,AZ,"distretto di Cəbrayıl|Cəbrayıl|Джебраильский район"
+AZ.15,Jalilabad,AZ,"distretto di Cəlilabad|Cəlilabad rayonu|Джалилабадский район"
+AZ.16,Daşkǝsǝn,AZ,"Dashkasan Rayon"
+AZ.17,Shabran,AZ,"distretto di Şabran|Şabran rayonu|Шабранский район"
+AZ.18,"Fuzuli District",AZ,"distretto di Füzuli|Füzuli Rayonu|Физулинский район"
+AZ.19,"Gadabay District",AZ,"distretto di Gədəbəy|Gədəbəy rayonu|Кедабекский район"
+AZ.20,Gǝncǝ,AZ,"Гянджа|Ganja City"
+AZ.21,"Goranboy District",AZ,"distretto di Goranboy|Goranboy Rayonu|Геранбойский район"
+AZ.22,Göyçay,AZ,Goeycay
+AZ.23,Hacıqabul,AZ,Haciqabul
+AZ.24,İmişli,AZ,Imisli
+AZ.25,"Ismayilli District",AZ,"distretto di İsmayıllı|İsmayıllı rayonu|Исмаиллинский район"
+AZ.26,Kalbajar,AZ,"distretto di Kəlbəcər|Kəlbəcər|Кельбаджарский район"
+AZ.27,"Kurdamir District",AZ,"distretto di Kürdəmir|Kürdəmir rayonu|Кюрдамирский район"
+AZ.28,"Lachin Rayon",AZ,"Laçın Rayonu"
+AZ.29,Lənkəran,AZ,Lankaran
+AZ.30,"Lankaran Sahari",AZ,Lənkəran
+AZ.31,"Lerik District",AZ,"distretto di Lerik|Lerik rayonu|Лерикский район"
+AZ.32,Masally,AZ,"distretto di Masallı|Masallı rayonu|Масаллинский район"
+AZ.33,"Mingacevir City",AZ,"Mingəçevir şəhəri"
+AZ.34,Naftalan,AZ,"Naftalan Şəhəri"
+AZ.35,Nakhchivan,AZ,"Repubblica Autonoma di Nakhchivan|Naxçıvan Muxtar Respublikası|Нахичеванская Автономная Республика"
+AZ.36,Neftçala,AZ,Neftcala
+AZ.37,Oğuz,AZ,Oguz
+AZ.38,"Qabala District",AZ,"distretto di Qəbələ|Qəbələ rayonu|Габалинский район"
+AZ.39,Qax,AZ,
+AZ.40,Qazax,AZ,
+AZ.41,Qobustan,AZ,
+AZ.42,Quba,AZ,
+AZ.43,Qubadlı,AZ,Qubadli
+AZ.44,"Qusar District",AZ,"distretto di Qusar|Qusar rayonu|Гусарский район"
+AZ.45,Saatlı,AZ,Saatli
+AZ.46,"Sabirabad District",AZ,"distretto di Sabirabad|Sabirabad rayonu|Сабирабадский район"
+AZ.47,Shaki,AZ,Şəki
+AZ.48,"Shaki City",AZ,Şəki
+AZ.49,"Salyan District",AZ,"distretto di Salyan|Salyan rayonu|Сальянский район"
+AZ.50,Şamaxı,AZ,Samaxi
+AZ.51,Şǝmkir,AZ,"Shamkir Rayon"
+AZ.52,Samux,AZ,
+AZ.53,Siyǝzǝn,AZ,"Siazan Rayon"
+AZ.54,Sumqayit,AZ,Сумгаит
+AZ.55,Shusha,AZ,Şuşa
+AZ.56,"Shusha City",AZ,"Şuşa Şəhəri"
+AZ.57,"Tartar District",AZ,"distretto di Tərtər|Tərtər rayonu|Тертерский район"
+AZ.58,"Tovuz District",AZ,"distretto di Tovuz|Tovuz rayonu|Товузский район"
+AZ.59,Ucar,AZ,
+AZ.60,Xaçmaz,AZ,Xacmaz
+AZ.61,Xankǝndi,AZ,"Xankəndi Şəhəri|Xankandi Sahari"
+AZ.62,"Goygol Rayon",AZ,"Göygöl Rayon"
+AZ.63,Xızı,AZ,Xizi
+AZ.64,Khojaly,AZ,"Xocalı Rayonu"
+AZ.65,Khojavend,AZ,"distretto di Xocavənd|Xocavənd Rayonu|Ходжавендский район"
+AZ.66,"Yardimli District",AZ,"distretto di Yardımlı|Yardımlı rayonu|Ярдымлинский район"
+AZ.67,Yevlax,AZ,
+AZ.68,"Yevlax City",AZ,"Yevlax Şəhəri|Евлах"
+AZ.69,"Zangilan District",AZ,"distretto di Zəngilan|Zəngilan rayonu|Зангеланский район"
+AZ.70,"Zaqatala District",AZ,"distretto di Zaqatala|Zaqatala rayonu|Закатальский район"
+AZ.71,Zardab,AZ,"Zərdab|Зардобский Район"
+BA.01,"Federation of B&H",BA,"Federazione di Bosnia ed Erzegovina|Federacija Bosne i Hercegovine"
+BA.02,Srpska,BA,"Repubblica Serba di Bosnia ed Erzegovina|Republika Srpska"
+BA.BRC,Brčko,BA,"Distretto di Brčko|Brčko distrikt|Distrikt Brčko|Brcko"
+BB.01,"Christ Church",BB,
+BB.02,"Saint Andrew",BB,
+BB.03,"Saint George",BB,
+BB.04,"Saint James",BB,
+BB.05,"Saint John",BB,
+BB.06,"Saint Joseph",BB,
+BB.07,"Saint Lucy",BB,
+BB.08,"Saint Michael",BB,
+BB.09,"Saint Peter",BB,
+BB.10,"Saint Philip",BB,
+BB.11,"Saint Thomas",BB,
+BD.81,"Dhaka Division",BD,"divisione di Dacca|ঢাকা"
+BD.82,"Khulna Division",BD,"divisione di Khulna|খুলনা"
+BD.83,"Rajshahi Division",BD,"divisione di Rajshahi|Rājshāhi Bibhag"
+BD.84,Chittagong,BD,"Divisione di Chittagong|Chôţţogram"
+BD.85,"Barisal Division",BD,"divisione di Barisal|বরিশাল বিভাগ"
+BD.86,"Sylhet Division",BD,"divisione di Sylhet|Sylhet Bibhag"
+BD.87,"Rangpur Division",BD,"divisione di Rangpur|রংপুর বিভাগ"
+BD.H,"Mymensingh Division",BD,
+BE.BRU,"Brussels Capital",BE,"Regione di Bruxelles-Capitale|Brussels Hoofdstedelijk Gewest|Bruxelles-Capitale"
+BE.VLG,Flanders,BE,"Regione fiamminga|Vlaams Gewest|Région Flamande"
+BE.WAL,Wallonia,BE,"Regione Vallone|Waals Gewest|Wallonie"
+BF.01,"Boucle du Mouhoun",BF,"regione di Boucle du Mouhoun"
+BF.02,"Cascades Region",BF,"regione delle Cascate|Cascades"
+BF.03,Centre,BF,"regione del Centro"
+BF.04,Centre-Est,BF,"regione del Centro-Est"
+BF.05,Centre-Nord,BF,"regione del Centro-Nord"
+BF.06,Centre-Ouest,BF,"regione del Centro-Ovest"
+BF.07,Centre-Sud,BF,"regione del Centro-Sud"
+BF.08,Est,BF,"regione dell'Est"
+BF.09,Hauts-Bassins,BF,"regione degli Alti Bacini"
+BF.10,Nord,BF,"regione del Nord|région Nord"
+BF.11,Plateau-Central,BF,"regione dell'Altopiano Centrale"
+BF.12,Sahel,BF,"regione del Sahel"
+BF.13,Sud-Ouest,BF,"regione del Sud-Ovest"
+BG.38,Blagoevgrad,BG,"Област Благоевград"
+BG.39,Burgas,BG,"Област Бургас"
+BG.40,Dobrich,BG,"Област Добрич"
+BG.41,Gabrovo,BG,"Distretto di Gabrovo|Област Габрово|Gabrova"
+BG.42,Sofia-Capital,BG,"Област София град"
+BG.43,Haskovo,BG,"Област Хасково"
+BG.44,Kardzhali,BG,"Област Кърджали"
+BG.45,Kyustendil,BG,"Област Кюстендил"
+BG.46,Lovech,BG,"Област Ловеч"
+BG.47,Montana,BG,"Област Монтана"
+BG.48,Pazardzhik,BG,"Област Пазарджик"
+BG.49,Pernik,BG,"Област Перник"
+BG.50,Pleven,BG,"Област Плевен"
+BG.51,Plovdiv,BG,Пловдив
+BG.52,Razgrad,BG,"Област Разград"
+BG.53,Ruse,BG,"Област Русе"
+BG.54,Shumen,BG,"Област Шумен"
+BG.55,Silistra,BG,"Област Силистра"
+BG.56,Sliven,BG,"Област Сливен"
+BG.57,Smolyan,BG,"Област Смолян"
+BG.58,Sofia,BG,"Distretto di Sofia|Софийска област|Sofya"
+BG.59,"Stara Zagora",BG,"Област Стара Загора"
+BG.60,Targovishte,BG,"Област Търговище"
+BG.61,Varna,BG,"Област Варна"
+BG.62,"Veliko Tarnovo",BG,"Област Велико Търново"
+BG.63,Vidin,BG,"Област Видин"
+BG.64,Vratsa,BG,"Област Враца"
+BG.65,Yambol,BG,"Област Ямбол"
+BH.15,Muharraq,BH,"Governatorato di Muharraq|اَلْمُحَرَّق|استان محرق"
+BH.16,Manama,BH,"Governatorato della Capitale|محافظة العاصمة|استان عاصمه"
+BH.17,"Southern Governorate",BH,"Governatorato Meridionale|المحافظة الجنوبية|جنوبیه"
+BH.19,Northern,BH,"Governatorato Settentrionale|المحافظة الشمالية|شمالیه"
+BI.09,Bubanza,BI,"provincia di Bubanza|iProvense ya Bubanza"
+BI.10,Bururi,BI,"provincia di Bururi|iProvense ya Bururi"
+BI.11,Cankuzo,BI,"provincia di Cankuzo|iProvense ya Cankuzo"
+BI.12,Cibitoke,BI,"provincia di Cibitoke|iProvense ya Cibitoke"
+BI.13,Gitega,BI,"provincia di Gitega|iProvense ya Gitega"
+BI.15,Kayanza,BI,"provincia di Kayanza|iProvense ya Kayanza"
+BI.16,Kirundo,BI,"provincia di Kirundo|iProvense ya Kirundo"
+BI.17,Makamba,BI,"provincia di Makamba|Province de Makamba|iProvense ya Makamba"
+BI.18,Muyinga,BI,"provincia di Muyinga|iProvense ya Muyinga"
+BI.19,Ngozi,BI,"provincia di Ngozi|Province de Ngozi|iProvense ya Ngozi"
+BI.20,Rutana,BI,"provincia di Rutana|iProvense ya Rutana"
+BI.21,Ruyigi,BI,"provincia di Ruyigi|iProvense ya Ruyigi"
+BI.22,Muramvya,BI,"provincia di Muramvya|Province de Muramvya|iProvense ya Muramvya"
+BI.24,"Bujumbura Mairie",BI,"provincia di Bujumbura Mairie|IProvense ya Bujumbura Mairie"
+BI.25,"Bujumbura Rural",BI,"provincia di Bujumbura Rurale|IProvense ya Bujumbura Rural"
+BI.26,Rumonge,BI,"provincia di Rumonge|IProvense ya Rumonge"
+BJ.07,Alibori,BJ,"dipartimento di Alibori"
+BJ.08,Atakora,BJ,"dipartimento di Atakora|Atacora"
+BJ.09,Atlantique,BJ,"dipartimento dell'Atlantico"
+BJ.10,Borgou,BJ,"dipartimento di Borgou"
+BJ.11,Collines,BJ,"dipartimento delle Colline"
+BJ.12,Kouffo,BJ,"dipartimento di Kouffo|Couffo"
+BJ.13,Donga,BJ,"dipartimento di Donga"
+BJ.14,Littoral,BJ,"dipartimento del Litorale"
+BJ.15,Mono,BJ,"dipartimento di Mono"
+BJ.16,Ouémé,BJ,"dipartimento di Ouémé|Oueme"
+BJ.17,Plateau,BJ,"dipartimento dell'Altopiano"
+BJ.18,Zou,BJ,"dipartimento di Zou"
+BL.00,"Saint Barthelemy",BL,Saint-Barthélemy
+BM.01,Devonshire,BM,
+BM.02,Hamilton,BM,
+BM.03,"Hamilton city",BM,"Cidade de Hamilton"
+BM.04,Paget,BM,
+BM.05,Pembroke,BM,
+BM.06,"Saint George",BM,
+BM.07,"Saint Georgeʼs",BM,"Saint George's Parish"
+BM.08,Sandys,BM,
+BM.09,Smithʼs,BM,"Smith's Parish"
+BM.10,Southampton,BM,
+BM.11,Warwick,BM,
+BN.01,Belait,BN,"Daerah Belait"
+BN.02,"Brunei-Muara District",BN,"distretto di Brunei-Muara|Daerah Brunei dan Muara"
+BN.03,Temburong,BN,"Daerah Temburong"
+BN.04,Tutong,BN,"Daerah Tutong"
+BO.01,"Chuquisaca Department",BO,"dipartimento di Chuquisaca|Departamento de Chuquisaca|Chuqichaka suyu"
+BO.02,Cochabamba,BO,"Departamento de Cochabamba"
+BO.03,"Beni Department",BO,"dipartimento di Beni|Departamento del Beni|Beni suyu"
+BO.04,"La Paz Department",BO,"La Paz|Departamento de La Paz|Chuqiyapu suyu"
+BO.05,Oruro,BO,"dipartimento di Oruro|Departamento de Oruro|Uru Uru suyu"
+BO.06,Pando,BO,"Departamento de Pando"
+BO.07,"Potosí Department",BO,"dipartimento di Potosí|Departamento de Potosí|P'utuqsi suyu|Potosi Department"
+BO.08,"Santa Cruz Department",BO,"dipartimento di Santa Cruz|Departamento de Santa Cruz|Santa Krus suyu"
+BO.09,"Tarija Department",BO,"dipartimento di Tarija|Departamento de Tarija|Tarija suyu"
+BQ.BO,Bonaire,BQ,Boneiru
+BQ.SB,Saba,BQ,"Openbaar Lichaam Saba"
+BQ.SE,"Sint Eustatius",BQ,"Openbaar Lichaam Sint Eustatius"
+BR.01,Acre,BR,"Estado de Acre"
+BR.02,Alagoas,BR,"Estado de Alagoas"
+BR.03,Amapá,BR,"Estado de Amapá|Amapa"
+BR.04,Amazonas,BR,"Estado de Amazonas"
+BR.05,Bahia,BR,Bahía
+BR.06,Ceará,BR,"Estado de Ceará|Ceara"
+BR.07,"Federal District",BR,"Distretto Federale|Distrito Federal"
+BR.08,"Espírito Santo",BR,"Estado de Espírito Santo|Espirito Santo"
+BR.11,"Mato Grosso do Sul",BR,"Estado de Mato Grosso do Sul|Mato Grosso del Sur"
+BR.13,Maranhão,BR,"Estado de Maranhão|Maranhao"
+BR.14,"Mato Grosso",BR,"Estado de Mato Grosso"
+BR.15,"Minas Gerais",BR,"Stato di Minas Gerais|Estado de Minas Gerais"
+BR.16,Pará,BR,"Estado de Pará|Para"
+BR.17,Paraíba,BR,"Estado de Paraíba|Paraiba"
+BR.18,Paraná,BR,"Estado de Paraná|Parana"
+BR.20,Piauí,BR,"Estado de Piauí|Piaui"
+BR.21,"Rio de Janeiro",BR,"Estado de Río de Janeiro"
+BR.22,"Rio Grande do Norte",BR,"Estado de Río Grande del Norte"
+BR.23,"Rio Grande do Sul",BR,"Estado de Río Grande del Sur"
+BR.24,Rondônia,BR,"Estado de Rondonia|Rondonia"
+BR.25,Roraima,BR,"Estado de Roraima"
+BR.26,"Santa Catarina",BR,"Estado de Santa Catarina"
+BR.27,"São Paulo",BR,"San Paolo|Estado de São Paulo|Sao Paulo"
+BR.28,Sergipe,BR,"Estado de Sergipe"
+BR.29,Goiás,BR,"Estado de Goiás|Goias"
+BR.30,Pernambuco,BR,"Stato di Pernambuco|Estado de Pernambuco"
+BR.31,Tocantins,BR,"Estado de Tocantins"
+BS.05,Bimini,BS,
+BS.06,"Cat Island",BS,Cat
+BS.10,Exuma,BS,
+BS.13,Inagua,BS,"Great Inagua"
+BS.15,"Long Island",BS,
+BS.16,Mayaguana,BS,
+BS.18,"Ragged Island",BS,
+BS.22,"Harbour Island",BS,
+BS.23,"New Providence",BS,
+BS.24,Acklins,BS,
+BS.25,Freeport,BS,
+BS.32,"Berry Islands",BS,"Distretto di Berry Islands"
+BS.35,"San Salvador",BS,
+BS.36,"Black Point",BS,"Distretto di Black Point"
+BS.37,"Central Abaco",BS,
+BS.38,"Central Andros",BS,
+BS.39,"Central Eleuthera",BS,
+BS.40,"Crooked Island and Long Cay",BS,
+BS.41,"East Grand Bahama",BS,
+BS.42,"Grand Cay",BS,
+BS.43,"Hope Town",BS,
+BS.44,"Mangrove Cay",BS,
+BS.45,"Moore’s Island",BS,"Moore's Island"
+BS.46,"North Abaco",BS,
+BS.47,"North Andros",BS,
+BS.48,"North Eleuthera",BS,
+BS.49,"Rum Cay",BS,
+BS.50,"South Abaco",BS,
+BS.51,"South Andros",BS,
+BS.52,"South Eleuthera",BS,
+BS.53,"Spanish Wells",BS,
+BS.54,"West Grand Bahama",BS,
+BT.05,"Bumthang District",BT,བུམ་ཐང་རྫོང་ཁག་
+BT.06,Chukha,BT,ཆུ་ཁ་རྫོང་ཁག་
+BT.07,"Tsirang District",BT,
+BT.08,Dagana,BT,དར་དཀར་ན་རྫོང་ཁག་
+BT.09,"Sarpang District",BT,
+BT.10,Haa,BT,ཧཱ་རྫོང་ཁག་
+BT.11,Lhuntse,BT,ལྷུན་རྩེ་རྫོང་ཁག་
+BT.12,Mongar,BT,མོང་སྒར་རྫོང་ཁག་
+BT.13,Paro,BT,སྤ་རོ་རྫོང་ཁག་
+BT.14,Pemagatshel,BT,པད་མ་དགའ་ཚལ་རྫོང་ཁག་
+BT.15,Punakha,BT,
+BT.16,"Samtse District",BT,
+BT.17,"Samdrup Jongkhar",BT,
+BT.18,"Zhemgang District",BT,
+BT.19,"Trashigang District",BT,
+BT.20,"Thimphu District",BT,
+BT.21,Tongsa,BT,
+BT.22,"Wangdi Phodrang",BT,
+BT.23,Gasa,BT,མགར་ས་རྫོང་ཁག་
+BT.24,"Trashi Yangste",BT,
+BW.01,Central,BW,"distretto Centrale|Kgaolo ya Legare"
+BW.03,Ghanzi,BW,"distretto di Ghanzi|Kgaolo ya Ghanzi"
+BW.04,Kgalagadi,BW,"distretto di Kgalagadi|Kgalagadi le dikgaolo tse di mabapi"
+BW.05,Kgatleng,BW,"distretto di Kgatleng"
+BW.06,Kweneng,BW,"distretto di Kweneng|Kweneng District"
+BW.08,North-East,BW,
+BW.09,South-East,BW,
+BW.10,Ngwaketsi,BW,"distretto Meridionale|Motsana wa Molapowabojang"
+BW.11,North-West,BW,"distretto Nordoccidentale"
+BW.12,Chobe,BW,
+BW.13,"City of Francistown",BW,
+BW.14,Gaborone,BW,
+BW.15,Jwaneng,BW,
+BW.16,Lobatse,BW,
+BW.17,"Selibe Phikwe",BW,
+BW.18,"Sowa Town",BW,
+BY.01,Brest,BY,"Брэсцкая Вобласць|Брестская Область"
+BY.02,"Homyel’ Voblasc’",BY,"Гомельская вобласць|Gomelskaya Oblast|Homyel' Voblasc'"
+BY.03,Grodnenskaya,BY,"Гродзенская Вобласць|Гродненская Область"
+BY.04,"Minsk City",BY,Minsk|Мінск|Минск
+BY.05,Minsk,BY,"Regione di Minsk|Мінская Вобласць|Минская Область"
+BY.06,Mogilev,BY,"Магілёўская Вобласць|Могилевская область"
+BY.07,Vitebsk,BY,"Regione di Vicebsk|Віцебская Вобласць|Витебская Область"
+BZ.01,"Belize District",BZ,"distretto di Belize|Distrito de Belice"
+BZ.02,"Cayo District",BZ,"distretto di Cayo|Distrito de Cayo"
+BZ.03,"Corozal District",BZ,"distretto di Corozal|Distrito de Corozal"
+BZ.04,"Orange Walk District",BZ,"distretto di Orange Walk|Distrito de Orange Walk"
+BZ.05,"Stann Creek",BZ,"distretto di Stann Creek|Distrito de Stann Creek"
+BZ.06,"Toledo District",BZ,"distretto di Toledo|Distrito de Toledo"
+CA.01,Alberta,CA,
+CA.02,"British Columbia",CA,"Columbia Britannica|Colombie-Britannique"
+CA.03,Manitoba,CA,
+CA.04,"New Brunswick",CA,"Nuovo Brunswick|Nouveau-Brunswick"
+CA.05,"Newfoundland and Labrador",CA,Terre-Neuve-et-Labrador
+CA.07,"Nova Scotia",CA,"Nuova Scozia|Nouvelle-Écosse"
+CA.08,Ontario,CA,ᐋᓐᑎᐅᕆᔪ
+CA.09,"Prince Edward Island",CA,"Isola del Principe Edoardo|Île-du-Prince-Édouard"
+CA.10,Quebec,CA,Québec
+CA.11,Saskatchewan,CA,
+CA.12,Yukon,CA,
+CA.13,"Northwest Territories",CA,"Territoires du Nord-Ouest"
+CA.14,Nunavut,CA,ᓄᓇᕗᑦ
+CC.00,"Cocos Islands",CC,"Isole Cocos (Keeling)|Kepulauan Cocos (Keeling)"
+CD.02,Équateur,CD,"provincia dell'Equatore|Equateur"
+CD.04,"East Kasai",CD,"Kasaï-Oriental|Kasai ya Monyɛlɛ"
+CD.06,Kinshasa,CD,
+CD.08,Bas-Congo,CD,
+CD.10,Maniema,CD,"provincia di Maniema"
+CD.11,"North Kivu",CD,"provincia del Kivu Nord|Nord-Kivu|Kivu ya Nole"
+CD.12,"South Kivu",CD,"provincia del Kivu Sud|Sud-Kivu|Kivu ya Sidi"
+CD.13,Bas-Uele,CD,"provincia del Basso Uele|Wɛlɛ ya Nsé"
+CD.14,Haut-Katanga,CD,
+CD.15,Haut-Lomami,CD,
+CD.16,Haut-Uele,CD,"Haut-Uélé|Wɛlɛ ya Likólo"
+CD.17,Ituri,CD,"provincia dell'Ituri"
+CD.18,Kasai,CD,
+CD.19,Kwango,CD,
+CD.20,Kwilu,CD,"Provincia di Kwilu"
+CD.21,Lomami,CD,
+CD.22,Lualaba,CD,
+CD.23,Kasai-Central,CD,"Provincia del Kasai Centrale|Kasaï central"
+CD.24,Mai-Ndombe,CD,"Provincia di Mai-Ndombe"
+CD.25,Mongala,CD,
+CD.26,Nord-Ubangi,CD,"Province du Nord-Ubangi"
+CD.27,Sankuru,CD,"Provincia di Sankuru"
+CD.28,Sud-Ubangi,CD,"Province du Sud-Ubangi"
+CD.29,Tanganyika,CD,"provincia di Tanganyika"
+CD.30,Tshopo,CD,"Provincia di Tshopo"
+CD.31,Tshuapa,CD,"Provincia di Tshuapa"
+CF.01,Bamingui-Bangoran,CF,"prefettura di Bamingui-Bangoran|Sêse tî kömändâ-kötä tî Bamïngï-Bangoran"
+CF.02,Basse-Kotto,CF,"prefettura di Basse-Kotto|Sêse tî kömändâ-kötä tî Do-Kötö"
+CF.03,Haute-Kotto,CF,"prefettura di Haute-Kotto|Sêse tî kömändâ-kötä tî Tö-Kötö"
+CF.04,Mambéré-Kadéï,CF,"prefettura di Mambéré-Kadéï|Sêse tî kömändâ-kötä tî Mambere-Kadei|Mambere-Kadei"
+CF.05,Haut-Mbomou,CF,"prefettura di Haut-Mbomou|Sêse tî kömändâ-kötä tî Tö-Mbömü"
+CF.06,Kémo,CF,"prefettura di Kémo|Sêse tî kömändâ-kötä tî Kemö|Kemo"
+CF.07,Lobaye,CF,"prefettura di Lobaye|Sêse tî kömändâ-kötä tî Lobâye"
+CF.08,Mbomou,CF,"Prefettura di Mbomou|Sêse tî kömändâ-kötä tî Mbömü"
+CF.09,Nana-Mambéré,CF,"prefettura di Nana-Mambéré|Sêse tî kömändâ-kötä tî Nanä-Mambere|Nana-Mambere"
+CF.11,Ouaka,CF,"prefettura di Ouaka|Sêse tî kömändâ-kötä tî Wäkä"
+CF.12,Ouham,CF,"prefettura di Ouham|Sêse tî kömändâ-kötä tî Wâmo"
+CF.13,Ouham-Pendé,CF,"prefettura di Ouham-Pendé|Sêse tî kömändâ-kötä tî Wâmo-Pendë|Ouham-Pende"
+CF.14,Vakaga,CF,"prefettura di Vakaga|Sêse tî kömändâ-kötä tî Vakaga"
+CF.15,Nana-Grébizi,CF,Nana-Grebizi
+CF.16,Sangha-Mbaéré,CF,"prefettura di Sangha-Mbaéré|Sêse tî kömändâ-kötä tî Sangä-Mbaere|Sangha-Mbaere"
+CF.17,Ombella-M'Poko,CF,"prefettura di Ombella-M'Poko|Sêse tî kömändâ-kötä tî Ömbëlä-Pökö"
+CF.18,Bangui,CF,
+CF.19,Mambéré,CF,Mambere
+CF.20,Ouham-Fafa,CF,
+CF.21,Lim-Pendé,CF,Lim-Pende
+CG.01,Bouenza,CG,"Dipartimento di Bouenza|Buenza"
+CG.04,Kouilou,CG,"Dipartimento di Kouilou|Kuilu"
+CG.05,Lékoumou,CG,"Dipartimento di Lékoumou|Lekumu|Lekoumou"
+CG.06,Likouala,CG,"Dipartimento di Likouala"
+CG.07,Niari,CG,"Dipartimento di Niari"
+CG.08,Plateaux,CG,"Dipartimento degli Altopiani"
+CG.10,Sangha,CG,"Dipartimento di Sangha|département de la Sangha"
+CG.11,Pool,CG,"Dipartimento di Pool"
+CG.12,Brazzaville,CG,
+CG.13,Cuvette,CG,"Dipartimento di Cuvette|Kuvete"
+CG.14,Cuvette-Ouest,CG,"Dipartimento di Cuvette-Ovest|Kuvete ya Wesete"
+CG.15,Pointe-Noire,CG,Ndindi
+CH.AG,Aargau,CH,"Canton Argovia|Kanton Aargau|Canton d’Argovie"
+CH.AI,"Appenzell Innerrhoden",CH,"Canton Appenzello Interno|Kanton Appenzell Innerrhoden|Canton d’Appenzell Rhoden-Intérieur"
+CH.AR,"Appenzell Ausserrhoden",CH,"Canton Appenzello Esterno|Kanton Appenzell Ausserrhoden|Canton d’Appenzell Rhoden-Extérieur"
+CH.BE,Bern,CH,"Canton Berna|Kanton Bern|Canton de Berne"
+CH.BL,Basel-Landschaft,CH,"Canton Basilea Campagna|Kanton Basel-Landschaft|Canton de Bâle-Campagne"
+CH.BS,Basel-City,CH,"Canton Basilea Città|Kanton Basel-Stadt|Canton de Bâle-Ville"
+CH.FR,Fribourg,CH,"Canton Friburgo|Kanton Freiburg|Canton de Fribourg"
+CH.GE,Geneva,CH,"Canton Ginevra|Kanton Genf|Canton de Genève"
+CH.GL,Glarus,CH,"Canton Glarona|Kanton Glarus|Canton de Glaris"
+CH.GR,Grisons,CH,"Cantone dei Grigioni|Kanton Graubünden|Canton des Grisons"
+CH.JU,Jura,CH,"Canton Giura|Kanton Jura|Canton du Jura"
+CH.LU,Lucerne,CH,"Canton Lucerna|Kanton Luzern|Canton de Lucerne"
+CH.NE,Neuchâtel,CH,"Cantone Neuchâtel|Kanton Neuenburg|Canton de Neuchâtel|Neuchatel"
+CH.NW,Nidwalden,CH,"Canton Nidvaldo|Kanton Nidwalden|Canton de Nidwald"
+CH.OW,Obwalden,CH,"Canton Obvaldo|Kanton Obwalden|Canton d’Obwald"
+CH.SG,"Saint Gallen",CH,"Canton San Gallo|Kanton St. Gallen|Canton de Saint-Gall"
+CH.SH,Schaffhausen,CH,"Canton Sciaffusa|Kanton Schaffhausen|Canton de Schaffhouse"
+CH.SO,Solothurn,CH,"Canton Soletta|Kanton Solothurn|Canton de Soleure"
+CH.SZ,Schwyz,CH,"Canton Svitto|Kanton Schwyz|Canton de Schwytz"
+CH.TG,Thurgau,CH,"Canton Turgovia|Kanton Thurgau|Canton de Thurgovie"
+CH.TI,Ticino,CH,"Canton Ticino|Kanton Tessin|Canton du Tessin"
+CH.UR,Uri,CH,"Canton Uri|Kanton Uri|Canton d’Uri"
+CH.VD,Vaud,CH,"Canton Vaud|Kanton Waadt|Canton de Vaud"
+CH.VS,Valais,CH,"Canton Vallese|Kanton Wallis|Canton du Valais"
+CH.ZG,Zug,CH,"Canton di Zugo|Kanton Zug|Canton de Zoug"
+CH.ZH,Zurich,CH,"Cantone di Zurigo|Kanton Zürich|Canton de Zurich"
+CI.76,"Bas-Sassandra District",CI,"Distretto di Bas-Sassandra|District du Bas-Sassandra"
+CI.77,"Denguélé District",CI,"Distretto di Denguélé|District du Denguélé|Denguele District"
+CI.78,Montagnes,CI,"District des Montagnes"
+CI.81,"Lacs District",CI,"Distretto di Lacs|District des Lacs"
+CI.82,"Lagunes District",CI,"Distretto di Lagunes|District des Lagunes"
+CI.87,"Savanes District",CI,"Distretto di Savanes|District des Savanes"
+CI.90,"Vallée du Bandama District",CI,"Distretto di Vallée du Bandama|District de la Vallée du Bandama|Vallee du Bandama District"
+CI.92,"Zanzan District",CI,"Distretto di Zanzan|District du Zanzan"
+CI.93,"Abidjan Autonomous District",CI,
+CI.94,"Comoé District",CI,"District du Comoé|Comoe District"
+CI.95,Goh-Djiboua,CI,"District du Gôh-Djiboua"
+CI.96,Sassandra-Marahoue,CI,"District du Sassandra-Marahoué"
+CI.97,Woroba,CI,"District du Woroba"
+CI.98,Yamoussoukro,CI,
+CK.11695124,Aitutaki,CK,
+CK.11695126,Atiu,CK,
+CK.11695127,Mangaia,CK,
+CK.11695384,Manihiki,CK,
+CK.11695385,Ma'uke,CK,
+CK.11695386,Mitiaro,CK,
+CK.11695387,Palmerston,CK,
+CK.11695388,Penrhyn,CK,
+CK.11695389,Pukapuka,CK,
+CK.11695390,Rakahanga,CK,
+CK.11695425,Rarotonga,CK,
+CL.01,Valparaiso,CL,"Región de Valparaíso"
+CL.02,Aysén,CL,"Región Aysén del General Carlos Ibáñez del Campo|Aysen"
+CL.03,Antofagasta,CL,"Región de Antofagasta"
+CL.04,Araucania,CL,"Región de la Araucanía"
+CL.05,Atacama,CL,"Región de Atacama"
+CL.06,Biobio,CL,"Región del Biobío"
+CL.07,"Coquimbo Region",CL,"regione di Coquimbo|Región de Coquimbo"
+CL.08,"O'Higgins Region",CL,"regione del Libertador General Bernardo O'Higgins|Región del Libertador General Bernardo O'Higgins"
+CL.10,"Region of Magallanes",CL,"Región de Magallanes y de la Antártica Chilena"
+CL.11,"Maule Region",CL,"Región del Maule"
+CL.12,"Santiago Metropolitan",CL,"regione Metropolitana di Santiago|Región Metropolitana de Santiago de Chile"
+CL.14,"Los Lagos Region",CL,"regione di Los Lagos|Región de Los Lagos"
+CL.15,Tarapacá,CL,"regione di Tarapacá|Región de Tarapacá|Tarapaca"
+CL.16,"Arica y Parinacota Region",CL,"regione di Arica e Parinacota|Región de Arica y Parinacota"
+CL.17,"Los Ríos Region",CL,"regione di Los Ríos|Región de Los Ríos|Los Rios Region"
+CL.18,Ñuble,CL,"Regione di Ñuble|Región de Ñuble|Nuble"
+CM.04,East,CM,"regione dell'Est|Est"
+CM.05,Littoral,CM,"regione del Litorale"
+CM.07,North-West,CM,"Province du Nord-Ouest"
+CM.08,West,CM,"regione dell'Ovest|Province de l'Ouest"
+CM.09,South-West,CM,Sud-Ouest
+CM.10,Adamaoua,CM,"regione di Adamaoua"
+CM.11,Centre,CM,"regione Centrale"
+CM.12,"Far North",CM,"regione dell'Estremo Nord|Extreme-Nord"
+CM.13,North,CM,"regione del Nord|Région du Nord"
+CM.14,South,CM,"regione del Sud|Sud"
+CN.00,China,CN,Cina|中国
+CN.01,Anhui,CN,安徽
+CN.02,Zhejiang,CN,浙江
+CN.03,Jiangxi,CN,江西
+CN.04,Jiangsu,CN,江苏
+CN.05,Jilin,CN,吉林
+CN.06,Qinghai,CN,青海
+CN.07,Fujian,CN,福建省
+CN.08,Heilongjiang,CN,黑龙江
+CN.09,Henan,CN,河南
+CN.10,Hebei,CN,河北省
+CN.11,Hunan,CN,湖南
+CN.12,Hubei,CN,湖北
+CN.13,Xinjiang,CN,新疆
+CN.14,Tibet,CN,西藏自治区
+CN.15,Gansu,CN,甘肃
+CN.16,Guangxi,CN,广西
+CN.18,Guizhou,CN,贵州
+CN.19,Liaoning,CN,辽宁
+CN.20,"Inner Mongolia",CN,"Mongolia Interna|内蒙古"
+CN.21,Ningxia,CN,宁夏
+CN.22,Beijing,CN,北京市
+CN.23,Shanghai,CN,上海市
+CN.24,Shanxi,CN,山西
+CN.25,Shandong,CN,山东
+CN.26,Shaanxi,CN,陕西|陝西
+CN.28,Tianjin,CN,天津市
+CN.29,Yunnan,CN,云南
+CN.30,Guangdong,CN,广东
+CN.31,Hainan,CN,海南
+CN.32,Sichuan,CN,四川
+CN.33,Chongqing,CN,重庆市
+CO.01,"Amazonas Department",CO,"dipartimento di Amazonas|Departamento del Amazonas"
+CO.02,Antioquia,CO,"dipartimento di Antioquia"
+CO.03,"Arauca Department",CO,"dipartimento di Arauca|Arauca"
+CO.04,Atlántico,CO,Atlantico
+CO.08,Caquetá,CO,Caqueta
+CO.09,"Cauca Department",CO,"dipartimento di Cauca|Cauca"
+CO.10,"Cesar Department",CO,"dipartimento di Cesar|Cesar"
+CO.11,Chocó,CO,Choco
+CO.12,Córdoba,CO,Cordoba
+CO.14,"Guaviare Department",CO,"dipartimento di Guaviare|Guaviare"
+CO.15,"Guainía Department",CO,"dipartimento di Guainía|Guainía|Guainia Department"
+CO.16,"Huila Department",CO,"dipartimento di Huila|Huila"
+CO.17,"La Guajira Department",CO,"dipartimento di La Guajira|La Guajira"
+CO.19,"Meta Department",CO,"dipartimento di Meta|Departamento del Meta"
+CO.20,Nariño,CO,Narino
+CO.21,"Norte de Santander Department",CO,"dipartimento di Norte de Santander|Norte de Santander"
+CO.22,"Putumayo Department",CO,"dipartimento di Putumayo|Putumayo"
+CO.23,"Quindío Department",CO,"dipartimento di Quindío|Departamento del Quindío|Quindio Department"
+CO.24,"Risaralda Department",CO,"dipartimento di Risaralda|Risaralda"
+CO.25,"San Andres y Providencia",CO,"San Andrés y Providencia"
+CO.26,"Santander Department",CO,"dipartimento di Santander|Santander"
+CO.27,"Sucre Department",CO,"dipartimento di Sucre|Sucre"
+CO.28,"Tolima Department",CO,"dipartimento di Tolima|Tolima"
+CO.29,"Valle del Cauca Department",CO,"dipartimento di Valle del Cauca|Valle del Cauca"
+CO.30,Vaupés,CO,Vaupes
+CO.31,"Vichada Department",CO,"dipartimento di Vichada|Departamento del Vichada"
+CO.32,"Casanare Department",CO,"dipartimento di Casanare|Casanare"
+CO.33,Cundinamarca,CO,"dipartimento di Cundinamarca"
+CO.34,"Bogota D.C.",CO,"Bogotá D.C."
+CO.35,Bolívar,CO,Bolivar
+CO.36,Boyacá,CO,Boyaca
+CO.37,"Caldas Department",CO,"dipartimento di Caldas|Caldas"
+CO.38,"Magdalena Department",CO,"dipartimento di Magdalena|Magdalena"
+CR.01,"Alajuela Province",CR,"provincia di Alajuela|Provincia de Alajuela"
+CR.02,"Cartago Province",CR,"provincia di Cartago|Provincia de Cartago"
+CR.03,"Guanacaste Province",CR,"provincia di Guanacaste|Provincia de Guanacaste"
+CR.04,"Heredia Province",CR,"provincia di Heredia|Provincia de Heredia"
+CR.06,"Limón Province",CR,"Provincia di Limón|Provincia de Limón|Limon Province"
+CR.07,"Puntarenas Province",CR,"provincia di Puntarenas|Provincia de Puntarenas"
+CR.08,"San José",CR,"San Jose"
+CU.01,"Pinar del Río",CU,"Pinar del Rio"
+CU.02,Havana,CU,"Provincia de La Habana"
+CU.03,"Matanzas Province",CU,"provincia di Matanzas|provincia de Matanzas"
+CU.04,"Isla de la Juventud",CU,
+CU.05,Camagüey,CU,Camaguey
+CU.07,"Ciego de Ávila Province",CU,"provincia di Ciego de Ávila|Provincia de Ciego de Ávila|Ciego de Avila Province"
+CU.08,"Cienfuegos Province",CU,"provincia di Cienfuegos|Provincia de Cienfuegos"
+CU.09,"Granma Province",CU,"provincia di Granma|provincia de Granma"
+CU.10,"Guantánamo Province",CU,"provincia di Guantánamo|provincia de Guantánamo|Guantanamo Province"
+CU.12,"Holguín Province",CU,"provincia di Holguín|Provincia de Holguín|Holguin Province"
+CU.13,"Las Tunas Province",CU,"provincia di Las Tunas|Provincia de Las Tunas"
+CU.14,"Sancti Spíritus Province",CU,"provincia di Sancti Spíritus|Provincia de Sancti Spíritus|Sancti Spiritus Province"
+CU.15,"Santiago de Cuba Province",CU,"provincia di Santiago di Cuba|Provincia de Santiago de Cuba"
+CU.16,"Villa Clara Province",CU,"provincia di Villa Clara|Provincia de Villa Clara"
+CU.AR,Artemisa,CU,"provincia di Artemisa|Provincia de Artemisa"
+CU.MA,Mayabeque,CU,"provincia di Mayabeque|Provincia de Mayabeque"
+CV.01,"Boa Vista",CV,
+CV.02,Brava,CV,
+CV.04,Maio,CV,
+CV.05,Paul,CV,
+CV.07,"Ribeira Grande",CV,
+CV.08,Sal,CV,"Concelho do Sal"
+CV.11,"São Vicente",CV,"Sao Vicente"
+CV.13,Mosteiros,CV,
+CV.14,Praia,CV,
+CV.15,"Santa Catarina",CV,
+CV.16,"Santa Cruz",CV,
+CV.17,"São Domingos",CV,"Sao Domingos"
+CV.18,"São Filipe",CV,"Sao Filipe"
+CV.19,"São Miguel",CV,"Sao Miguel"
+CV.20,Tarrafal,CV,
+CV.21,"Porto Novo",CV,
+CV.22,"Ribeira Brava",CV,
+CV.23,"Ribeira Grande de Santiago",CV,
+CV.24,"Santa Catarina do Fogo",CV,
+CV.25,"São Lourenço dos Órgãos",CV,"Sao Lourenco dos Orgaos"
+CV.26,"São Salvador do Mundo",CV,"Sao Salvador do Mundo"
+CV.27,"Tarrafal de São Nicolau",CV,"Tarrafal de Sao Nicolau"
+CW.00,Curacao,CW,Curaçao|Kòrsou
+CX.00,"Christmas Island",CX,"Isola Christmas|圣诞岛|Pulau Krismas"
+CY.01,Ammochostos,CY,"distretto di Famagosta|Επαρχία Αμμοχώστου|Magosa İlçesi"
+CY.02,Keryneia,CY,"distretto di Kyrenia|Επαρχία Κερύνειας|Girne İlçesi"
+CY.03,Larnaka,CY,"distretto di Larnaca|Επαρχία Λάρνακας|Larnaka İlçesi"
+CY.04,Nicosia,CY,"distretto di Nicosia|Επαρχία Λευκωσίας|Lefkoşa İlçesi"
+CY.05,Limassol,CY,"distretto di Limassol|Επαρχία Λεμεσού|Limasol İlçesi"
+CY.06,Pafos,CY,"distretto di Pafo|Επαρχία Πάφου|Baf İlçesi"
+CZ.52,Prague,CZ,"Praga|Hlavní město Praha"
+CZ.78,"South Moravian",CZ,"Moravia meridionale|Jihomoravský kraj|Juhomoravský kraj"
+CZ.79,"South Bohemian Region",CZ,"Boemia meridionale|Jihočeský kraj|Juhočeský kraj"
+CZ.80,Vysocina,CZ,"Kraj Vysočina"
+CZ.81,"Carlsbad Region",CZ,"Karlovarský kraj"
+CZ.82,"Hradec Králové Region",CZ,"Královéhradecký kraj|Hradec Kralove Region"
+CZ.83,"Liberec Region",CZ,"Liberecký kraj"
+CZ.84,"Olomouc Region",CZ,"Olomoucký kraj"
+CZ.85,"Moravian-Silesian Region",CZ,"Moravskoslezský kraj"
+CZ.86,"Pardubice Region",CZ,"Pardubický kraj"
+CZ.87,"Plzeň Region",CZ,"Plzeňský kraj|Plzen Region"
+CZ.88,"Central Bohemia",CZ,"Boemia centrale|Středočeský kraj|Stredočeský kraj"
+CZ.89,"Ústí nad Labem Region",CZ,"Ústecký kraj|Usti nad Labem Region"
+CZ.90,Zlín,CZ,"Zlínský kraj|Zlin"
+DE.01,Baden-Wurttemberg,DE,Baden-Württemberg
+DE.02,Bavaria,DE,Baviera|Bayern
+DE.03,Bremen,DE,"Città libera anseatica di Brema|Freie Hansestadt Bremen"
+DE.04,Hamburg,DE,"Città-Stato di Amburgo|Freie und Hansestadt Hamburg"
+DE.05,Hesse,DE,Assia|Hessen
+DE.06,"Lower Saxony",DE,"Bassa Sassonia|Niedersachsen"
+DE.07,"North Rhine-Westphalia",DE,"Renania Settentrionale-Vestfalia|Nordrhein-Westfalen"
+DE.08,Rheinland-Pfalz,DE,Renania-Palatinato
+DE.09,Saarland,DE,
+DE.10,Schleswig-Holstein,DE,
+DE.11,Brandenburg,DE,Brandeburgo
+DE.12,Mecklenburg-Vorpommern,DE,"Meclemburgo-Pomerania Anteriore"
+DE.13,Saxony,DE,Sassonia|Sachsen
+DE.14,Saxony-Anhalt,DE,Sassonia-Anhalt|Sachsen-Anhalt
+DE.15,Thuringia,DE,Turingia|Thüringen
+DE.16,"State of Berlin",DE,"Stato di Berlino|Land Berlin"
+DJ.01,"Ali Sabieh",DJ,"regione di Ali Sabieh|إقليم علي صبيح"
+DJ.04,Obock,DJ,"regione di Obock|Cercle d'Obock|إقليم أوبوك"
+DJ.05,Tadjourah,DJ,"regione di Tagiura|إقليم تجرة"
+DJ.06,Dikhil,DJ,"regione di Dikhil|إقليم دخيل"
+DJ.07,Djibouti,DJ,"مدينة جيبوتي"
+DJ.08,Arta,DJ,"regione di Arta|إقليم عرتا"
+DK.17,"Capital Region",DK,"Region Hovedstaden"
+DK.18,"Central Jutland",DK,"Jutland centrale|Region Midtjylland|Región Miðjútland"
+DK.19,"North Denmark",DK,"Jutland settentrionale|Region Nordjylland|Región Norðurjútland"
+DK.20,Zealand,DK,"Selandia|Region Sjælland|Región Sæland"
+DK.21,"South Denmark",DK,"Danimarca meridionale|Region Syddanmark|Región Suðurdanmark"
+DM.02,"Saint Andrew Parish",DM,"Parrocchia di Saint Andrew"
+DM.03,"Saint David Parish",DM,"Parrocchia di Saint David"
+DM.04,"Saint George Parish",DM,"Parrocchia di Saint George"
+DM.05,"Saint John Parish",DM,"Parrocchia di Saint John"
+DM.06,"Saint Joseph Parish",DM,"Parrocchia di Saint Joseph"
+DM.07,"Saint Luke Parish",DM,"Parrocchia di Saint Luke"
+DM.08,"Saint Mark Parish",DM,"Parrocchia di Saint Mark"
+DM.09,"Saint Patrick Parish",DM,"Parrocchia di Saint Patrick"
+DM.10,"Saint Paul Parish",DM,"Parrocchia di Saint Paul"
+DM.11,"Saint Peter Parish",DM,"Parrocchia di Saint Peter"
+DO.01,"Azua Province",DO,"provincia di Azua|Provincia de Azua"
+DO.02,"Baoruco Province",DO,"provincia di Baoruco|Bahoruco"
+DO.03,"Barahona Province",DO,"provincia di Barahona|Barahona"
+DO.04,Dajabón,DO,"Provincia Dajabón|Dajabon"
+DO.06,"Duarte Province",DO,"provincia di Duarte|Duarte"
+DO.08,"Espaillat Province",DO,"provincia di Espaillat|Espaillat"
+DO.09,Independencia,DO,"provincia di Independencia"
+DO.10,"La Altagracia Province",DO,"provincia di La Altagracia|La Altagracia"
+DO.11,"Elías Piña",DO,"Provincia Elías Piña|Elias Pina"
+DO.12,"La Romana",DO,"provincia di La Romana"
+DO.14,"María Trinidad Sánchez",DO,"Maria Trinidad Sanchez"
+DO.15,"Monte Cristi Province",DO,"provincia di Montecristi|Monte Cristi"
+DO.16,"Pedernales Province",DO,"provincia di Pedernales|Pedernales"
+DO.18,"Puerto Plata",DO,"provincia di Puerto Plata"
+DO.19,"Hermanas Mirabal",DO,
+DO.20,Samaná,DO,"provincia di Samaná|Distrito de Samana|Samana"
+DO.21,"Sánchez Ramírez",DO,"Sanchez Ramirez"
+DO.23,"San Juan Province",DO,"provincia di San Juan|Provincia de San Juan"
+DO.24,"San Pedro de Macorís",DO,"provincia di San Pedro de Macorís|San Pedro de Macoris"
+DO.25,"Santiago Province",DO,"provincia di Santiago|Provincia de Santiago"
+DO.26,"Santiago Rodríguez",DO,"Provincia Santiago Rodríguez|Santiago Rodriguez"
+DO.27,"Valverde Province",DO,"provincia di Valverde|Valverde"
+DO.28,"El Seíbo",DO,"Provincia El Seibo|El Seibo"
+DO.29,"Hato Mayor Province",DO,"provincia di Hato Mayor|Hato Mayor"
+DO.30,"La Vega",DO,"Provincia La Vega"
+DO.31,"Monseñor Nouel",DO,"Provincia Monseñor Nouel|Monsenor Nouel"
+DO.32,"Monte Plata Province",DO,"provincia di Monte Plata|Monte Plata"
+DO.33,"San Cristóbal",DO,"Provincia San Cristóbal|San Cristobal"
+DO.34,Nacional,DO,"Distrito de Santo Domingo"
+DO.35,Peravia,DO,"Provincia Peravia"
+DO.36,"San José de Ocoa",DO,"San Jose de Ocoa"
+DO.37,"Santo Domingo Province",DO,"provincia di Santo Domingo|Provincia Santo Domingo"
+DZ.01,Algiers,DZ,"provincia di Algeri|ولاية الجزائر"
+DZ.03,Batna,DZ,"provincia di Batna|ولاية باتنة"
+DZ.04,Constantine,DZ,"provincia di Costantina|ولاية قسنطينة"
+DZ.06,Medea,DZ,"ولاية المدية"
+DZ.07,Mostaganem,DZ,"provincia di Mostaganem|ولاية مستغانم"
+DZ.09,Oran,DZ,"provincia di Orano|ولاية وهران"
+DZ.10,Saida,DZ,"ولاية سعيدة"
+DZ.12,Sétif,DZ,"provincia di Sétif|ولاية سطيف|Setif"
+DZ.13,Tiaret,DZ,"provincia di Tiaret|ولاية تيارت"
+DZ.14,"Tizi Ouzou",DZ,"provincia di Tizi Ouzou|ولاية تيزي وزو"
+DZ.15,Tlemcen,DZ,"provincia di Tlemcen|ولاية تلمسان"
+DZ.18,Béjaïa,DZ,"ولاية بجاية|Bejaia"
+DZ.19,Biskra,DZ,"provincia di Biskra|ولاية بسكرة"
+DZ.20,Blida,DZ,"provincia di Blida|ولاية البليدة"
+DZ.21,Bouira,DZ,"provincia di Bouira|ولاية البويرة"
+DZ.22,Djelfa,DZ,"provincia di Djelfa|ولاية الجلفة"
+DZ.23,Guelma,DZ,"provincia di Guelma|ولاية قالمة"
+DZ.24,Jijel,DZ,"provincia di Jijel|ولاية جيجل"
+DZ.25,Laghouat,DZ,"provincia di Laghouat|ولاية الأغواط"
+DZ.26,Mascara,DZ,"provincia di Mascara|ولاية معسكر"
+DZ.27,M'Sila,DZ,"provincia di M'Sila|ولاية المسيلة"
+DZ.29,"Oum el Bouaghi",DZ,"provincia di Oum el-Bouaghi|ولاية أم البواقي"
+DZ.30,"Sidi Bel Abbès",DZ,"provincia di Sidi Bel Abbes|ولاية سيدي بلعباس|Sidi Bel Abbes"
+DZ.31,Skikda,DZ,"provincia di Skikda|ولاية سكيكدة"
+DZ.33,Tébessa,DZ,"provincia di Tébessa|ولاية تبسة|Tebessa"
+DZ.34,Adrar,DZ,"provincia di Adrar|ولاية أدرار"
+DZ.35,"Aïn Defla",DZ,"provincia di 'Ayn Defla|ولاية عين الدفلى|Ain Defla"
+DZ.36,"Aïn Témouchent",DZ,"provincia di Aïn Témouchent|ولاية عين تموشنت|Ain Temouchent"
+DZ.37,Annaba,DZ,"provincia di Annaba|ولاية عنابة"
+DZ.38,Béchar,DZ,"provincia di Béchar|ولاية بشار|Bechar"
+DZ.39,"Bordj Bou Arréridj",DZ,"provincia di Bordj Bou Arreridj|ولاية برج بوعريريج|Bordj Bou Arreridj"
+DZ.40,Boumerdes,DZ,"ولاية بومرداس"
+DZ.41,Chlef,DZ,"provincia di Chlef|ولاية الشلف"
+DZ.42,"El Bayadh",DZ,"provincia di El Bayadh|ولاية البيض"
+DZ.43,"El Oued",DZ,"provincia di El Oued|ولاية الوادي"
+DZ.44,"El Tarf",DZ,"provincia di El Tarf|ولاية الطارف"
+DZ.45,Ghardaia,DZ,"ولاية غرداية"
+DZ.46,Illizi,DZ,"provincia di Illizi|ولاية إليزي"
+DZ.47,Khenchela,DZ,"provincia di Khenchela|ولاية خنشلة"
+DZ.48,Mila,DZ,"provincia di Mila|ولاية ميلة"
+DZ.49,Naama,DZ,"provincia di Naâma|ولاية النعامة"
+DZ.50,Ouargla,DZ,"provincia di Ouargla|ولاية ورقلة"
+DZ.51,Relizane,DZ,"provincia di Relizane|ولاية غليزان"
+DZ.52,"Souk Ahras",DZ,"provincia di Souk Ahras|ولاية سوق أهراس"
+DZ.53,Tamanrasset,DZ,"provincia di Tamanrasset|ولاية تمنراست"
+DZ.54,Tindouf,DZ,"provincia di Tindouf|ولاية تندوف"
+DZ.55,Tipaza,DZ,"ولاية تيبازة"
+DZ.56,Tissemsilt,DZ,"provincia di Tissemsilt|ولاية تسمسيلت"
+DZ.BA,"Beni Abbes",DZ,"Provincia di Béni Abbès|بني عباس"
+DZ.BB,"Bordj Badji Mokhtar",DZ,"برج باجي مختار"
+DZ.DJ,Djanet,DZ,جانت
+DZ.EM,"El Menia",DZ,المنيعة
+DZ.IG,"In Guezzam",DZ,"عين قزام"
+DZ.IS,"In Salah",DZ,"عين صالح"
+DZ.MG,"El Mghair",DZ,المغير
+DZ.OD,"Ouled Djellal",DZ,"أولاد جلال"
+DZ.TG,Touggourt,DZ,تقرت
+DZ.TM,Timimoun,DZ,تيميمون
+EC.01,Galápagos,EC,"Archipiélago de Galápagos|Galapagos"
+EC.02,Azuay,EC,"provincia di Azuay"
+EC.03,Bolívar,EC,Bolivar
+EC.04,Canar,EC,"Provincia de Cañar"
+EC.05,Carchi,EC,"provincia del Carchi"
+EC.06,"Chimborazo Province",EC,"provincia del Chimborazo|Provincia de Chimborazo"
+EC.07,Cotopaxi,EC,
+EC.08,"El Oro",EC,"provincia di El Oro"
+EC.09,Esmeraldas,EC,"provincia di Esmeraldas"
+EC.10,Guayas,EC,"provincia del Guayas"
+EC.11,Imbabura,EC,"provincia dell'Imbabura"
+EC.12,Loja,EC,"provincia di Loja"
+EC.13,"Los Ríos",EC,"Provincia de Los Ríos|Los Rios"
+EC.14,Manabí,EC,Manabi
+EC.15,"Morona-Santiago Province",EC,"provincia di Morona-Santiago|Morona Santiago"
+EC.17,"Pastaza Province",EC,"provincia del Pastaza|Provincia de Pastaza"
+EC.18,Pichincha,EC,"provincia del Pichincha"
+EC.19,"Tungurahua Province",EC,"provincia del Tungurahua|Provincia de Tungurahua"
+EC.20,"Zamora Chinchipe",EC,"provincia di Zamora Chinchipe"
+EC.22,Sucumbíos,EC,Sucumbios
+EC.23,Napo,EC,"provincia del Napo"
+EC.24,"Orellana Province",EC,"provincia di Orellana|Provincia de Orellana"
+EC.25,"Santa Elena",EC,"provincia di Santa Elena|Provincia de Santa Elena"
+EC.26,"Santo Domingo de los Tsáchilas",EC,"provincia di Santo Domingo de los Tsáchilas|Santo Domingo de los Tsachilas"
+EE.01,Harjumaa,EE,"Harju maakond|Харьюмаа"
+EE.02,Hiiumaa,EE,"Hiiu maakond|Хийумаа"
+EE.03,Ida-Virumaa,EE,"Ida-Viru maakond|Ида-Вирумаа"
+EE.04,Järvamaa,EE,"Järva maakond|Ярвамаа|Jaervamaa"
+EE.05,Jõgevamaa,EE,"Jõgeva maakond|Йыгевамаа|Jogevamaa"
+EE.07,Lääne,EE,"Lääne maakond|Ляэнемаа|Laeaene"
+EE.08,Lääne-Virumaa,EE,"Lääne-Viru maakond|Ляэне-Вирумаа|Laeaene-Virumaa"
+EE.11,Pärnumaa,EE,"Pärnu maakond|Пярнумаа|Paernumaa"
+EE.12,Põlvamaa,EE,"Põlva maakond|Пылвамаа|Polvamaa"
+EE.13,Raplamaa,EE,"Rapla maakond|Рапламаа"
+EE.14,Saare,EE,"Saaremaa|Saare maakond|Сааремаа"
+EE.18,Tartu,EE,"Tartu maakond|Тартумаа"
+EE.19,Valgamaa,EE,"Valga maakond|Валгамаа"
+EE.20,Viljandimaa,EE,"Viljandi maakond|Вильяндимаа"
+EE.21,Võrumaa,EE,"Võru maakond|Вырумаа|Vorumaa"
+EG.01,Dakahlia,EG,"Governatorato di Daqahliyya|محافظة الدقهلية|Dakahleya"
+EG.02,"Red Sea",EG,"Governatorato del Mar Rosso|محافظة البحر الأحمر|Mer Rouge"
+EG.03,Beheira,EG,"Governatorato di Buhayra|محافظة البحيرة"
+EG.04,Faiyum,EG,"Governatorato di Faiyum|محافظة الفيوم|Fayoum"
+EG.05,Gharbia,EG,"Governatorato di Gharbiyya|محافظة الغربية|Gharbeya"
+EG.06,Alexandria,EG,"Governatorato di Alessandria|الاسكندرية|Alexandrie"
+EG.07,Ismailia,EG,"Governatorato di Ismailia|محافظة الإسماعيلية|Gouvernorat d'Ismaïlia"
+EG.08,Giza,EG,"Governatorato di Giza|محافظة الجيزة|Gizeh"
+EG.09,Monufia,EG,"Governatorato di al-Manufiyya|محافظة المنوفية|Menufeya"
+EG.10,Minya,EG,"Governatorato di Minya|محافظة المنيا"
+EG.11,Cairo,EG,"Governatorato del Cairo|محافظة القاهرة|Le Caire"
+EG.12,Qalyubia,EG,"Governatorato di al-Qalyūbiyya|محافظة القليوبية|Qalyubiya"
+EG.13,"New Valley",EG,"Governatorato di Wadi al-Jadid|محافظة الوادي الجديد|la Nouvelle-Vallée"
+EG.14,Sharqia,EG,"محافظة الشرقية|Charqia"
+EG.15,Suez,EG,"Governatorato di Suez|محافظة السويس"
+EG.16,Aswan,EG,"Governatorato di Assuan|محافظة أسوان|Assouan"
+EG.17,Asyut,EG,"Governatorato di Asyut|محافظة أسيوط|Assiout"
+EG.18,"Beni Suweif",EG,"محافظة بني سويف|Béni Souef"
+EG.19,"Port Said",EG,"Governatorato di Porto Said|محافظة بور سعيد|Port-Saïd"
+EG.20,Damietta,EG,"Governatorato di Damietta|محافظة دمياط|Damiette"
+EG.21,"Kafr el-Sheikh",EG,"Governatorato di Kafr el-Sheikh|محافظة كفر الشيخ|Gouvernorat de Kafr el-Cheik"
+EG.22,Matruh,EG,"Governatorato di Matruh|محافظة مطروح|Gouvernorat de Matrouh"
+EG.23,Qena,EG,"Governatorato di Qena|محافظة قنا"
+EG.24,Sohag,EG,"Governatorato di Sohag|محافظة سوهاج"
+EG.26,"South Sinai",EG,"Governatorato del Sinai del Sud|محافظة جنوب سيناء|Sinaï Sud"
+EG.27,"North Sinai",EG,"Governatorato del Sinai del Nord|محافظة شمال سيناء|Sinaï Nord"
+EG.28,Luxor,EG,"Governatorato di Luxor|محافظة الأقصر|Louxor"
+EH.00,"Western Sahara",EH,"Sahara Occidentale|الصحراء الغربية"
+ER.01,Anseba,ER,"regione dell'Anseba|إقليم أنسبا"
+ER.02,Debub,ER,"regione del Sud|منطقة الجنوب"
+ER.03,"Southern Red Sea",ER,"Regione del Mar Rosso Meridionale|إقليم البحر الأحمر الجنوبي"
+ER.04,Gash-Barka,ER,"regione di Gasc-Barca|القاش وبركة"
+ER.05,Maekel,ER,"regione Centrale|المنطقة المركزية"
+ER.06,"Northern Red Sea",ER,"Regione del Mar Rosso Settentrionale|إقليم شمال البحر الأحمر"
+ES.07,"Balearic Islands",ES,"Isole Baleari|Comunidad Autónoma de las Islas Baleares|Illes Balears"
+ES.27,"La Rioja",ES,"Comunidad Autónoma de La Rioja"
+ES.29,Madrid,ES,"Comunidad Autónoma de Madrid|Comunitat de Madrid"
+ES.31,Murcia,ES,"Provincia di Murcia|Región de Murcia|Múrcia"
+ES.32,Navarre,ES,"Navarra|Comunidad Foral de Navarra"
+ES.34,Asturias,ES,Asturie|Astúries
+ES.39,Cantabria,ES,"Comunidad Autónoma de Cantabria|Cantàbria"
+ES.51,Andalusia,ES,"Comunidad Autónoma de Andalucía"
+ES.52,Aragon,ES,"Aragona|Comunidad Autónoma de Aragón|Aragó"
+ES.53,"Canary Islands",ES,"Isole Canarie|Comunidad Autónoma de Canarias|Illes Canàries"
+ES.54,"Castille-La Mancha",ES,"Castiglia-La Mancia|Comunidad Autónoma de Castilla-La Mancha|Castella i la Manxa"
+ES.55,"Castille and León",ES,"Castiglia e León|Comunidad Autónoma de Castilla y León|Castella i Lleó|Castille and Leon"
+ES.56,Catalonia,ES,"Catalogna|Comunidad Autónoma de Cataluña|Catalunya"
+ES.57,Extremadura,ES,"Estremadura|Comunidad Autónoma de Extremadura"
+ES.58,Galicia,ES,"Galizia|Comunidad Autónoma de Galicia|Galícia"
+ES.59,"Basque Country",ES,"Paesi Baschi|Comunidad Autónoma del País Vasco|País Basc"
+ES.60,Valencia,ES,"Valenza|Comunidad Valenciana|Comunitat Valenciana"
+ES.CE,Ceuta,ES,"Ciudad Autónoma de Ceuta"
+ES.ML,Melilla,ES,"Ciudad Autónoma de Melilla"
+ET.00,Ethiopia,ET,Etiopia|ኢትዮጵያ|Itoophiyaa
+ET.44,"Addis Ababa",ET,"Ādīs Ābeba Āstedader"
+ET.45,Āfar,ET,"regione degli Afar|Āfar Kilil|Naannoo Affaar|Afar"
+ET.46,Amhara,ET,"regione degli Amara|Āmara Kilil|Naannoo Amaaraa"
+ET.47,"Bīnshangul Gumuz",ET,"regione Benisciangul-Gumus|Bīnshangul Gumuz Kilil|Naannoo Benishaangul-Gumuz|Binshangul Gumuz"
+ET.48,"Dire Dawa",ET,"Dire Daua|Dirē Dawa Āstedader|Dirre Dhawaa"
+ET.49,Gambela,ET,"regione di Gambella|Gambēla Hizboch Kilil|Naannoo Gaambeellaa"
+ET.50,Harari,ET,"regione di Harar|Hārerī Hizb Kilil|Naannoo Hararii"
+ET.51,Oromiya,ET,"Oromia|Oromīya Kilil|Oromiyaa"
+ET.52,Somali,ET,"regione dei Somali|Sumalē Kilil|Naannoo Sumaalee"
+ET.53,Tigray,ET,"regione dei Tigrè|Tigray Kilil|Naannoo Tigraay"
+ET.55,"Central Ethiopia Regional State",ET,"ማዕከላዊ ኢትዮጵያ ክልላዊ መንግስት"
+ET.56,"South Ethiopia Regional State",ET,
+ET.SI,"Sidama Region",ET,
+ET.SW,"South West Ethiopia Peoples' Region",ET,"ደቡብ ምዕራብ ኢትዮጵያ ክልላዊ መንግስት"
+FI.01,Uusimaa,FI,Nyland
+FI.02,"Southwest Finland",FI,"Varsinais-Suomi|Egentliga Finland"
+FI.04,Satakunta,FI,
+FI.05,Kanta-Häme,FI,"Egentliga Tavastland|Kanta-Haeme"
+FI.06,Pirkanmaa,FI,Birkaland
+FI.07,Paijat-Hame,FI,Päijät-Häme|Päijänne-Tavastland
+FI.08,Kymenlaakso,FI,Kymmenedalen
+FI.09,"South Karelia",FI,"Etelä-Karjala|Södra Karelen"
+FI.10,"South Savo",FI,"Savo meridionale|Etelä-Savo|Södra Savolax"
+FI.11,"North Savo",FI,"Savo settentrionale|Pohjois-Savo|Landskapet Norra Savolax"
+FI.12,"North Karelia",FI,"Carelia settentrionale|Pohjois-Karjala|Norra Karelen"
+FI.13,"Central Finland",FI,"Finlandia Centrale|Keski-Suomi|Mellersta Finland"
+FI.14,"South Ostrobothnia",FI,"Ostrobotnia meridionale|Etelä-Pohjanmaa|Södra Österbotten"
+FI.15,Ostrobothnia,FI,Ostrobotnia|Pohjanmaa|Österbotten
+FI.16,"Central Ostrobothnia",FI,"Ostrobotnia centrale|Keski-Pohjanmaa|Mellersta Österbotten"
+FI.17,"North Ostrobothnia",FI,"Ostrobotnia settentrionale|Pohjois-Pohjanmaa|Norra Österbotten"
+FI.18,Kainuu,FI,Kajanaland
+FI.19,Lapland,FI,"Regione della Lapponia|Lappi|Lappland"
+FJ.01,Central,FJ,"divisione Centrale|Central Division"
+FJ.02,Eastern,FJ,"divisione Orientale|Eastern Division"
+FJ.03,Northern,FJ,"divisione Nord|Northern Division"
+FJ.04,Rotuma,FJ,
+FJ.05,Western,FJ,"divisione Occidentale|Western Division"
+FK.00,"Falkland Islands",FK,"Isole Falkland"
+FM.01,Kosrae,FM,
+FM.02,"Pohnpei State",FM,Pohnpei
+FM.03,Chuuk,FM,
+FM.04,"Yap State",FM,Yap
+FO.NO,Norðoyar,FO,"Norðoyar sýsla|Norderøernes Syssel|Nordoyar"
+FO.OS,Eysturoy,FO,"Eysturoyar sýsla|Østerø Syssel"
+FO.SA,Sandoy,FO,"Sandoyar sýsla|Sandø Syssel"
+FO.ST,Streymoy,FO,"Streymoyar sýsla|Strømø Syssel"
+FO.SU,Suðuroy,FO,"Suðuroyar sýsla|Suderø syssel|Suduroy"
+FO.VG,Vágar,FO,"Vága sýsla|Vågø Syssel|Vagar"
+FR.11,Île-de-France,FR,"Région Île-de-France|Ila-de-France|Ile-de-France"
+FR.24,"Centre-Val de Loire",FR,"Centro-Valle della Loira|Çantre"
+FR.27,Bourgogne-Franche-Comté,FR,"Borgogna-Franca Contea|Borgogne-Franche-Comtât|Bourgogne-Franche-Comte"
+FR.28,Normandy,FR,Normandia|Normandie
+FR.32,Hauts-de-France,FR,"Nord-Passo di Calais-Piccardia"
+FR.44,"Grand Est",FR,"Gran Este"
+FR.52,"Pays de la Loire",FR,"Paesi della Loira|Région Pays de la Loire|Payis de la Lêre"
+FR.53,Brittany,FR,"Bretagna|Région Bretagne|Bretagne"
+FR.75,"New Aquitaine",FR,Aquitania-Limosino-Poitou-Charentes|Nouvelle-Aquitaine
+FR.76,Occitanie,FR,"Occitania|Région Occitanie"
+FR.84,Auvergne-Rhône-Alpes,FR,Alvernia-Rodano-Alpi|Ôvèrgne-Rôno-Arpes|Auvergne-Rhone-Alpes
+FR.93,"Provence-Alpes-Côte d'Azur",FR,"Provenza-Alpi-Costa Azzurra|Région Provence-Alpes-Côte d'Azur|Provence-Arpes-Couta d’Azur|Provence-Alpes-Cote d'Azur"
+FR.94,Corsica,FR,Corse
+GA.01,Estuaire,GA,
+GA.02,Haut-Ogooué,GA,Haut-Ogooue
+GA.03,Moyen-Ogooué,GA,Moyen-Ogooue
+GA.04,Ngouni,GA,Nguni
+GA.05,Nyanga,GA,"provincia di Nyanga"
+GA.06,Ogooué-Ivindo,GA,Ogooue-Ivindo
+GA.07,Ogooué-Lolo,GA,Ogooue-Lolo
+GA.08,Ogooué-Maritime,GA,"provincia di Ogooué-Maritime|Ogooue-Maritime"
+GA.09,Woleu-Ntem,GA,
+GB.ENG,England,GB,Inghilterra|Lloegr|Sasainn
+GB.NIR,"Northern Ireland",GB,"Irlanda del Nord|Gogledd Iwerddon|Èirinn a Tuath"
+GB.SCT,Scotland,GB,"Scozia|Yr Alban|Alba"
+GB.WLS,Wales,GB,"Galles|Cymru|A' Chuimrigh"
+GD.01,"Saint Andrew Parish",GD,"Parrocchia di Saint Andrew"
+GD.02,"Saint David Parish",GD,"Parrocchia di Saint David"
+GD.03,"Saint George Parish",GD,"Parrocchia di Saint George"
+GD.04,"Saint John Parish",GD,"Parrocchia di Saint John"
+GD.05,"Saint Mark Parish",GD,"Parrocchia di Saint Mark"
+GD.06,"Saint Patrick Parish",GD,"Parrocchia di Saint Patrick"
+GD.10,"Carriacou and Petite Martinique",GD,
+GE.02,Abkhazia,GE,Abcasia|აფხაზეთი|Абхазия
+GE.04,Adjara,GE,Agiaria|აჭარა|Аджария
+GE.51,Tbilisi,GE,"ქალაქი თბილისი|Тбилиси"
+GE.65,Guria,GE,"გურიის მხარე|Гурия"
+GE.66,Imereti,GE,"Imerezia|იმერეთის მხარე|Имеретия"
+GE.67,Kakheti,GE,"Cachezia|კახეთის მხარე|Кахетия"
+GE.68,"Kvemo Kartli",GE,"ქვემო ქართლის მხარე|Квемо-Картли"
+GE.69,Mtskheta-Mtianeti,GE,მცხეთა-მთიანეთი|Мцхета-Мтианети
+GE.70,"Racha-Lechkhumi and Kvemo Svaneti",GE,"Racha-Lechkhumi e Kvemo Svaneti|რაჭა-ლეჩხუმი და ქვემო სვანეთი|Рача-Лечхуми и Нижняя Сванетия"
+GE.71,"Samegrelo and Zemo Svaneti",GE,"Mingrelia-Alta Svanezia|სამეგრელო-ზემო სვანეთი|Самегрело — Земо-Сванети"
+GE.72,Samtskhe-Javakheti,GE,"სამცხე-ჯავახეთის მხარე|Самцхе-Джавахети"
+GE.73,"Shida Kartli",GE,"შიდა ქართლის მხარე|Шида-Картли"
+GF.GF,Guyane,GF,"Guiana Francese"
+GG.6417213,"St Pierre du Bois",GG,
+GG.6417214,Torteval,GG,
+GG.6417215,"Saint Saviour",GG,
+GG.6417223,Forest,GG,
+GG.6417224,"St Martin",GG,
+GG.6417226,"Saint Andrew",GG,
+GG.6417228,"St Peter Port",GG,
+GG.6417229,Castel,GG,
+GG.6417230,Vale,GG,
+GG.6417233,"St Sampson",GG,
+GG.8989934,Alderney,GG,
+GH.01,"Greater Accra",GH,
+GH.02,Ashanti,GH,
+GH.04,Central,GH,
+GH.05,Eastern,GH,
+GH.06,Northern,GH,
+GH.08,Volta,GH,
+GH.09,Western,GH,
+GH.10,"Upper East",GH,
+GH.11,"Upper West",GH,
+GH.12,Ahafo,GH,
+GH.13,Bono,GH,
+GH.14,"Bono East",GH,
+GH.15,"North East",GH,
+GH.16,Oti,GH,
+GH.17,Savannah,GH,
+GH.18,"Western North",GH,
+GI.00,Gibraltar,GI,Gibilterra
+GL.00,Greenland,GL,"Groenlandia|Kalaallit Nunaat|Grønland"
+GL.04,Kujalleq,GL,"Kommune Kujalleq|Kujalleq Kommune"
+GL.06,Qeqqata,GL,"Qeqqata Kommunia|Qeqqata Kommune"
+GL.07,Sermersooq,GL,"Kommuneqarfik Sermersooq|Sermersooq Kommune"
+GL.11839534,Qeqertalik,GL,
+GL.11839537,Avannaata,GL,
+GM.01,Banjul,GM,
+GM.02,"Lower River",GM,"divisione del Lower River"
+GM.03,"Central River",GM,"divisione del Central River"
+GM.04,"Upper River",GM,"divisione dell'Upper River"
+GM.05,Western,GM,
+GM.07,"North Bank",GM,"divisione del North Bank"
+GN.04,Conakry,GN,
+GN.B,"Boké Region",GN,"regione di Boké|Boké|Boke Region"
+GN.D,Kindia,GN,"regione di Kindia|Région de Kindia"
+GN.F,Faranah,GN,"regione di Faranah"
+GN.K,"Kankan Region",GN,"regione di Kankan|Kankan"
+GN.L,"Labé Region",GN,"regione di Labé|Labé|Labe Region"
+GN.M,"Mamou Region",GN,"regione di Mamou|région de Mamou"
+GN.N,"Nzérékoré Region",GN,"regione di Nzérékoré|Nzérékoré|Nzerekore Region"
+GP.GP,Guadeloupe,GP,Guadalupa
+GQ.03,Annobon,GQ,
+GQ.04,"Bioko Norte",GQ,"Bioko Nord"
+GQ.05,"Bioko Sur",GQ,"Bioko Sud"
+GQ.06,"Centro Sur",GQ,
+GQ.07,Kié-Ntem,GQ,Kie-Ntem
+GQ.08,Litoral,GQ,
+GQ.09,Wele-Nzas,GQ,
+GQ.10,Djibloho,GQ,
+GR.736572,"Mount Athos",GR,"Monte Athos|Αυτόνομη Μοναστική Πολιτεία Αγίου Όρους|République monastique du Mont Athos"
+GR.ESYE11,"East Macedonia and Thrace",GR,"Macedonia Orientale e Tracia|Ανατολική Μακεδονία και Θράκη|Macédoine-Orientale-et-Thrace"
+GR.ESYE12,"Central Macedonia",GR,"Macedonia Centrale|Κεντρική Μακεδονία|Macédoine-Centrale"
+GR.ESYE13,"West Macedonia",GR,"Macedonia Occidentale|Δυτική Μακεδονία|Macédoine-Occidentale"
+GR.ESYE14,Thessaly,GR,Tessaglia|Θεσσαλία|Thessalie
+GR.ESYE21,Epirus,GR,Epiro|Ήπειρος|Épire
+GR.ESYE22,"Ionian Islands",GR,"Isole Ionie|Ιόνια Νησιά|Îles Ioniennes"
+GR.ESYE23,"West Greece",GR,"Grecia Occidentale|Δυτική Ελλάδα|Grèce-Occidentale"
+GR.ESYE24,"Central Greece",GR,"Grecia Centrale|Κεντρική Ελλάδα|Grèce-Centrale"
+GR.ESYE25,Peloponnese,GR,Peloponneso|Πελοπόννησος|Péloponnèse
+GR.ESYE31,Attica,GR,Αττική|Attique
+GR.ESYE41,"North Aegean",GR,"Egeo Settentrionale|Βόρειο Αιγαίο|Égée-Septentrionale"
+GR.ESYE42,"South Aegean",GR,"Egeo Meridionale|Νότιο Αιγαίο|Égée-Méridionale"
+GR.ESYE43,Crete,GR,Creta|Κρήτη|Crète
+GS.00,"South Georgia and the South Sandwich Islands",GS,"Georgia del Sud e Sandwich australi"
+GT.01,"Alta Verapaz",GT,"dipartimento di Alta Verapaz|Departamento de Alta Verapaz"
+GT.02,"Baja Verapaz",GT,"dipartimento di Baja Verapaz|Departamento de Baja Verapaz"
+GT.03,Chimaltenango,GT,"dipartimento di Chimaltenango|Departamento de Chimaltenango"
+GT.04,Chiquimula,GT,"dipartimento di Chiquimula|Departamento de Chiquimula"
+GT.05,"El Progreso",GT,"dipartimento di El Progreso|Departamento de El Progreso"
+GT.06,Escuintla,GT,
+GT.07,Guatemala,GT,"dipartimento di Guatemala|Departamento de Guatemala"
+GT.08,Huehuetenango,GT,
+GT.09,"Izabal Department",GT,"dipartimento di Izabal|Departamento de Izabal"
+GT.10,Jalapa,GT,
+GT.11,Jutiapa,GT,
+GT.12,Petén,GT,"dipartimento di Petén|Departamento de Petén|Peten"
+GT.13,Quetzaltenango,GT,"dipartimento di Quetzaltenango|Departamento de Quetzaltenango"
+GT.14,Quiché,GT,"dipartimento di Quiché|Departamento de Quiché|Quiche"
+GT.15,Retalhuleu,GT,
+GT.16,Sacatepéquez,GT,"dipartimento di Sacatepéquez|Departamento de Sacatepéquez|Sacatepequez"
+GT.17,"San Marcos",GT,"dipartimento di San Marcos|Departamento de San Marcos"
+GT.18,"Santa Rosa Department",GT,"dipartimento di Santa Rosa|Departamento de Santa Rosa"
+GT.19,Sololá,GT,"dipartimento di Sololá|Departamento de Sololá|Solola"
+GT.20,Suchitepeque,GT,Suchitepéquez
+GT.21,Totonicapán,GT,Totonicapan
+GT.22,Zacapa,GT,"dipartimento di Zacapa|Departamento de Zacapa"
+GU.AH,"Agana Heights",GU,
+GU.AN,Hagatna,GU,
+GU.AS,Asan,GU,Assan-Ma'Ina
+GU.AT,Agat,GU,Hågat
+GU.BA,Barrigada,GU,
+GU.CP,"Chalan Pago-Ordot",GU,
+GU.DD,Dededo,GU,Dededu
+GU.IN,Inarajan,GU,Inalåhan
+GU.MA,Mangilao,GU,
+GU.ME,Merizo,GU,
+GU.MT,Mongmong-Toto-Maite,GU,
+GU.PI,Piti,GU,
+GU.SJ,Sinajana,GU,Sinahånña
+GU.SR,"Santa Rita",GU,
+GU.TF,Talofofo,GU,Talo'fo'fo
+GU.TM,Tamuning,GU,Tamuneng
+GU.UM,Umatac,GU,Humåtak
+GU.YG,Yigo,GU,Yigu
+GU.YN,Yona,GU,"Yo’ ña"
+GW.01,Bafatá,GW,Bafata
+GW.02,Quinara,GW,"Regione di Quinara"
+GW.04,Oio,GW,"Região de Oio"
+GW.05,Bolama,GW,"Regione di Bolama|Bijagós"
+GW.06,Cacheu,GW,
+GW.07,Tombali,GW,"Regione di Tombali"
+GW.10,Gabú,GW,Gabu
+GW.11,Bissau,GW,
+GW.12,Biombo,GW,"Regione di Biombo"
+GY.10,Barima-Waini,GY,
+GY.11,Cuyuni-Mazaruni,GY,
+GY.12,Demerara-Mahaica,GY,
+GY.13,"East Berbice-Corentyne",GY,
+GY.14,"Essequibo Islands-West Demerara",GY,"Isole Essequibo-Demerara Occidentale"
+GY.15,Mahaica-Berbice,GY,
+GY.16,Pomeroon-Supenaam,GY,
+GY.17,Potaro-Siparuni,GY,
+GY.18,"Upper Demerara-Berbice",GY,"Alto Demerara-Berbice"
+GY.19,"Upper Takutu-Upper Essequibo",GY,"Alto Takutu-Alto Essequibo"
+HK.00,"Hong Kong",HK,香港
+HK.HCW,"Central and Western",HK,中西區
+HK.HEA,"Eastern District",HK,東區
+HK.HSO,"Southern District",HK,
+HK.HWC,"Wan Chai",HK,灣仔區
+HK.KKC,"Kowloon City",HK,"Distretto di Kowloon City|九龍城區"
+HK.KKT,"Kwun Tong District",HK,觀塘
+HK.KSS,"Sham Shui Po District",HK,
+HK.KWT,"Wong Tai Sin District",HK,
+HK.KYT,"Yau Tsim Mong District",HK,油尖旺區
+HK.NIS,Islands,HK,離島區
+HK.NKT,"Kwai Tsing District",HK,葵青區
+HK.NNO,"North District",HK,北區
+HK.NSK,"Sai Kung District",HK,
+HK.NST,"Sha Tin",HK,"Distretto di Sha Tin|沙田區"
+HK.NTM,"Tuen Mun",HK,"Distretto di Tuen Mun|屯門區"
+HK.NTP,"Tai Po",HK,
+HK.NTW,"Tsuen Wan",HK,
+HK.NYL,"Yuen Long",HK,
+HN.01,"Atlántida Department",HN,"dipartimento di Atlántida|Departamento de Atlántida|Atlantida Department"
+HN.02,"Choluteca Department",HN,"dipartimento di Choluteca|Departamento de Choluteca"
+HN.03,"Colón Department",HN,"dipartimento di Colón|Departamento de Colón|Colon Department"
+HN.04,"Comayagua Department",HN,"dipartimento di Comayagua|Departamento de Comayagua"
+HN.05,"Copán Department",HN,"dipartimento di Copán|Departamento de Copán|Copan Department"
+HN.06,"Cortés Department",HN,"dipartimento di Cortés|Departamento de Cortés|Cortes Department"
+HN.07,"El Paraíso Department",HN,"dipartimento di El Paraíso|Departamento de El Paraíso|El Paraiso Department"
+HN.08,"Francisco Morazán Department",HN,"dipartimento di Francisco Morazán|Departamento de Francisco Morazán|Francisco Morazan Department"
+HN.09,"Gracias a Dios Department",HN,"dipartimento di Gracias a Dios|Departamento de Gracias a Dios"
+HN.10,"Intibucá Department",HN,"dipartimento di Intibucá|Departamento de Intibucá|Intibuca Department"
+HN.11,"Bay Islands",HN,"Islas de la Bahía"
+HN.12,"La Paz Department",HN,"dipartimento di La Paz|Departamento de La Paz"
+HN.13,"Lempira Department",HN,"dipartimento di Lempira|Departamento de Lempira"
+HN.14,"Ocotepeque Department",HN,"dipartimento di Ocotepeque|Departamento de Ocotepeque"
+HN.15,"Olancho Department",HN,"dipartimento di Olancho|Departamento de Olancho"
+HN.16,"Santa Bárbara Department",HN,"Santa Barbara|Santa Barbara Department"
+HN.17,"Valle Department",HN,"dipartimento di Valle|Departamento de Valle"
+HN.18,"Yoro Department",HN,"dipartimento di Yoro|Departamento de Yoro"
+HR.01,Bjelovar-Bilogora,HR,"Bjelovar e Bilogora|Bjelovarsko-bilogorska županija"
+HR.02,Brod-Posavina,HR,"Brod e Posavina|Brodsko-posavska županija"
+HR.03,Dubrovnik-Neretva,HR,"Regione raguseo-narentana|Dubrovačko-neretvanska županija"
+HR.04,Istria,HR,"Regione istriana|Istarska županija"
+HR.05,Karlovac,HR,"Karlovačka županija|Карловачка жупанија"
+HR.06,Koprivnica-Križevci,HR,"Koprivnica e Krizevci|Koprivničko-križevačka županija|Koprivnica-Krizevci"
+HR.07,Krapina-Zagorje,HR,"Krapina e Zagorje|Krapinsko-zagorska županija"
+HR.08,Lika-Senj,HR,"Lika e Segna|Ličko-senjska županija|Личко-сењска жупанија"
+HR.09,Međimurje,HR,"Regione del Međimurje|Međimurska županija|Међимурска жупанија|Megimurje"
+HR.10,"County of Osijek-Baranja",HR,"Osijek e Baranja|Osječko-baranjska županija|Осјечко-барањска жупанија"
+HR.11,Požega-Slavonia,HR,"Pozega e Slavonia|Požeško-slavonska županija|Pozega-Slavonia"
+HR.12,"Primorje-Gorski Kotar",HR,"Regione litoraneo-montana|Primorsko-goranska županija"
+HR.13,Šibenik-Knin,HR,"Regione di Sebenico e Tenin|Šibensko-kninska županija|Sibenik-Knin"
+HR.14,Sisak-Moslavina,HR,"Sisak e Moslavina|Sisačko-moslavačka županija|Сисачко-мославачка жупанија"
+HR.15,Split-Dalmatia,HR,"Regione spalatino-dalmata|Splitsko-dalmatinska županija"
+HR.16,Varaždin,HR,"Varazdin|Varaždinska županija"
+HR.17,Virovitica-Podravina,HR,"Virovitica e Podravina|Virovitičko-podravska županija"
+HR.18,Vukovar-Srijem,HR,"Vukovar e Sirmia|Vukovarsko-srijemska županija|Вуковарско-сремска жупанија"
+HR.19,Zadar,HR,"Regione zaratina|Zadarska županija"
+HR.20,"Zagreb County",HR,"Regione di Zagabria|Zagrebačka županija|Загребачка жупанија"
+HR.21,Zagreb,HR,"Città di Zagabria|Grad Zagreb|Град Загреб"
+HT.03,Nord-Ouest,HT,"dipartimento del Nordovest|Depatman Nòdwès|Département du Nord-Ouest"
+HT.06,Artibonite,HT,"dipartimento dell'Artibonite|Latibonit"
+HT.07,Centre,HT,"dipartimento del Centro|Depatman Sant"
+HT.09,Nord,HT,"dipartimento del Nord|Depatman Nò"
+HT.10,Nord-Est,HT,"dipartimento del Nordest|Nòdès"
+HT.11,Ouest,HT,"dipartimento dell'Ovest|Lwès"
+HT.12,Sud,HT,"dipartimento del Sud|Depatman Sid"
+HT.13,Sud-Est,HT,"dipartimento del Sudest|Depatman Sidès|Département du Sud-Est"
+HT.14,Grand'Anse,HT,"dipartimento di Grand'Anse|Grandans"
+HT.15,Nippes,HT,"dipartimento di Nippes|Nip"
+HU.01,Bács-Kiskun,HU,"Provincia di Bács-Kiskun|Bács-Kiskun vármegye|Bacs-Kiskun"
+HU.02,Baranya,HU,"Provincia di Baranya|Baranya megye"
+HU.03,"Bekes County",HU,"Provincia di Békés|Békés megye"
+HU.04,Borsod-Abaúj-Zemplén,HU,"Provincia di Borsod-Abaúj-Zemplén|Borsod-Abaúj-Zemplén megye|Borsod-Abauj-Zemplen"
+HU.05,Budapest,HU,
+HU.06,Csongrád,HU,Csongrad
+HU.08,Fejér,HU,"Provincia di Fejér|Fejér megye|Fejer"
+HU.09,Győr-Moson-Sopron,HU,"Provincia di Győr-Moson-Sopron|Győr-Moson-Sopron megye|Gyor-Moson-Sopron"
+HU.10,Hajdú-Bihar,HU,"contea di Hajdú-Bihar|Hajdú-Bihar vármegye|Hajdu-Bihar"
+HU.11,"Heves County",HU,"provincia di Heves|Heves vármegye"
+HU.12,Komárom-Esztergom,HU,"Komárom-Esztergom megye|Komarom-Esztergom"
+HU.14,Nógrád,HU,Nograd
+HU.16,"Pest County",HU,"contea di Pest|Pest vármegye"
+HU.17,"Somogy County",HU,"provincia di Somogy|Somogy vármegye"
+HU.18,Szabolcs-Szatmár-Bereg,HU,"Provincia di Szabolcs-Szatmár-Bereg|Szabolcs-Szatmár-Bereg megye|Szabolcs-Szatmar-Bereg"
+HU.20,Jász-Nagykun-Szolnok,HU,"provincia di Jász-Nagykun-Szolnok|Jász-Nagykun-Szolnok vármegye|Jasz-Nagykun-Szolnok"
+HU.21,"Tolna County",HU,"provincia di Tolna|Tolna vármegye"
+HU.22,"Vas County",HU,"provincia di Vas|Vas megye"
+HU.23,Veszprém,HU,Veszprem
+HU.24,"Zala County",HU,"provincia di Zala|Zala megye"
+ID.01,Aceh,ID,"Provinsi Nanggroe Aceh Darussalam"
+ID.02,Bali,ID,"Provinsi Bali"
+ID.03,Bengkulu,ID,
+ID.04,Jakarta,ID,"Daerah Khusus Ibukota Jakarta"
+ID.05,Jambi,ID,"Provinsi Jambi"
+ID.07,"Central Java",ID,"Jawa Tengah|Midden-Java"
+ID.08,"East Java",ID,"Giava Orientale|Jawa Timur|Oost-Java"
+ID.10,Yogyakarta,ID,
+ID.11,"West Kalimantan",ID,"Kalimantan Barat|West-Kalimantan"
+ID.12,"South Kalimantan",ID,"Kalimantan Selatan|Zuid-Kalimantan"
+ID.13,"Central Kalimantan",ID,"Provinsi Kalimantan Tengah"
+ID.14,"East Kalimantan",ID,"Kalimantan Timur|Oost-Kalimantan"
+ID.15,Lampung,ID,"Provinsi Lampung"
+ID.17,"West Nusa Tenggara",ID,"Propinsi Nusa Tenggara Barat"
+ID.18,"East Nusa Tenggara",ID,"Daerah Tingkat I Nusa Tenggara Timur"
+ID.21,"Central Sulawesi",ID,"Sulawesi Centrale|Sulawesi Tengah|Midden-Celebes"
+ID.22,"Southeast Sulawesi",ID,"Provinsi Sulawesi Tenggara"
+ID.24,"West Sumatra",ID,"Sumatera Barat|West-Sumatra"
+ID.26,"North Sumatra",ID,"Sumatra Settentrionale|Daerah Tingkat I Sumatera Utara|Noord-Sumatra"
+ID.28,Maluku,ID,"Provinsi Maluku"
+ID.29,"North Maluku",ID,"Provinsi Maluku Utara"
+ID.30,"West Java",ID,"Giava Occidentale|Jawa Barat|West-Java"
+ID.31,"North Sulawesi",ID,"Sulawesi Settentrionale|Sulawesi Utara|Noord-Celebes"
+ID.32,"South Sumatra",ID,"Sumatra Meridionale|Sumatera Selatan|Zuid-Sumatra"
+ID.33,Banten,ID,"Provinsi Banten|Bantam"
+ID.34,Gorontalo,ID,"Propinsi Gorontalo"
+ID.35,"Bangka–Belitung Islands",ID,"Kepulauan Bangka Belitung|Banka-Billiton|Bangka-Belitung Islands"
+ID.36,Papua,ID,
+ID.37,Riau,ID,
+ID.38,"South Sulawesi",ID,"Sulawesi Meridionale|Sulawesi Selatan|Zuid-Celebes"
+ID.39,"West Papua",ID,"Provinsi Papua Barat"
+ID.40,"Riau Islands",ID,"Kepulauan Riau"
+ID.41,"West Sulawesi",ID,"Provinsi Sulawesi Barat"
+ID.42,"North Kalimantan",ID,"Kalimantan Utara"
+ID.PD,"Southwest Papua",ID,"Papua Barat Daya"
+ID.PE,"Highland Papua",ID,"Papua Pegunungan"
+ID.PS,"South Papua",ID,"Provinsi Papua Selatan"
+ID.PT,"Central Papua",ID,"Provinsi Papua Tengah"
+IE.C,Connacht,IE,"Cúige Chonnacht"
+IE.L,Leinster,IE,"Cúige Laighean"
+IE.M,Munster,IE,"Cúige Mumhan"
+IE.U,Ulster,IE,"Cúige Uladh"
+IL.01,"Southern District",IL,"distretto Sud|מחוז הדרום|المنطقة الجنوبية"
+IL.02,"Central District",IL,"distretto Centrale|מחוז המרכז|المنطقة الوسطى"
+IL.03,"Northern District",IL,"distretto Nord|מחוז הצפון|المنطقة الشمالية"
+IL.04,Haifa,IL,"distretto di Haifa|מחוז חיפה|منطقة حيفا"
+IL.05,"Tel Aviv",IL,"distretto di Tel Aviv|תל אביב|منطقة تل أبيب"
+IL.06,Jerusalem,IL,"distretto di Gerusalemme|מחוז ירושלים|منطقة القدس"
+IL.WE,"Judea and Samaria Area",IL,"area di Giudea e Samaria|يهودا والسامرة"
+IM.9782164,Andreas,IM,
+IM.9782165,Arbory,IM,Cairbre
+IM.9782166,Ballaugh,IM,"Balley ny Loughey"
+IM.9782167,Braddan,IM,
+IM.9782168,Bride,IM,"Skeerey Vreeshey"
+IM.9782169,Castletown,IM,"Balley Chashtal"
+IM.9782170,Douglas,IM,Doolish
+IM.9782171,German,IM,Carmane
+IM.9782172,Jurby,IM,Jourbee
+IM.9782173,Laxey,IM,Laksaa
+IM.9782176,Lezayre,IM,
+IM.9782180,Lonan,IM,"Skyll Lonan"
+IM.9782182,Malew,IM,
+IM.9782183,Marown,IM,
+IM.9782184,Maughold,IM,
+IM.9782185,Michael,IM,"Sheadin Skylley Maayl"
+IM.9782186,Onchan,IM,"Kione Droghad"
+IM.9782187,Patrick,IM,
+IM.9782188,Peel,IM,
+IM.9782189,"Port Erin",IM,"Purt Çhiarn"
+IM.9782190,"Port St Mary",IM,"Purt le Moirrey"
+IM.9782191,Ramsey,IM,Rhumsaa
+IM.9782192,Rushen,IM,Rosien
+IM.9782193,Santon,IM,
+IN.01,"Andaman and Nicobar",IN,"Andamane e Nicobare|अण्डमान और निकोबार द्वीपसमूह|আন্দামান ও নিকোবর দ্বীপপুঞ্জ"
+IN.02,"Andhra Pradesh",IN,"आन्ध्र प्रदेश|অন্ধ্রপ্রদেশ"
+IN.03,Assam,IN,असम|আসাম
+IN.05,Chandigarh,IN,चण्डीगढ़|চণ্ডীগড়
+IN.07,Delhi,IN,दिल्ली|দিল্লী
+IN.09,Gujarat,IN,गुजरात|গুজরাত
+IN.10,Haryana,IN,हरियाणा|হরিয়াণা
+IN.11,"Himachal Pradesh",IN,"हिमाचल प्रदेश|হিমাচল প্রদেশ"
+IN.12,"Jammu and Kashmir",IN,"जम्मू और कश्मीर|জম্মু ও কাশ্মীর"
+IN.13,Kerala,IN,केरल|কেরল
+IN.14,Lakshadweep,IN,লাক্ষাদ্বীপ
+IN.16,Maharashtra,IN,महाराष्ट्र|মহারাষ্ট্র
+IN.17,Manipur,IN,मणिपुर|মণিপুর
+IN.18,Meghalaya,IN,मेघालय|মেঘালয়
+IN.19,Karnataka,IN,कर्नाटक|কর্ণাটক
+IN.20,Nagaland,IN,नागालैण्ड|নাগাল্যান্ড
+IN.21,Odisha,IN,ওড়িশা
+IN.22,Puducherry,IN,पुदुच्चेरी|পুদুচেরি
+IN.23,Punjab,IN,पंजाब|পাঞ্জাব
+IN.24,Rajasthan,IN,राजस्थान|রাজস্থান
+IN.25,"Tamil Nadu",IN,"तमिल नाडु|তামিলনাড়ু"
+IN.26,Tripura,IN,त्रिपुरा|ত্রিপুরা
+IN.28,"West Bengal",IN,"Bengala occidentale|पश्चिम बंगाल|পশ্চিমবঙ্গ"
+IN.29,Sikkim,IN,सिक्किम|সিক্কিম
+IN.30,"Arunachal Pradesh",IN,"अरुणाचल प्रदेश|অরুণাচল প্রদেশ"
+IN.31,Mizoram,IN,मिज़ोरम|মিজোরাম
+IN.33,Goa,IN,गोवा|গোয়া
+IN.34,Bihar,IN,बिहार|বিহার
+IN.35,"Madhya Pradesh",IN,"मध्य प्रदेश|মধ্যপ্রদেশ"
+IN.36,"Uttar Pradesh",IN,"उत्तर प्रदेश|উত্তরপ্রদেশ"
+IN.37,Chhattisgarh,IN,छत्तीसगढ़|ছত্তীসগঢ়
+IN.38,Jharkhand,IN,झारखण्ड|ঝাড়খণ্ড
+IN.39,Uttarakhand,IN,उत्तराखंड|উত্তরাখণ্ড
+IN.40,Telangana,IN,तेलंगाना|তেলঙ্গানা
+IN.41,Ladakh,IN,लद्दाख़|লাদাখ
+IN.52,"Dadra and Nagar Haveli and Daman and Diu",IN,
+IQ.01,Anbar,IQ,"governatorato di al-Anbar|محافظة الأنبار|Parêzgeha Enbarê"
+IQ.02,Basra,IQ,"محافظة البصرة|Parêzgeha Besreyê"
+IQ.03,Muthanna,IQ,"governatorato di al-Muthanna|محافظة المثنى|Parêzgeha Musena"
+IQ.04,Al-Qadisiyah,IQ,"محافظة القادسية|Parêzgeha Qadisiye"
+IQ.05,Sulaymaniyah,IQ,"محافظة السليمانية|Parêzgeha Silêmaniyê"
+IQ.06,Babil,IQ,"محافظة بابل|Parêzgeha Babilê"
+IQ.07,Baghdad,IQ,"governatorato di Baghdad|بغداد|Bexdad"
+IQ.08,Duhok,IQ,"governatorato di Dahuk|محافظة دهوك|Parêzgeha Dihokê"
+IQ.09,"Dhi Qar",IQ,"governatorato di Dhi Qar|ذي قار|Zîqar"
+IQ.10,Diyala,IQ,"governatorato di Diyala|محافظة ديالى|Parêzgeha Diyaleyê"
+IQ.11,Erbil,IQ,"محافظة إربل|Parêzgeha Hewlêr"
+IQ.12,Karbala,IQ,"محافظة كربلاء|Parêzgeha Kerbela"
+IQ.13,Kirkuk,IQ,"محافظة كركوك|Parêzgeha Kerkûke"
+IQ.14,Maysan,IQ,"governatorato di Maysan|محافظة ميسان|Parêzgeha Meysan"
+IQ.15,Nineveh,IQ,"محافظة نينوى|Parêzgeha Neynewa"
+IQ.16,Wasit,IQ,"محافظة واسط|Parêzgeha Wasit"
+IQ.17,Najaf,IQ,النجف
+IQ.18,"Salah ad Din",IQ,"governatorato di Salah al-Din|صلاح الدين|Selahedîn"
+IQ.19,Halabja,IQ,"محافظة حلبجة|Parêzgeha Helebceyê"
+IR.01,"West Azerbaijan",IR,"Azerbaigian occidentale|آذَربايجان غَربی|Azerbaycana Rojava"
+IR.03,"Chaharmahal and Bakhtiari",IR,"provincia di Chahar Mahal e Bakhtiari|چهارمحال و بختیاری|Çarmihal û Bextiyarî"
+IR.04,"Sistan and Baluchestan",IR,"Sistan e Baluchistan|سیستان و بلوچستان|Sîstan û Belûçistan"
+IR.05,"Kohgiluyeh and Boyer-Ahmad",IR,"provincia di Kohgiluyeh e Buyer Ahmad|کهگیلویه و بویراحمد|Kûgîluyî û Buwêr Ehmed"
+IR.07,Fars,IR,"provincia di Fars|فارس"
+IR.08,"Gilan Province",IR,"provincia di Gilan|گیلان‎|Gîlan"
+IR.09,"Hamadan Province",IR,"provincia di Hamadan|همدان‎|Hemedan"
+IR.10,"Ilam Province",IR,"provincia di Ilam|ایلام‎|Îlam"
+IR.11,Hormozgan,IR,هرمزگان|Hurmizgan
+IR.13,"Kermanshah Province",IR,"provincia di Kermanshah|کرمانشاه‎|Kirmaşan"
+IR.15,Khuzestan,IR,خوزستان|Xûzistan
+IR.16,"Kurdistan Province",IR,"Kurdistan|کردستان‎|Parêzgeha Kurdistan"
+IR.22,Bushehr,IR,بوشهر|Bûşehr
+IR.23,"Lorestan Province",IR,Lorestan|لرستان|Luristan
+IR.25,Semnan,IR,"provincia di Semnan|سمنان‎|Simnan"
+IR.26,Tehran,IR,"provincia di Teheran|استان تهران"
+IR.28,Isfahan,IR,"provincia di Esfahan|اصفهان|Îsfehan"
+IR.29,Kerman,IR,"provincia di Kerman|کرمان|Kirman"
+IR.32,"Ardabil Province",IR,"provincia di Ardabil|اردبیل|Erdebîl"
+IR.33,"East Azerbaijan",IR,"Azerbaigian orientale|آذربایجان شرقی|Azerbaycana Rojhilat"
+IR.34,Markazi,IR,"provincia di Markazi|مرکزی|Merkezî"
+IR.35,Māzandarān,IR,Mazandaran|مازَندَران|Mazenderan
+IR.36,Zanjan,IR,"provincia di Zanjan|استان زنجان|Zengan"
+IR.37,Golestan,IR,گلستان|Gulistan
+IR.38,"Qazvin Province",IR,"provincia di Qazvin|قزوین‎|Qazwên"
+IR.39,"Qom Province",IR,"provincia di Qom|قم|Qûm"
+IR.40,"Yazd Province",IR,"provincia di Yazd|یزد|Yezd"
+IR.41,"South Khorasan Province",IR,"Khorasan meridionale|خراسان جنوبی|Xorasana Başûr"
+IR.42,"Razavi Khorasan",IR,"خراسان رضوی|Xorasana Rezewî"
+IR.43,"North Khorasan",IR,"Khorasan settentrionale|خراسان شمالی|Xorasana Bakur"
+IR.44,"Alborz Province",IR,"provincia di Alborz|البرز|Elborz"
+IS.38,East,IS,Est|Austurland|Osten
+IS.39,"Capital Region",IS,"Regione della capitale|Höfuðborgarsvæði|Hauptstadtregion"
+IS.40,Northeast,IS,"Nordest|Norðurland Eystra|Nordosten"
+IS.41,Northwest,IS,"Nordovest|Norðurland Vestra|Nordwesten"
+IS.42,South,IS,Suðurland|Süden
+IS.43,"Southern Peninsula",IS,"Penisola meridionale|Suðurnes|Südliche Halbinsel"
+IS.44,Westfjords,IS,"Fiordi occidentali|Vestfirðir"
+IS.45,West,IS,Ovest|Vesturland|Westen
+IT.01,Abruzzo,IT,Abruzzen|Abruzzes
+IT.02,Basilicate,IT,Basilicata|Basilikata
+IT.03,Calabria,IT,Kalabrien|Calabre
+IT.04,Campania,IT,Kampanien|Campanie
+IT.05,Emilia-Romagna,IT,"Regione Emilia-Romagna|Émilie-Romagne"
+IT.06,"Friuli Venezia Giulia",IT,"Friaul-Julisch Venetien|Frioul-Vénétie julienne"
+IT.07,Lazio,IT,Latium
+IT.08,Liguria,IT,Ligurien|Ligurie
+IT.09,Lombardy,IT,Lombardia|Lombardei|Lombardie
+IT.10,"The Marches",IT,Marche|Marken|Marches
+IT.11,Molise,IT,
+IT.12,Piedmont,IT,Piemonte|Piemont|Piémont
+IT.13,Apulia,IT,Puglia|Apulien|Pouilles
+IT.14,Sardinia,IT,Sardegna|Sardinien|Sardaigne
+IT.15,Sicily,IT,Sicilia|Sizilien|Sicile
+IT.16,Tuscany,IT,Toscana|Toskana|Toscane
+IT.17,"Trentino-Alto Adige",IT,Trentino-Südtirol|Trentin-Haut-Adige
+IT.18,Umbria,IT,Umbrien|Ombrie
+IT.19,"Aosta Valley",IT,"Valle d’Aosta|Aostatal|Vallée d'Aoste"
+IT.20,Veneto,IT,Venetien|Vénétie
+JE.00,Jersey,JE,
+JE.3237072,"St Clement",JE,Saint-Clément
+JE.3237073,"St Saviour",JE,Saint-Sauveur
+JE.3237200,"St. Brelade",JE,Sainte-Brelade
+JE.3237203,Grouville,JE,
+JE.3237212,"St Mary",JE,Sainte-Marie
+JE.3237214,"St Lawrence",JE,Saint-Laurent
+JE.3237221,"St Peter",JE,Saint-Pierre
+JE.3237229,"St Ouen",JE,Saint-Ouen
+JE.3237497,"St John",JE,Saint-Jean
+JE.3237530,Trinity,JE,"La Trinité"
+JE.3237716,"St Martîn",JE,"Saint-Martin|St Martin"
+JE.3237864,"St Helier",JE,Saint-Hélier
+JM.01,Clarendon,JM,"parrocchia di Clarendon"
+JM.02,Hanover,JM,"parrocchia di Hanover"
+JM.04,Manchester,JM,"parrocchia di Manchester"
+JM.07,"Portland Parish",JM,"parrocchia di Portland"
+JM.08,"Saint Andrew Parish",JM,"parrocchia di Saint Andrew"
+JM.09,"Saint Ann Parish",JM,"parrocchia di Saint Ann"
+JM.10,"Saint Catherine Parish",JM,"parrocchia di Saint Catherine"
+JM.11,"St. Elizabeth",JM,"parrocchia di Saint Elizabeth"
+JM.12,"Saint James Parish",JM,"parrocchia di Saint James"
+JM.13,"Saint Mary Parish",JM,"parrocchia di Saint Mary"
+JM.14,"Saint Thomas Parish",JM,"parrocchia di Saint Thomas"
+JM.15,"Trelawny Parish",JM,"parrocchia di Trelawny"
+JM.16,Westmoreland,JM,"parrocchia di Westmoreland"
+JM.17,Kingston,JM,"parrocchia di Kingston"
+JO.02,Balqa,JO,"governatorato di Balqa|محافظة البلقاء"
+JO.09,Karak,JO,الكرك
+JO.12,Tafielah,JO,"governatorato di al-Tafila|محافظة الطفيلة"
+JO.15,Mafraq,JO,"governatorato di Mafraq|محافظة المفرق"
+JO.16,Amman,JO,"governatorato di Amman|محافظة عمّان"
+JO.17,Zarqa,JO,"محافظة الزرقاء"
+JO.18,Irbid,JO,"governatorato di Irbid|اربد"
+JO.19,Ma’an,JO,"governatorato di Ma'an|محافظة معان|Ma'an"
+JO.20,Ajloun,JO,"governatorato di Ajlun|محافظة عجلون"
+JO.21,Aqaba,JO,"محافظة العقبة"
+JO.22,Jerash,JO,"governatorato di Jerash|جرش"
+JO.23,Madaba,JO,"governatorato di Madaba|محافظة مادبا"
+JP.01,Aichi,JP,"prefettura di Aichi|愛知県"
+JP.02,Akita,JP,"prefettura di Akita|秋田県"
+JP.03,Aomori,JP,"prefettura di Aomori|青森県"
+JP.04,Chiba,JP,"prefettura di Chiba|千葉県"
+JP.05,Ehime,JP,"prefettura di Ehime|愛媛県"
+JP.06,Fukui,JP,"prefettura di Fukui|福井県"
+JP.07,Fukuoka,JP,"prefettura di Fukuoka|福岡県"
+JP.08,Fukushima,JP,"prefettura di Fukushima|福島県"
+JP.09,Gifu,JP,"Prefettura di Gifu|岐阜県"
+JP.10,Gunma,JP,"prefettura di Gunma|群馬県"
+JP.11,Hiroshima,JP,"prefettura di Hiroshima|広島県"
+JP.12,Hokkaido,JP,北海道
+JP.13,Hyōgo,JP,"prefettura di Hyōgo|兵庫県|Hyogo"
+JP.14,Ibaraki,JP,"prefettura di Ibaraki|茨城県"
+JP.15,Ishikawa,JP,"prefettura di Ishikawa|石川県"
+JP.16,Iwate,JP,"prefettura di Iwate|岩手県"
+JP.17,Kagawa,JP,"prefettura di Kagawa|香川県"
+JP.18,Kagoshima,JP,"prefettura di Kagoshima|鹿児島県"
+JP.19,Kanagawa,JP,"prefettura di Kanagawa|神奈川県"
+JP.20,Kochi,JP,"prefettura di Kōchi|高知県"
+JP.21,Kumamoto,JP,"prefettura di Kumamoto|熊本県"
+JP.22,Kyoto,JP,"prefettura di Kyoto|京都府"
+JP.23,Mie,JP,"prefettura di Mie|三重県"
+JP.24,Miyagi,JP,"prefettura di Miyagi|宮城県"
+JP.25,Miyazaki,JP,"prefettura di Miyazaki|宮崎県"
+JP.26,Nagano,JP,"prefettura di Nagano|長野県"
+JP.27,Nagasaki,JP,"prefettura di Nagasaki|長崎県"
+JP.28,Nara,JP,"prefettura di Nara|奈良県"
+JP.29,Niigata,JP,"prefettura di Niigata|新潟県"
+JP.30,Oita,JP,"prefettura di Ōita|大分県"
+JP.31,Okayama,JP,"prefettura di Okayama|岡山県"
+JP.32,Osaka,JP,"prefettura di Osaka|大阪府"
+JP.33,Saga,JP,"prefettura di Saga|佐賀県"
+JP.34,Saitama,JP,"prefettura di Saitama|埼玉県"
+JP.35,Shiga,JP,"prefettura di Shiga|滋賀県"
+JP.36,Shimane,JP,"prefettura di Shimane|島根県"
+JP.37,Shizuoka,JP,"prefettura di Shizuoka|静岡県"
+JP.38,Tochigi,JP,"prefettura di Tochigi|栃木県"
+JP.39,Tokushima,JP,"prefettura di Tokushima|徳島県"
+JP.40,Tokyo,JP,東京都
+JP.41,Tottori,JP,"prefettura di Tottori|鳥取県"
+JP.42,Toyama,JP,"prefettura di Toyama|富山県"
+JP.43,Wakayama,JP,"Prefettura di Wakayama|和歌山県"
+JP.44,Yamagata,JP,"prefettura di Yamagata|山形県"
+JP.45,Yamaguchi,JP,"prefettura di Yamaguchi|山口県"
+JP.46,Yamanashi,JP,"prefettura di Yamanashi|山梨県"
+JP.47,Okinawa,JP,"prefettura di Okinawa|沖縄県"
+KE.05,"Nairobi County",KE,"Contea di Nairobi|Kaunti ya Nairobi"
+KE.10,Baringo,KE,"contea di Baringo|Wilaya ya Baringo"
+KE.11,"Bomet County",KE,"Contea di Bomet|Wilaya ya Bomet"
+KE.12,"Bungoma County",KE,"Contea di Bungoma|Wilaya ya Bungoma"
+KE.13,"Busia County",KE,"Contea di Busia|Wilaya ya Busia"
+KE.14,Elegeyo-Marakwet,KE,"Marakwet District"
+KE.15,"Embu County",KE,"contea di Embu|Kaunti ya Embu"
+KE.16,"Garissa County",KE,"contea di Garissa|Kaunti ya Garissa"
+KE.17,"Homa Bay County",KE,"Contea di Homa Bay|Wilaya ya Homa Bay"
+KE.18,"Isiolo County",KE,"contea di Isiolo|Kaunti ya Isiolo"
+KE.19,"Kajiado County",KE,"Contea di Kajiado|Wilaya ya Kajiado"
+KE.20,"Kakamega County",KE,"Contea di Kakamega|Wilaya ya Kakamega"
+KE.21,"Kericho County",KE,"Contea di Kericho|Wilaya ya Kericho"
+KE.22,"Kiambu County",KE,"contea di Kiambu|Kaunti ya Kiambu"
+KE.23,"Kilifi County",KE,"contea di Kilifi|Kaunti ya Kilifi"
+KE.24,"Kirinyaga County",KE,"contea di Kirinyaga|Wilaya ya Kirinyaga"
+KE.25,"Kisii County",KE,"Contea di Kisii|Wilaya ya Kisii Kati"
+KE.26,"Kisumu County",KE,"Contea di Kisumu|Wilaya ya Kisumu"
+KE.27,"Kitui County",KE,"Contea di Kitui|Kaunti ya Kitui"
+KE.28,"Kwale County",KE,"contea di Kwale|Kaunti ya Kwale"
+KE.29,Laikipia,KE,"contea di Laikipia|Wilaya ya Laikipia"
+KE.30,Lamu,KE,
+KE.31,"Machakos County",KE,"Contea di Machakos|Kaunti ya Machakos"
+KE.32,"Makueni County",KE,"Contea di Makueni|Kaunti ya Makueni"
+KE.33,"Mandera County",KE,"contea di Mandera|Kaunti ya Mandera"
+KE.34,"Marsabit County",KE,"contea di Marsabit|Kaunti ya Marsabit"
+KE.35,"Meru County",KE,"contea di Meru|Kaunti ya Meru"
+KE.36,"Migori County",KE,"Contea di Migori|Wilaya ya Migori"
+KE.37,"Mombasa County",KE,"contea di Mombasa|Kaunti ya Mombasa"
+KE.38,Murang'A,KE,
+KE.39,"Nakuru County",KE,"Contea di Nakuru|Wilaya ya Nakuru"
+KE.40,Nandi,KE,
+KE.41,"Narok County",KE,"Contea di Narok|Kaunti ya Narok"
+KE.42,"Nyamira county",KE,"Contea di Nyamira|Wilaya ya Nyamira"
+KE.43,"Nyandarua County",KE,"contea di Nyandarua|Kaunti ya Nyandarua"
+KE.44,"Nyeri County",KE,"contea di Nyeri|Kaunti ya Nyeri"
+KE.45,"Samburu County",KE,"contea di Samburu|Kaunti ya Samburu"
+KE.46,"Siaya County",KE,"Contea di Siaya|Wilaya ya Siaya"
+KE.47,"Taita Taveta",KE,
+KE.48,"Tana River County",KE,"contea di Tana River|Kaunti ya Tana River"
+KE.49,"Tharaka - Nithi",KE,
+KE.50,"Trans Nzoia",KE,
+KE.51,"Turkana County",KE,"Contea di Turkana|Kaunti ya Turkana"
+KE.52,"Uasin Gishu County",KE,"contea di Uasin Gishu|Kaunti ya Uasin Gishu"
+KE.53,"Vihiga County",KE,"Contea di Vihiga|Kaunti ya Vihiga"
+KE.54,"Wajir County",KE,"contea di Wajir|Kaunti ya Wajir"
+KE.55,"West Pokot County",KE,"Contea di West Pokot|Kaunti ya Pokot Magharibi"
+KG.01,Bishkek,KG,"Бишкек Шаары"
+KG.02,"Chuy Region",KG,"provincia di Čuj|Чүй Облусу|Chuy"
+KG.03,"Jalal-Abad Region",KG,"provincia di Žalalabad|Жалал-Абад Облусу|Jalolobod"
+KG.04,"Naryn Region",KG,"provincia di Naryn|Нарын Облусу|Norin"
+KG.06,"Talas Region",KG,"provincia di Talas|Талас Облусу|Talas"
+KG.07,Issyk-Kul,KG,"provincia di Ysykköl|Ысык-Көл Облусу|Issiq-Koʻl"
+KG.08,"Osh Region",KG,"provincia di Oš|Ош Облусу|Oʻsh"
+KG.09,Batken,KG,"provincia di Batken|Баткен Облусу|Botken"
+KG.10,"Osh City",KG,
+KH.02,"Kampong Cham",KH,"provincia di Kampong Cham|ខេត្ត​កំពង់ចាម"
+KH.03,"Kampong Chhnang",KH,"provincia di Kampong Chhnang|ខេត្តកំពង់ឆ្នាំង"
+KH.04,"Kampong Speu Province",KH,"provincia di Kampong Speu|ខេត្តកំពង់ស្ពឺ|Kampong Spoe"
+KH.05,"Kampong Thom",KH,"provincia di Kampong Thom|ខេត្តកំពង់ធំ"
+KH.07,Kandal,KH,"provincia di Kandal|ខេត្តកណ្ដាល"
+KH.08,"Koh Kong",KH,"Provincia di Koh Kong|ខេត្តកោះកុង|Province de Kaoh Kong"
+KH.09,Kratie,KH,
+KH.10,Mondolkiri,KH,"Môndôl Kiri"
+KH.12,Pursat,KH,"provincia di Pursat|ខេត្តពោធិ៍សាត់|Pouthisat"
+KH.13,"Preah Vihear",KH,"provincia di Preah Vihear|ខេត្តព្រះវិហារ"
+KH.14,"Prey Veng",KH,"provincia di Prey Veng|ខេត្តព្រៃវែង"
+KH.17,"Stung Treng",KH,"provincia di Stung Treng|ខេត្តស្ទឹងត្រែង|Stoeng Treng"
+KH.18,"Svay Rieng",KH,"provincia di Svay Rieng|ខេត្តស្វាយរៀង"
+KH.19,Takeo,KH,
+KH.21,Kampot,KH,"provincia di Kampot|ខេត្តកំពត"
+KH.22,"Phnom Penh",KH,"Municipalité de Phnom-Penh"
+KH.23,Ratanakiri,KH,"provincia di Ratanakiri|Khétt Rôtânôkiri|Province de Ratanakiri"
+KH.24,"Siem Reap",KH,
+KH.25,"Banteay Meanchey",KH,"provincia di Banteay Meanchey|ខេត្តបន្ទាយមានជ័យ|Banteay Mean Chey"
+KH.26,Kep,KH,"Khétt Kêb"
+KH.27,"Ŏtâr Méanchey",KH,"Otar Meanchey"
+KH.28,"Preah Sihanouk",KH,"Khétt Preăh Seihânŭ"
+KH.29,Battambang,KH,"provincia di Battambang|ខេត្តបាត់ដំបង"
+KH.30,Pailin,KH,"Khétt Pailĭn"
+KH.31,"Tboung Khmum",KH,
+KI.01,"Gilbert Islands",KI,
+KI.02,"Line Islands",KI,
+KI.03,"Phoenix Islands",KI,"Isole della Fenice"
+KM.01,Anjouan,KM,"حنزوان|Île Autonome d'Anjouan"
+KM.02,"Grande Comore",KM,"القمر الكبرى|Île Autonome de Grande Comore"
+KM.03,Mohéli,KM,"موحيلي|Île Autonome de Mohéli|Moheli"
+KN.01,"Christ Church Nichola Town",KN,
+KN.02,"Saint Anne Sandy Point",KN,
+KN.03,"Saint George Basseterre",KN,
+KN.04,"Saint George Gingerland",KN,
+KN.05,"Saint James Windwa",KN,
+KN.06,"Saint John Capesterre",KN,
+KN.07,"Saint John Figtree",KN,
+KN.08,"Saint Mary Cayon",KN,
+KN.09,"Saint Paul Capesterre",KN,
+KN.10,"Saint Paul Charlestown",KN,
+KN.11,"Saint Peter Basseterre",KN,
+KN.12,"Saint Thomas Lowland",KN,
+KN.13,"Middle Island",KN,
+KN.15,"Trinity Palmetto Point",KN,
+KP.01,Chagang,KP,자강도
+KP.03,"South Hamgyong",KP,Hamgyŏng-namdo
+KP.06,"South Hwanghae",KP,황해남도
+KP.07,"North Hwanghae",KP,황해북도
+KP.09,Kangwŏn-do,KP,강원도|Kangwon-do
+KP.11,P'yŏngan-bukto,KP,P’yŏngan-bukto|P'yongan-bukto
+KP.12,Pyongyang,KP,평양직할시
+KP.13,Yanggang-do,KP,량강도
+KP.14,Nampo,KP,
+KP.15,"South Pyongan",KP,P’yŏngan-namdo
+KP.17,"North Hamgyong",KP,함경북도
+KP.18,Rason,KP,Rasŏn|라선특별시
+KP.19,Kaesong,KP,
+KR.01,Jeju-do,KR,제주특별자치도
+KR.03,Jeollabuk-do,KR,전라북도
+KR.05,"North Chungcheong",KR,충청북도
+KR.06,Gangwon-do,KR,강원도
+KR.10,Busan,KR,부산광역시
+KR.11,Seoul,KR,Seul|서울특별시
+KR.12,Incheon,KR,인천광역시
+KR.13,Gyeonggi-do,KR,경기도
+KR.14,Gyeongsangbuk-do,KR,경상북도
+KR.15,Daegu,KR,대구광역시
+KR.16,Jeollanam-do,KR,전라남도
+KR.17,Chungcheongnam-do,KR,충청남도
+KR.18,Gwangju,KR,광주광역시
+KR.19,Daejeon,KR,대전광역시
+KR.20,Gyeongsangnam-do,KR,경상남도
+KR.21,Ulsan,KR,울산광역시
+KR.22,Sejong-si,KR,세종특별자치시
+KW.02,"Al Asimah",KW,"مُحَافَظَة اَلْعَاصِمَة"
+KW.04,"Al Aḩmadī",KW,"Al-Ahmad|مُحَافَظَة اَلأَحْمَدِي|Al Ahmadi"
+KW.05,"Al Jahra Governorate",KW,"Al-Jahra|مُحَافَظَة الجَهْرَاء"
+KW.07,"Al Farwaniyah",KW,"Al-Farwaniyah|مُحَافَظَة اَلْفَرْوَانِيَّة"
+KW.08,Hawalli,KW,"مُحَافَظَة حَوَلِّي"
+KW.09,"Mubārak al Kabīr",KW,"Mubarak al Kabir"
+KY.10346796,"George Town",KY,
+KY.10375968,"West Bay",KY,
+KY.10375969,"Bodden Town",KY,
+KY.10375970,"North Side",KY,
+KY.10375971,"East End",KY,
+KY.10375972,"Sister Island",KY,
+KZ.01,"Almaty Region",KZ,"Алматы Облысы|Алматинская Область"
+KZ.02,Almaty,KZ,Алматы
+KZ.03,Aqmola,KZ,"Ақмола Облысы|Акмолинская область"
+KZ.04,Aktobe,KZ,"Ақтөбе Облысы|Актюбинская Область"
+KZ.05,Astana,KZ,Астана
+KZ.06,"Atyrau Oblisi",KZ,"Атырау Облысы|Атырауская Область"
+KZ.07,"West Kazakhstan",KZ,"Батыс Қазақстан Облысы|Zapadno-Kazakhstanskaya Oblast’"
+KZ.08,Baikonur,KZ,"Bayqongyr Qalasy|Байконур"
+KZ.09,Mangystau,KZ,"Mangghystaū Oblysy|Mangistauskaya Oblast’"
+KZ.10,Turkistan,KZ,"Түркістан облысы|Туркестанская область"
+KZ.11,"Pavlodar Region",KZ,"regione di Pavlodar|Pavlodar Oblysy|Pavlodarskaya Oblast’"
+KZ.12,Karaganda,KZ,"regione di Karaganda|Qaraghandy Oblysy|Karagandinskaya Oblast’"
+KZ.12510143,"Abai Region",KZ,"Абай облысы|Абайская область"
+KZ.12510144,"Zhetysu Region",KZ,"Жетісу облысы|Жетысуская область"
+KZ.12510145,"Ulytau Region",KZ,"Ұлытау облысы|Улытауская область"
+KZ.13,Kostanay,KZ,"Qostanay Oblysy|Kostanayskaya Oblast’"
+KZ.14,Kyzylorda,KZ,"Qyzylorda Oblysy|Kyzylordinskaya Oblast’"
+KZ.15,"East Kazakhstan",KZ,"Shyghys Qazaqstan Oblysy|Vostochno-Kazakhstanskaya Oblast’"
+KZ.1537272,Shymkent,KZ,Шымкент
+KZ.16,"North Kazakhstan",KZ,"Soltüstik Qazaqstan Oblysy|Severo-Kazakhstanskaya Oblast’"
+KZ.17,Zhambyl,KZ,"Zhambyl Oblysy|Zhambylskaya Oblast’"
+LA.01,Attapu,LA,ແຂວງ​ອັດຕະປື
+LA.02,"Champasak Province",LA,"provincia di Champasak|ຈຳປາສັກ|Champasak"
+LA.03,Houaphan,LA,ຫົວພັນ
+LA.07,Oudômxai,LA,Oudomxai
+LA.13,Xiagnabouli,LA,
+LA.14,Xiangkhoang,LA,
+LA.15,"Khammouane Province",LA,"provincia di Khammouan|ແຂວງຄຳມ່ວນ|Khammouan"
+LA.16,Loungnamtha,LA,
+LA.17,"Luang Prabang Province",LA,"provincia di Luang Prabang|ແຂວງຫຼວງພະບາງ|province de Louang-Phabang"
+LA.18,Phôngsali,LA,Phongsali
+LA.19,"Salavan Province",LA,"provincia di Salavan|ແຂວງສາລະວັນ|Salavan"
+LA.20,"Savannakhet Province",LA,"provincia di Savannakhet|ແຂວງສະຫວັນນະເຂດ|Savannakhét"
+LA.22,Bokeo,LA,"provincia di Bokeo|ແຂວງບໍ່ແກ້ວ|Bokèo"
+LA.23,Bolikhamsai,LA,"provincia di Bolikhamxai|ແຂວງບໍລິຄໍາໄຊ|Bolikhamxai"
+LA.24,"Vientiane Prefecture",LA,"prefettura di Vientiane|ນະຄອນຫຼວງວຽງຈັນ|Vientiane"
+LA.26,Xékong,LA,Xekong
+LA.27,Vientiane,LA,"provincia di Vientiane|ແຂວງວຽງຈັນ"
+LA.28,Xaisomboun,LA,
+LB.04,Beirut,LB,"محافظة بيروت|Beyrouth"
+LB.05,"Mount Lebanon",LB,"محافظة جبل لبنان|Mont Liban"
+LB.06,"South Governorate",LB,"governatorato del Sud Libano|محافظة لبنان الجنوبي|Liban-Sud"
+LB.07,Nabatieh,LB,"محافظة النبطية|Nabatiyé"
+LB.08,Bekaa,LB,"محافظة البقاع"
+LB.09,"North Lebanon",LB,"محافظة لبنان الشمالي|Liban-Nord"
+LB.10,Akkar,LB,"محافظة عكار"
+LB.11,"Baalbek-Hermel Governorate",LB,"Governatorato di Baalbek-Hermel|محافظة بعلبك - الهرمل|Baalback-Hermel"
+LC.01,Anse-la-Raye,LC,
+LC.03,Castries,LC,"quartiere di Castries"
+LC.04,Choiseul,LC,"quartiere di Choiseul"
+LC.05,Dennery,LC,"quartiere di Dennery"
+LC.06,Gros-Islet,LC,
+LC.07,Laborie,LC,"quartiere di Laborie"
+LC.08,Micoud,LC,"quartiere di Micoud"
+LC.09,Soufrière,LC,Soufriere
+LC.10,Vieux-Fort,LC,
+LC.12,Canaries,LC,
+LI.01,Balzers,LI,"Gemeinde Balzers"
+LI.02,Eschen,LI,
+LI.03,Gamprin,LI,
+LI.04,Mauren,LI,
+LI.05,Planken,LI,
+LI.06,Ruggell,LI,
+LI.07,Schaan,LI,
+LI.08,Schellenberg,LI,
+LI.09,Triesen,LI,
+LI.10,Triesenberg,LI,
+LI.11,Vaduz,LI,
+LK.29,"Central Province",LK,"provincia Centrale|මධ්යම|மத்திய மாகாணம்"
+LK.30,"North Central Province",LK,"provincia Centro-Settentrionale|උතුරු මැද|வட மத்திய மாகாணம்"
+LK.32,"North Western Province",LK,"provincia Nord-Occidentale|වයඹ|வட மேல் மாகாணம்"
+LK.33,"Sabaragamuwa Province",LK,Sabaragamuwa|සබරගමුව|சபரகமுவ
+LK.34,"Southern Province",LK,"provincia Meridionale|දකුණු|தென் மாகாணம்"
+LK.35,"Uva Province",LK,Uva|ඌව|ஊவா
+LK.36,"Western Province",LK,"provincia Occidentale|බස්නාහිර|மேல் மாகாணம்"
+LK.37,"Eastern Province",LK,"provincia Orientale|නැගෙනහිර|கிழக்கு"
+LK.38,"Northern Province",LK,"provincia Settentrionale|උතුරු|மத்திய மாகாணம்"
+LR.01,"Bong County",LR,"contea di Bong"
+LR.09,Nimba,LR,"contea di Nimba"
+LR.10,"Sinoe County",LR,"contea di Sinoe"
+LR.11,"Grand Bassa County",LR,"contea di Grand Bassa"
+LR.12,"Grand Cape Mount County",LR,"contea di Grand Cape Mount"
+LR.13,"Maryland County",LR,"contea di Maryland"
+LR.14,"Montserrado County",LR,"contea di Montserrado"
+LR.15,"Bomi County",LR,"contea di Bomi"
+LR.16,"Grand Kru County",LR,"contea di Grand Kru"
+LR.17,"Margibi County",LR,"contea di Margibi"
+LR.18,"River Cess County",LR,"contea di River Cess"
+LR.19,"Grand Gedeh County",LR,"contea di Grand Gedeh"
+LR.20,"Lofa County",LR,"contea di Lofa"
+LR.21,"Gbarpolu County",LR,"contea di Gbarpolu"
+LR.22,"River Gee County",LR,"contea di River Gee"
+LS.10,Berea,LS,"distretto di Berea"
+LS.11,Butha-Buthe,LS,"distretto di Butha-Buthe"
+LS.12,Leribe,LS,"distretto di Leribe"
+LS.13,"Mafeteng District",LS,"distretto di Mafeteng|Mafeteng"
+LS.14,"Maseru District",LS,"distretto di Maseru|Maseru"
+LS.15,"Mohale's Hoek District",LS,"distretto di Mohale's Hoek|Mohale's Hoek"
+LS.16,"Mokhotlong District",LS,"distretto di Mokhotlong|Mokhotlong"
+LS.17,"Qacha's Nek District",LS,"distretto di Qacha's Nek|Qacha's Nek"
+LS.18,Quthing,LS,"distretto di Quthing"
+LS.19,Thaba-Tseka,LS,"distretto di Thaba-Tseka"
+LT.56,Alytus,LT,"contea di Alytus|Alytaus apskritis|Алитусский уезд"
+LT.57,Kaunas,LT,"contea di Kaunas|Kauno apskritis|Каунасский уезд"
+LT.58,"Klaipėda County",LT,"contea di Klaipėda|Klaipėdos apskritis|Клайпедский уезд|Klaipeda County"
+LT.59,"Marijampolė County",LT,"contea di Marijampolė|Marijampolės apskritis|Мариямпольский уезд|Marijampole County"
+LT.60,Panevėžys,LT,"contea di Panevėžys|Panevėžio Apskritis|Паневежский уезд|Panevezys"
+LT.61,Siauliai,LT,"contea di Šiauliai|Šiaulių apskritis|Шяуляйский уезд"
+LT.62,"Tauragė County",LT,"contea di Tauragė|Tauragės apskritis|Таурагский уезд|Taurage County"
+LT.63,Telsiai,LT,"contea di Telšiai|Telšių apskritis|Тельшяйский уезд"
+LT.64,Utena,LT,"contea di Utena|Utenos apskritis|Утенский уезд"
+LT.65,Vilnius,LT,"contea di Vilnius|Vilniaus apskritis|Вильнюсский уезд"
+LU.CA,Capellen,LU,"Kanton Kapellen|Kanton Capellen"
+LU.CL,Clervaux,LU,Klierf|Clerf
+LU.DI,Diekirch,LU,"Dikrech|Kanton Diekirch"
+LU.EC,Echternach,LU,"Iechternach|Kanton Echternach"
+LU.ES,Esch-sur-Alzette,LU,
+LU.GR,Grevenmacher,LU,"Gréiwemaacher|Kanton Grevenmacher"
+LU.LU,Luxembourg,LU,Lëtzebuerg|Luxemburg
+LU.ME,Mersch,LU,"Miersch|Kanton Mersch"
+LU.RD,Redange,LU,"Kanton Redange|Redingen"
+LU.RM,Remich,LU,"Réimech|Kanton Remich"
+LU.VD,Vianden,LU,"Veianen|Kanton Vianden"
+LU.WI,Wiltz,LU,"Wolz|Kanton Wiltz"
+LV.01,"Aizkraukle Municipality",LV,"Aizkraukles novads"
+LV.02,"Alūksne Municipality",LV,"Alūksne|Alūksnes novads|Алуксненский край|Aluksne Municipality"
+LV.03,"Balvi Municipality",LV,"Balvu novads"
+LV.04,"Bauska Municipality",LV,"Bauskas novads"
+LV.05,"Cēsis Municipality",LV,"Cēsu novads|Цесисский край|Cesis Municipality"
+LV.06,Daugavpils,LV,Даугавпилс
+LV.08,"Dobele Municipality",LV,"Dobeles novads"
+LV.09,"Gulbene Municipality",LV,"Comune di Gulbene|Gulbenes novads|Гулбенский край"
+LV.10,"Jēkabpils Municipality",LV,"Jēkabpils (comune)|Jēkabpils novads|Екабпилсский край|Jekabpils Municipality"
+LV.11,Jelgava,LV,Елгава
+LV.12,"Jelgava Municipality",LV,"Jelgavas novads"
+LV.13,Jūrmala,LV,Jurmala
+LV.14,"Krāslava Municipality",LV,"Krāslavas novads|Kraslava Municipality"
+LV.15,"Kuldīga Municipality",LV,"Kuldīgas novads|Kuldiga Municipality"
+LV.16,Liepaja,LV,Liepāja|Лиепая
+LV.18,"Limbaži Municipality",LV,"Limbažu novads|Limbazi Municipality"
+LV.19,"Ludza Municipality",LV,"Ludzas novads"
+LV.20,"Madonas novads",LV,
+LV.21,Ogre,LV,"Ogres novads|Огрский край"
+LV.22,"Preiļu novads",LV,"Прейльский край|Preilu novads"
+LV.23,Rēzekne,LV,Rezekne
+LV.24,"Rēzekne Municipality",LV,"Rēzeknes novads|Rezekne Municipality"
+LV.25,Riga,LV,Rīga|Рига
+LV.27,"Saldus Rajons",LV,"Saldus novads"
+LV.28,"Talsu novads",LV,
+LV.29,"Tukums Municipality",LV,"Tukums|Tukuma novads|Тукумский край"
+LV.30,Valka,LV,"Comune di Valka|Valkas novads|Валкский край"
+LV.31,Valmiera,LV,
+LV.32,Ventspils,LV,Вентспилс
+LV.33,"Ventspils Municipality",LV,"Ventspils|Ventspils novads|Вентспилсский край"
+LV.34,Ādaži,LV,"Ādažu Novads|Adazi"
+LV.80,Ķekava,LV,"Ķekavas Novads|Кекавский край|Kekava"
+LV.90,Līvāni,LV,"Līvānu Novads|Ливанский край|Livani"
+LV.95,Mārupe,LV,"Mārupes Novads|Marupe"
+LV.A2,Olaine,LV,"Comune di Olaine|Olaines Novads|Олайнский край"
+LV.AN,"Augšdaugava Municipality",LV,"Augšdaugavas novads|Аугшдаугавский край|Augsdaugava Municipality"
+LV.B5,"Ropaži Municipality",LV,"Ropaži|Ropažu novads|Ропажский край|Ropazi Municipality"
+LV.C3,"Salaspils Municipality",LV,"comune di Salaspils|Salaspils novads|Саласпилсский край"
+LV.C5,"Saulkrasti Municipality",LV,"Saulkrastu novads"
+LV.C7,"Sigulda Municipality",LV,"Siguldas novads"
+LV.D1,"Smiltene Municipality",LV,"Smiltenes novads"
+LV.DN,"South Kurzeme Municipality",LV,"comune della Curlandia meridionale|Dienvidkurzemes novads|Южно-Курземский край"
+LV.E1,"Varakļāni Municipality",LV,"Varakļāni|Varakļānu novads|Вараклянский край|Varaklani Municipality"
+LY.63,"Al Jabal al Akhdar",LY,"شعبية الجبل الاخضر"
+LY.64,"Al Jufrah",LY,"Distretto di Giofra|شعبية الجفرة"
+LY.65,"Al Kufrah",LY,"distretto di Cufra|شعبية الكفرة"
+LY.66,"Al Marj",LY,"شعبية المرج"
+LY.67,"An Nuqat al Khams",LY,"شعبية النقاط الخمس"
+LY.68,"Az Zawiyah",LY,"شعبية الزاوية"
+LY.69,Banghazi,LY,"شعبية بنغازي"
+LY.70,Darnah,LY,"شعبية درنة"
+LY.71,Ghat,LY,"شعبية غات"
+LY.72,Misratah,LY,"شعبية مصراتة"
+LY.73,"Murzuq District",LY,"distretto di Murzuch|شعبية مرزق"
+LY.74,Nalut,LY,"شعبية نالوت"
+LY.75,"Sabha District",LY,"distretto di Sebha|شعبية سبها"
+LY.76,Surt,LY,"شعبية سرت"
+LY.77,Tripoli,LY,"شعبية طرابلس"
+LY.78,"Wadi ash Shati'",LY,الشاطئ
+LY.79,"Al Butnan",LY,"شعبية البطنان"
+LY.80,"Jabal al Gharbi",LY,"distretto di al-Jabal al-Gharbi|الجبل أﻠﻐﺮﺒﯽ"
+LY.81,"Al Jafarah",LY,"شعبية الجفارة"
+LY.82,"Al Marqab",LY,"شعبية المرقب"
+LY.83,"Al Wahat",LY,"شعبية الواحات"
+LY.84,"Wadi al Hayat",LY,"شعبية وادي الحياة"
+MA.01,"Tanger-Tetouan-Al Hoceima",MA,"طنجة - تطوان - الحسيمة|ⵟⴰⵏⵊⴰ ⵜⵉⵟⵡⴰⵏ ⵍⵃⵓⵙⵉⵎⴰ"
+MA.02,Oriental,MA,"Regione Orientale|جهة الشرق"
+MA.03,Fes-Meknes,MA,فاس-مكناس
+MA.04,Rabat-Salé-Kénitra,MA,ⴻⵕⵕⴱⴰⵟ-ⵙⵍⴰ-ⵇⵏⵉⵟⵔⴰ|Rabat-Sale-Kenitra
+MA.05,"Beni Mellal-Khenifra",MA,"بني ملال - خنيفرة"
+MA.06,Casablanca-Settat,MA,"الدار البيضاء - سطات"
+MA.07,Marrakesh-Safi,MA,"مراكش آسفي|ⵎⵕⵕⴰⴽⵛ ⴰⵙⴼⵉ"
+MA.08,Drâa-Tafilalet,MA,Draa-Tafilalet
+MA.09,Souss-Massa,MA,"سوس ماسة"
+MA.10,"Guelmim-Oued Noun",MA,"جهة كلميم وادي نون"
+MA.11,"Laayoune-Sakia El Hamra",MA,"العيون - الساقية الحمراء|ⵍⵄⵢⵓⵏ ⵜⴰⵔⴳⴰ ⵜⴰⵣⴳⴳⵯⴰⵖⵜ"
+MA.12,"Dakhla-Oued Ed-Dahab",MA,
+MC.00,"Municipality of Monaco",MC,Monaco
+MD.51,Gagauzia,MD,Găgăuzia|Гагаузия
+MD.57,"Chișinău Municipality",MD,"Municipiul Chișinău|Кишинёв|Chisinau Municipality"
+MD.58,Transnistria,MD,
+MD.59,"Anenii Noi",MD,"distretto di Anenii Noi|АнеНий-Ной|Новоаненский район"
+MD.60,Bălţi,MD,Balti
+MD.61,Basarabeasca,MD,"distretto di Basarabeasca|Районул Басарабяска|Бессарабский район"
+MD.62,"Bender Municipality",MD,"Municipiul Bender|Бендеры"
+MD.63,Briceni,MD,"distretto di Briceni|Районул Бричень|Бричанский район"
+MD.64,Cahul,MD,"distretto di Cahul|Raionul Cahul|Кагульский район"
+MD.65,Cantemir,MD,"distretto di Cantemir|Raionul Cantemir|Кантемирский район"
+MD.66,Călăraşi,MD,Calarasi
+MD.67,Căuşeni,MD,Causeni
+MD.68,Cimişlia,MD,"distretto di Cimișlia|Районул Чимишлия|Чимишлийский район|Cimislia"
+MD.69,Criuleni,MD,"distretto di Criuleni|Криулянский район"
+MD.70,Donduşeni,MD,"distretto di Dondușeni|Raionul Dondușeni|Дондюшанский район|Donduseni"
+MD.71,Drochia,MD,"Районул Дрокия|Дрокиевский район"
+MD.72,"Dubăsari District",MD,"distretto di Dubăsari|Raionul Dubăsari|Дубоссарский район|Dubasari District"
+MD.73,"Raionul Edineţ",MD,"Районул Единец|Единецкий район|Raionul Edinet"
+MD.74,Fălești,MD,"distretto di Fălești|Raionul Fălești|Фалештский район|Falesti"
+MD.75,Floreşti,MD,"distretto di Florești|Районул Флорешть|Флорештский район|Floresti"
+MD.76,Glodeni,MD,"distretto di Glodeni|Районул Глодень|Глодянский район"
+MD.77,Hînceşti,MD,"distretto di Hîncești|Районул Хынчешть|Хынчештский район|Hincesti"
+MD.78,Ialoveni,MD,"distretto di Ialoveni|Raionul Ialoveni|Яловенский район"
+MD.79,Leova,MD,"distretto di Leova|Районул Леова|Леовский район"
+MD.80,Nisporeni,MD,"distretto di Nisporeni|Районул Ниспорень|Ниспоренский район"
+MD.81,"Raionul Ocniţa",MD,"Районул Окниця|Окницкий район|Raionul Ocnita"
+MD.82,Orhei,MD,"Distretto di Orhei|Районул Орхей|Оргеевский район"
+MD.83,Rezina,MD,"distretto di Rezina|Raionul Rezina|Резинский район"
+MD.84,Rîşcani,MD,"distretto di Rîșcani|Районул Рышкань|Рышканский район|Riscani"
+MD.85,Sîngerei,MD,"distretto di Sîngerei|Районул Сынӂерей|Сынжерейский район|Singerei"
+MD.86,Şoldăneşti,MD,"distretto di Șoldănești|Raionul Șoldănești|Шолданештский район|Soldanesti"
+MD.87,"Soroca District",MD,"distretto di Soroca|Районул Сорока|Сорокский район"
+MD.88,Stefan-Voda,MD,"Суворовский Район"
+MD.89,Strășeni,MD,"distretto di Strășeni|raionul Strășeni|Страшенский район|Straseni"
+MD.90,Taraclia,MD,"distretto di Taraclia|Районул Тараклия|Тараклийский район"
+MD.91,Teleneşti,MD,"distretto di Telenești|Районул Теленешть|Теленештский район|Telenesti"
+MD.92,Ungheni,MD,"Distretto di Ungheni|Районул Унгень|Унгенский район"
+ME.01,Andrijevica,ME,"Општина Андријевица"
+ME.02,Bar,ME,"Општина Бар"
+ME.03,Berane,ME,"Општина Беране"
+ME.04,"Bijelo Polje",ME,"Бијело Поље"
+ME.05,Budva,ME,"Општина Будва"
+ME.06,Cetinje,ME,"Општина Цетиње"
+ME.07,Danilovgrad,ME,"Оптшина Даниловград"
+ME.08,"Herceg Novi",ME,"Castelnuovo|Херцег Нови"
+ME.09,"Opština Kolašin",ME,"Општина Колашин|Opstina Kolasin"
+ME.10,Kotor,ME,Cattaro|Котор
+ME.11,Mojkovac,ME,"Општина Мојковац"
+ME.12,"Opština Nikšić",ME,"Општина Никшић|Opstina Niksic"
+ME.13,"Opština Plav",ME,"Opstina Plav"
+ME.14,Pljevlja,ME,"Општина Пљевља"
+ME.15,"Opština Plužine",ME,"Општина Плужине|Opstina Pluzine"
+ME.16,Podgorica,ME,Подгорица
+ME.17,"Rožaje Municipality",ME,"Рожаје|Rozaje Municipality"
+ME.18,"Opština Šavnik",ME,"Општина Шавник|Opstina Savnik"
+ME.19,Tivat,ME,"Општина Тиват"
+ME.20,Ulcinj,ME,"Општина Улцињ"
+ME.21,"Opština Žabljak",ME,"Општина Жабљак|Opstina Zabljak"
+ME.22,"Gusinje Municipality",ME,"Opština Gusinje"
+ME.23,"Petnjica Municipality",ME,"Opština Petnjica"
+ME.24,"Tuzi Municipality",ME,Тузи
+ME.25,Zeta,ME,
+MF.00,"Saint Martin",MF,"Saint-Martin (Antilles françaises)"
+MG.11,Analamanga,MG,
+MG.12,Vakinankaratra,MG,
+MG.13,Itasy,MG,
+MG.14,Bongolava,MG,
+MG.21,"Upper Matsiatra",MG,"Matsiatra Supérieur|Haute Matsiatra"
+MG.22,"Amoron'i Mania",MG,
+MG.24,Ihorombe,MG,
+MG.25,Atsimo-Atsinanana,MG,
+MG.26,"Fitovinany Region",MG,
+MG.27,"Vatovavy Region",MG,
+MG.31,Atsinanana,MG,
+MG.32,Analanjirofo,MG,
+MG.33,"Alaotra Mangoro",MG,
+MG.41,Boeny,MG,
+MG.42,Sofia,MG,
+MG.43,Betsiboka,MG,
+MG.44,Melaky,MG,
+MG.51,Atsimo-Andrefana,MG,
+MG.52,Androy,MG,
+MG.53,Anosy,MG,
+MG.54,Menabe,MG,
+MG.71,Diana,MG,
+MG.72,Sava,MG,
+MH.007,"Ailinginae Atoll",MH,"Aelōn̄in Ae"
+MH.010,"Ailinglaplap Atoll",MH,
+MH.030,"Ailuk Atoll",MH,
+MH.040,"Arno Atoll",MH,
+MH.050,"Aur Atoll",MH,
+MH.060,"Bikar Atoll",MH,Pikaar
+MH.070,"Bikini Atoll",MH,
+MH.073,"Bokak Atoll",MH,
+MH.080,"Ebon Atoll",MH,
+MH.090,"Enewetak Atoll",MH,
+MH.100,"Erikub Atoll",MH,
+MH.110,"Jabat Island",MH,
+MH.120,"Jaluit Atoll",MH,
+MH.130,"Jemo Island",MH,Jemo̧
+MH.140,"Kili Island",MH,
+MH.150,"Kwajalein Atoll",MH,
+MH.160,"Lae Atoll",MH,
+MH.170,"Lib Island",MH,
+MH.180,"Likiep Atoll",MH,
+MH.190,"Majuro Atoll",MH,
+MH.300,"Maloelap Atoll",MH,
+MH.310,"Mejit Island",MH,
+MH.320,"Mili Atoll",MH,
+MH.330,"Namdrik Atoll",MH,
+MH.340,"Namu Atoll",MH,
+MH.350,"Rongelap Atoll",MH,
+MH.360,"Rongrik Atoll",MH,
+MH.385,"Taka Atoll",MH,
+MH.390,"Ujae Atoll",MH,
+MH.400,Ujelang,MH,
+MH.410,"Utrik Atoll",MH,
+MH.420,"Wotho Atoll",MH,
+MH.430,"Wotje Atoll",MH,
+MK.01,Arachinovo,MK,"Општина Арачиново"
+MK.04,Berovo,MK,"Општина Берово"
+MK.06,Bitola,MK,"Општина Битола"
+MK.08,Bogdanci,MK,"Општина Богданци|Komuna e Bogdancës"
+MK.11,Bosilovo,MK,"Општина Босилово|Komuna e Bosilovës"
+MK.12,Brvenica,MK,"Општина Брвеница|Komuna e Bërvenicës"
+MK.18,"Centar Zhupa",MK,"Општина Центар Жупа"
+MK.19,Češinovo-Obleševo,MK,"Opština Češinovo-Obleševo|Komuna e Çeshinovo-Obleshevës|Cesinovo-Oblesevo"
+MK.20,"Chucher Sandevo",MK,"Општина Чучер-Сандево"
+MK.22,Delchevo,MK,"Општина Делчево"
+MK.25,"Demir Kapija",MK,"Општина Демир Капија"
+MK.28,Dolneni,MK,"Општина Долнени|Komuna e Dollnenit"
+MK.33,Gevgelija,MK,"Општина Гевгелија"
+MK.35,Gradsko,MK,"Општина Градско|Komuna e Grackës"
+MK.36,Ilinden,MK,"Komuna e Belimbegut"
+MK.40,Karbinci,MK,"Општина Карбинци|Komuna e Karbincës"
+MK.43,Kichevo,MK,"Општина Кичево"
+MK.46,Kochani,MK,"Општина Кочани"
+MK.47,Konche,MK,"Општина Конче"
+MK.51,Kratovo,MK,"Општина Кратово"
+MK.52,"Kriva Palanka",MK,"Општина Крива Паланка"
+MK.53,Krivogashtani,MK,"Општина Кривогаштани"
+MK.54,Krushevo,MK,"Општина Крушево"
+MK.59,Lipkovo,MK,"Општина Липково"
+MK.60,Lozovo,MK,"Општина Лозово|Komuna e Llozovës"
+MK.62,"Makedonska Kamenica",MK,"Општина Македонска Каменица|Komuna e Kamenicës"
+MK.69,Negotino,MK,"Општина Неготино"
+MK.72,"Novo Selo",MK,"Општина Ново Село"
+MK.78,Pehchevo,MK,"Општина Пехчево"
+MK.79,Petrovec,MK,"Општина Петровец"
+MK.80,Plasnica,MK,"Општина Пласница|Komuna e Plasnicës"
+MK.83,Probishtip,MK,"Општина Пробиштип"
+MK.84,Radovish,MK,"Општина Радовиш"
+MK.85,Rankovce,MK,"Општина Ранковце"
+MK.86,Resen,MK,"Општина Ресен|Komuna e Resnjës"
+MK.87,Rosoman,MK,"Општина Росоман|Komuna e Rosomanit"
+MK.92,Sopište,MK,"Општина Сопиште|Sopiste"
+MK.97,"Staro Nagorichane",MK,"Општина Старо Нагоричане"
+MK.98,Shtip,MK,"Општина Штип"
+MK.A2,Studenichani,MK,"Општина Студеничани"
+MK.A4,"Sveti Nikole",MK,"Општина Свети Николе|Komuna e Sveti Nikollës"
+MK.A5,Tearce,MK,"Општина Теарце|Komuna e Tearcës"
+MK.A9,Vasilevo,MK,"Општина Василево"
+MK.B3,Vevchani,MK,"Општина Вевчани"
+MK.B4,Vinica,MK,"Општина Виница"
+MK.B7,Vrapchishte,MK,"Општина Врапчиште"
+MK.C2,Zelenikovo,MK,"Општина Зелениково"
+MK.C3,Zhelino,MK,"Општина Желино"
+MK.C6,Zrnovci,MK,"Општина Зрновци|Komuna e Zërnocit"
+MK.C7,Bogovinje,MK,"Општина Боговиње|Bogovina"
+MK.C9,Chashka,MK,"Čaška|Општина Чашка|Komuna e Çashkës"
+MK.D2,Debar,MK,"Општина Дебар"
+MK.D3,"Demir Hisar",MK,"Општина Демир Хисар"
+MK.D4,Gostivar,MK,Гостивар|Gostivari
+MK.D5,Jegunovce,MK,"Општина Јегуновце|Komuna e Jegunocit"
+MK.D6,Kavadarci,MK,Кавадарци
+MK.D7,Kumanovo,MK,"Општина Куманово"
+MK.D8,"Makedonski Brod",MK,"Општина Македонски Брод"
+MK.D9,Mogila,MK,"Општина Могила"
+MK.E1,Novaci,MK,"Општина Новаци"
+MK.E2,Ohrid,MK,"Општина Охрид"
+MK.E3,Prilep,MK,"Општина Прилеп"
+MK.E4,"Mavrovo and Rostuša",MK,"Mavrovo e Rostuša|Општина Маврово и Ростуша|Komuna e Mavrovës dhe Radostushës|Mavrovo and Rostusa"
+MK.E5,Dojran,MK,"Општина Дојран"
+MK.E6,Struga,MK,"Општина Струга"
+MK.E7,Strumica,MK,"Општина Струмица"
+MK.E8,Tetovo,MK,"Општина Тетово"
+MK.E9,Valandovo,MK,"Општина Валандово|Komuna e Vallandovës"
+MK.F1,Veles,MK,"Општина Велес"
+MK.F5,Debarca,MK,"Општина Дебрца|Komuna e Debarcës"
+MK.F6,"Grad Skopje",MK,
+ML.01,Bamako,ML,"District de Bamako|Bamakɔ"
+ML.03,Kayes,ML,"regione di Kayes|Káyì"
+ML.04,Mopti,ML,"regione di Mopti|ߡߏߕߌ ߘߌߣߋߖߊ"
+ML.05,Ségou,ML,"regione di Ségou|Segou"
+ML.06,Sikasso,ML,"regione di Sikasso|Síkaso"
+ML.07,Koulikoro,ML,"regione di Koulikoro|Kulukɔrɔ"
+ML.08,Tombouctou,ML,Tumutu
+ML.09,Gao,ML,"regione di Gao|Gàwó"
+ML.10,Kidal,ML,"regione di Kidal|Kidali"
+ML.12070575,Taoudénit,ML,"ߕߊߎߘߋߣߌ ߘߌߣߋߖߊ|Taoudenit"
+ML.12070577,Ménaka,ML,Menaka
+MM.01,Rakhine,MM,"ရခိုင် ပြည်နယ်"
+MM.02,"Chin State",MM,"Stato Chin|ချင်းပြည်နယ်‌"
+MM.03,Ayeyarwady,MM,
+MM.04,"Kachin State",MM,"Stato Kachin|ကချင်ပြည်နယ်"
+MM.05,"Kayin State",MM,"Stato Karen|ကရင်ပြည်နယ်"
+MM.06,"Kayah State",MM,"Stato Kayah|ကယားပြည်နယ်"
+MM.08,"Mandalay Region",MM,"regione di Mandalay|မန္တလေးတိုင်း"
+MM.10,"Sagaing Region",MM,"regione di Sagaing|စစ်ကိုင်းတိုင်း"
+MM.11,"Shan State",MM,"Stato Shan|ရှမ်းပြည်နယ်"
+MM.12,"Tanintharyi Region",MM,"regione di Tanintharyi|တနင်္သာရီတိုင်း"
+MM.13,Mon,MM,
+MM.15,Magway,MM,
+MM.16,"Bago Region",MM,"regione di Bago|ပဲခူးတိုင်း"
+MM.17,Yangon,MM,"regione di Yangon|ရန်ကုန်တိုင်းဒေသကြီး"
+MM.18,"Nay Pyi Taw",MM,
+MN.01,"Arkhangai Province",MN,"provincia dell'Arhangaj|Архангай Аймаг|Архангай"
+MN.02,Bayankhongor,MN,"Баянхонгор Аймаг|Баян-хонгор"
+MN.03,"Bayan-Ölgii Province",MN,"Баян-Өлгий Аймаг|Баян-Улгий|Bayan-OElgii Province"
+MN.06,"East Aimak",MN,"provincia del Dornod|Дорнод Аймаг|Дорнод"
+MN.07,"East Gobi Aymag",MN,"provincia del Dornogov'|Дорноговь Аймаг|Дорноговь"
+MN.08,"Middle Govĭ",MN,"Дундговь Аймаг|Middle Govi"
+MN.09,Dzabkhan,MN,"Завхан Аймаг"
+MN.10,"Govi-Altai Province",MN,"provincia del Gov'-Altaj|Говь-Алтай Аймаг|Говь-Алтай"
+MN.11,Hentiy,MN,"Хэнтий Аймаг"
+MN.12,Hovd,MN,"Ховд Аймаг|Ховд"
+MN.13,"Khövsgöl Province",MN,"Хөвсгөл Аймаг|Khubsugul’skiy Aymak|Khoevsgoel Province"
+MN.14,Ömnögovĭ,MN,"provincia dell'Ômnôgov'|Өмнөговь Аймаг|Умнеговь|OEmnoegovi"
+MN.15,Övörhangay,MN,"Өвөрхангай Аймаг|OEvoerhangay"
+MN.16,"Selenge Province",MN,"provincia del Sėlėngė|Сэлэнгэ Аймаг|Сэлэнгэ"
+MN.17,Sühbaatar,MN,"Сүхбаатар Аймаг|Suhbaatar"
+MN.18,"Central Aimak",MN,"Төв Аймаг|Tsentral’nyy Aymag"
+MN.19,"Uvs Province",MN,"provincia dell'Uvs|Увс Аймаг|Увс"
+MN.20,Ulaanbaatar,MN,Улан-Батор
+MN.21,Bulgan,MN,"provincia di Bulgan|Булган Аймаг|Булган"
+MN.23,"Darhan Uul",MN,"Darhan-Uul Aymag"
+MN.24,Govĭ-Sumber,MN,"Govĭsümber Aymag|Govi-Sumber"
+MN.25,Orhon,MN,
+MO.00,Macao,MO,澳门
+MO.11875154,"Nossa Senhora de Fátima",MO,"Nossa Senhora de Fatima"
+MO.11875155,"Santo António",MO,"聖安多尼堂區|Santo Antonio"
+MO.11875156,"São Lázaro",MO,"望德堂區|Sao Lazaro"
+MO.11875157,Sé,MO,大堂區|Se
+MO.11875158,"São Lourenço",MO,"風順堂區|Sao Lourenco"
+MO.11875159,"Our Lady of Carmo",MO,嘉模堂區
+MO.11875160,Cotai,MO,路氹填海區
+MO.11875161,"Saint Francis Xavier",MO,聖方濟各堂區
+MP.085,"Northern Islands",MP,
+MP.100,Rota,MP,
+MP.110,Saipan,MP,
+MP.120,Tinian,MP,
+MQ.MQ,Martinique,MQ,Martinica
+MR.00,Mauritania,MR,موريتانيا
+MR.01,"Hodh Ech Chargi",MR,"regione di Hodh-Charghi|ولاية الحوض الشرقي"
+MR.02,"Hodh El Gharbi",MR,"regione di Hodh-Gharbi|ولاية الحوض الغربي"
+MR.03,Assaba,MR,"regione di Assaba|ولاية العصابة"
+MR.04,Gorgol,MR,"regione di Gorgol|ولاية كركول"
+MR.05,Brakna,MR,"regione di Brakna|ولاية البراكنة"
+MR.06,Trarza,MR,"regione di Trarza|ولاية الترارزة"
+MR.07,Adrar,MR,"ولاية آدرار"
+MR.08,"Dakhlet Nouadhibou",MR,"regione di Dakhlet-Nouadhibou|ولاية داخلت نواذيبو"
+MR.09,Tagant,MR,"regione di Tagant|ولاية تكانت"
+MR.10,Guidimaka,MR,"regione di Guidimagha|ولاية كيدي ماغة"
+MR.11,"Tiris Zemmour",MR,"regione di Tiris-Zemmour|ولاية تيرس زمور"
+MR.12,Inchiri,MR,"regione di Inchiri|ولاية إينشيري"
+MR.13,"Nouakchott West",MR,"ولاية انواكشوط الغربية"
+MR.14,"Nouakchott North",MR,"ولاية انواكشوط الشمالية"
+MR.15,"Nouakchott South",MR,"ولاية انواكشوط الجنوبية"
+MS.01,"Saint Anthony",MS,
+MS.02,"Saint Georges",MS,
+MS.03,"Saint Peter",MS,
+MT.00,Malta,MT,
+MT.EST,Eastern,MT,Lvant
+MT.GOZ,Gozo,MT,Ghawdex
+MT.NOR,Northern,MT,Tramuntana
+MT.PRT,Port,MT,
+MT.STH,Southern,MT,Nofsinhar
+MT.WST,Western,MT,Punent
+MU.12,"Black River",MU,
+MU.13,Flacq,MU,
+MU.14,"Grand Port",MU,
+MU.15,Moka,MU,
+MU.16,Pamplemousses,MU,
+MU.17,"Plaines Wilhems",MU,
+MU.18,"Port Louis",MU,
+MU.19,"Rivière du Rempart",MU,"Riviere du Rempart"
+MU.20,Savanne,MU,
+MU.21,"Agalega Islands",MU,"îles Agaléga"
+MU.22,"Cargados Carajos",MU,"Écueils des Cargados Carajos"
+MU.23,Rodrigues,MU,
+MV.01,Seenu,MV,
+MV.05,Laamu,MV,
+MV.10346475,"Southern Ari Atoll",MV,
+MV.30,"Northern Ari Atoll",MV,"Ari Atholhu Uthuruburi"
+MV.31,"Baa Atholhu",MV,
+MV.32,"Dhaalu Atholhu",MV,
+MV.33,"Faafu Atholhu",MV,
+MV.34,"Gaafu Alif Atoll",MV,
+MV.35,"Gaafu Dhaalu Atoll",MV,
+MV.36,"Haa Alifu Atholhu",MV,
+MV.37,"Haa Dhaalu Atholhu",MV,
+MV.38,"Kaafu Atoll",MV,
+MV.39,"Faadhippolhu Atoll",MV,
+MV.40,Male,MV,Maale
+MV.41,"Meemu Atholhu",MV,
+MV.42,"Gnyaviyani Atoll",MV,
+MV.43,"Noonu Atoll",MV,
+MV.44,"Raa Atoll",MV,
+MV.45,"Shaviyani Atholhu",MV,
+MV.46,"Thaa Atholhu",MV,
+MV.47,"Vaavu Atholhu",MV,
+MW.C,"Central Region",MW,"regione Centrale"
+MW.N,"Northern Region",MW,"regione Settentrionale"
+MW.S,"Southern Region",MW,"regione Meridionale"
+MX.01,Aguascalientes,MX,"Estado de Aguascalientes"
+MX.02,"Baja California",MX,"Bassa California|Estado de Baja California"
+MX.03,"Baja California Sur",MX,"Bassa California del Sud|Estado de Baja California Sur"
+MX.04,Campeche,MX,"Estado de Campeche"
+MX.05,Chiapas,MX,"Estado de Chiapas"
+MX.06,Chihuahua,MX,"Estado de Chihuahua"
+MX.07,Coahuila,MX,"Estado de Coahuila de Zaragoza"
+MX.08,Colima,MX,"Estado de Colima"
+MX.09,"Mexico City",MX,"Città del Messico|Ciudad de México"
+MX.10,Durango,MX,"Estado de Durango"
+MX.11,Guanajuato,MX,"Estado de Guanajuato"
+MX.12,Guerrero,MX,"Estado de Guerrero"
+MX.13,Hidalgo,MX,"Estado de Hidalgo"
+MX.14,Jalisco,MX,"Estado de Jalisco"
+MX.15,México,MX,"Messico|Estado de México|Mexico"
+MX.16,Michoacán,MX,"Estado de Michoacán de Ocampo|Michoacan"
+MX.17,Morelos,MX,"Estado de Morelos"
+MX.18,Nayarit,MX,"Estado de Nayarit"
+MX.19,"Nuevo León",MX,"Estado de Nuevo León|Nuevo Leon"
+MX.20,Oaxaca,MX,"Estado de Oaxaca"
+MX.21,Puebla,MX,"Estado de Puebla"
+MX.22,Querétaro,MX,"Estado de Querétaro de Arteaga|Queretaro"
+MX.23,"Quintana Roo",MX,"Estado de Quintana Roo"
+MX.24,"San Luis Potosí",MX,"Estado de San Luis Potosí|San Luis Potosi"
+MX.25,Sinaloa,MX,"Estado de Sinaloa"
+MX.26,Sonora,MX,"Estado de Sonora"
+MX.27,Tabasco,MX,"Estado de Tabasco"
+MX.28,Tamaulipas,MX,"Estado de Tamaulipas"
+MX.29,Tlaxcala,MX,"Estado de Tlaxcala"
+MX.30,Veracruz,MX,"Estado de Veracruz-Llave"
+MX.31,Yucatán,MX,"Estado de Yucatán|Yucatan"
+MX.32,Zacatecas,MX,"Estado de Zacatecas"
+MY.01,Johor,MY,柔佛州
+MY.02,Kedah,MY,吉打
+MY.03,Kelantan,MY,吉兰丹
+MY.04,Melaka,MY,
+MY.05,"Negeri Sembilan",MY,森美兰
+MY.06,Pahang,MY,彭亨
+MY.07,Perak,MY,霹雳
+MY.08,Perlis,MY,玻璃市
+MY.09,Penang,MY,"Pulau Pinang|槟城"
+MY.11,Sarawak,MY,砂拉越
+MY.12,Selangor,MY,雪兰莪
+MY.13,Terengganu,MY,登嘉樓
+MY.14,"Kuala Lumpur",MY,
+MY.15,Labuan,MY,
+MY.16,Sabah,MY,沙巴州
+MY.17,Putrajaya,MY,"Wilayah Persekutuan Putrajaya|布城"
+MZ.01,"Cabo Delgado Province",MZ,"provincia di Cabo Delgado|Província de Cabo Delgado"
+MZ.02,"Gaza Province",MZ,"provincia di Gaza|Província de Gaza"
+MZ.03,"Inhambane Province",MZ,"provincia di Inhambane|Província de Inhambane"
+MZ.04,"Maputo Province",MZ,"provincia di Maputo|Província de Maputo"
+MZ.05,Sofala,MZ,"provincia di Sofala|Província de Sofala"
+MZ.06,Nampula,MZ,"provincia di Nampula|Província de Nampula"
+MZ.07,"Niassa Province",MZ,"provincia di Niassa|Província do Niassa"
+MZ.08,Tete,MZ,"provincia di Tete|Província de Tete"
+MZ.09,"Zambezia Province",MZ,"provincia di Zambezia|Zambézia"
+MZ.10,Manica,MZ,
+MZ.11,"Maputo City",MZ,
+NA.21,"Khomas Region",NA,"regione di Khomas|Khomas"
+NA.28,"Zambezi Region",NA,"regione dello Zambesi|Caprivi|Sambesi"
+NA.29,"Erongo Region",NA,"regione degli Erongo|Erongo"
+NA.30,"Hardap Region",NA,"regione di Hardap|Hardap"
+NA.31,"Karas Region",NA,"Regione di ǁKaras|Karas|ǁKaras"
+NA.32,"Kunene Region",NA,"regione del Kunene|Kunene"
+NA.33,"Ohangwena Region",NA,"regione di Ohangwena|Ohangwena"
+NA.35,"Omaheke Region",NA,"regione di Omaheke|Omaheke"
+NA.36,"Omusati Region",NA,"regione di Omusati|Omoesati|Omusati"
+NA.37,"Oshana Region",NA,"regione dell'Oshana|Osjana|Oshana"
+NA.38,"Oshikoto Region",NA,"regione di Oshikoto|Osjikoto|Oshikoto"
+NA.39,"Otjozondjupa Region",NA,"regione di Otjozondjupa|Otjozondjoepa|Otjozondjupa"
+NA.40,"Kavango East",NA,"Regione del Kavango Orientale|Kawango-Oos|Kavango-Ost"
+NA.41,"Kavango West",NA,"Regione del Kavango Occidentale|Kawango-Wes|Kavango-West"
+NC.01,"North Province",NC,"Province Nord"
+NC.02,"South Province",NC,"Province Sud"
+NC.03,"Loyalty Islands",NC,"Îles Loyauté"
+NE.01,Agadez,NE,"regione di Agadez|Yankin Agadez"
+NE.02,Diffa,NE,"regione di Diffa|Yankin Diffa"
+NE.03,"Dosso Region",NE,"regione di Dosso|Dosso|Yankin Dosso"
+NE.04,"Maradi Region",NE,"regione di Maradi|Maradi|Yankin Maradi"
+NE.06,"Tahoua Region",NE,"regione di Tahoua|Tahoua|Yankin Tahoua"
+NE.07,"Zinder Region",NE,"regione di Zinder|Zinder|Yankin Zinder"
+NE.08,Niamey,NE,"Région de Niamey"
+NE.09,"Tillabéri Region",NE,"regione di Tillabéri|Tillabéri|Tillaberi Region"
+NF.00,"Norfolk Island",NF,"Isola Norfolk"
+NG.05,Lagos,NG,"Lagos State"
+NG.11,FCT,NG,"Territorio della Capitale Federale|Babban Birnin Tarayya|Agbègbè Olú-ìlú Ìjọba Àpapọ̀ Nàíjíríà"
+NG.16,"Ogun State",NG,Ogun
+NG.21,"Akwa Ibom State",NG,"Akwa Ibom"
+NG.22,"Cross River State",NG,"Cross River"
+NG.23,"Kaduna State",NG,"Kaduna|Jihar Kaduna"
+NG.24,"Katsina State",NG,"Katsina|Jihar Katsina"
+NG.25,Anambra,NG,"Anambra State"
+NG.26,"Benue State",NG,"Benue|Ìpínlẹ̀ Bẹ́núé"
+NG.27,"Borno State",NG,"Borno|Jihar Borno"
+NG.28,"Imo State",NG,Imo
+NG.29,"Kano State",NG,"Kano|Jihar Kano"
+NG.30,"Kwara State",NG,"Kwara|Ìpínlẹ̀ Kwárà"
+NG.31,"Niger State",NG,"Niger|Jihar Neja"
+NG.32,"Oyo State",NG,Oyo
+NG.35,Adamawa,NG,"Jihar Adamawa|Adamawa State"
+NG.36,Delta,NG,"Delta State"
+NG.37,"Edo State",NG,Edo
+NG.39,"Jigawa State",NG,"Jigawa|Jihar Jigawa"
+NG.40,Kebbi,NG,"Jihar Kebbi|Kebbi State"
+NG.41,"Kogi State",NG,"Kogi|Jihar Kogi"
+NG.42,"Osun State",NG,Osun
+NG.43,"Taraba State",NG,Taraba
+NG.44,"Yobe State",NG,"Yobe|Jihar Yobe"
+NG.45,"Abia State",NG,Abia|Abiya
+NG.46,Bauchi,NG,"Jihar Bauchi|Bauchi State"
+NG.47,"Enugu State",NG,"Enugu|Jihar Enugu"
+NG.48,"Ondo State",NG,"Ondo|Ìpínlẹ̀ Oǹdó"
+NG.49,"Plateau State",NG,Plateau|Filato
+NG.50,"Rivers State",NG,"Rivers|Jihar rivers"
+NG.51,Sokoto,NG,
+NG.52,"Bayelsa State",NG,Bayelsa
+NG.53,"Ebonyi State",NG,"Ebonyi|Jihar Ebonyi"
+NG.54,"Ekiti State",NG,"Ekiti|Ìpínlẹ̀ Èkìtì"
+NG.55,"Gombe State",NG,"Gombe|Jihar Gombe"
+NG.56,"Nasarawa State",NG,Nassarawa|Nasarawa
+NG.57,"Zamfara State",NG,"Zamfara|Jihar Zamfara"
+NI.01,"Boaco Department",NI,"dipartimento di Boaco|Departamento de Boaco"
+NI.02,"Carazo Department",NI,"dipartimento di Carazo|Departamento de Carazo"
+NI.03,"Chinandega Department",NI,"dipartimento di Chinandega|Departamento de Chinandega"
+NI.04,"Chontales Department",NI,"dipartimento di Chontales|Departamento de Chontales"
+NI.05,"Estelí Department",NI,"dipartimento di Estelí|Departamento de Estelí|Esteli Department"
+NI.06,"Granada Department",NI,"dipartimento di Granada|Departamento de Granada"
+NI.07,"Jinotega Department",NI,"dipartimento di Jinotega|Departamento de Jinotega"
+NI.08,"León Department",NI,"dipartimento di León|Departamento de León|Leon Department"
+NI.09,"Madriz Department",NI,"dipartimento di Madriz|Departamento de Madriz"
+NI.10,"Managua Department",NI,
+NI.11,"Masaya Department",NI,"dipartimento di Masaya|Departamento de Masaya"
+NI.12,"Matagalpa Department",NI,"dipartimento di Matagalpa|Departamento de Matagalpa"
+NI.13,"Nueva Segovia Department",NI,"dipartimento di Nueva Segovia|Departamento de Nueva Segovia"
+NI.14,"Río San Juan Department",NI,"dipartimento di Río San Juan|Departamento de Río San Juan|Rio San Juan Department"
+NI.15,"Rivas Department",NI,"dipartimento di Rivas|Departamento de Rivas"
+NI.17,"North Caribbean Coast",NI,"regione Autonoma Atlantico Nord|Región Autónoma de la Costa Caribe Norte"
+NI.18,"South Caribbean Coast",NI,"regione Autonoma Atlantico Sud|Región Autónoma de la Costa Caribe Sur"
+NL.01,Drenthe,NL,Drinte
+NL.02,Friesland,NL,Frisia|Fryslân
+NL.03,Gelderland,NL,Gheldria|Gelderlân
+NL.04,Groningen,NL,"Provincia di Groningen|Grinslân"
+NL.05,Limburg,NL,Limburgo|Limburch
+NL.06,"North Brabant",NL,"Brabante Settentrionale|Noord-Brabant|Noard-Brabân"
+NL.07,"North Holland",NL,"Olanda Settentrionale|Noord-Holland|Noard-Hollân"
+NL.09,Utrecht,NL,Utert
+NL.10,Zeeland,NL,Zelanda|Seelân
+NL.11,"South Holland",NL,"Olanda Meridionale|Zuid-Holland|Súd-Hollân"
+NL.15,Overijssel,NL,Oerisel
+NL.16,Flevoland,NL,Flevolân
+NO.01,Akershus,NO,
+NO.04,Buskerud,NO,
+NO.05,Finnmark,NO,
+NO.08,"Møre og Romsdal",NO,"More og Romsdal"
+NO.09,Nordland,NO,
+NO.12,Oslo,NO,"Oslo Fylke"
+NO.13,Østfold,NO,Ostfold
+NO.14,Rogaland,NO,
+NO.17,Telemark,NO,
+NO.18,Troms,NO,
+NO.20,Vestfold,NO,
+NO.21,Trøndelag,NO,Trondelag
+NO.34,Innlandet,NO,
+NO.42,Agder,NO,
+NO.46,Vestland,NO,
+NP.1,Koshi,NP,
+NP.2,Madhesh,NP,
+NP.3,"Bagmati Province",NP,
+NP.4,"Gandaki Pradesh",NP,
+NP.5,"Lumbini Province",NP,
+NP.6,"Karnali Pradesh",NP,
+NP.7,"Sudurpashchim Pradesh",NP,
+NR.01,"Aiwo District",NR,Aiwo
+NR.02,"Anabar District",NR,Anabar
+NR.03,"Anetan District",NR,Anetan
+NR.04,"Anibare District",NR,Anibare
+NR.05,"Baiti District",NR,Baiti
+NR.06,"Boe District",NR,Boe
+NR.07,"Buada District",NR,Buada
+NR.08,"Denigomodu District",NR,Denigomodu
+NR.09,"Ewa District",NR,Ewa
+NR.10,"Ijuw District",NR,Ijuw
+NR.11,"Meneng District",NR,Meneng
+NR.12,"Nibok District",NR,Nibok
+NR.13,"Uaboe District",NR,Uaboe
+NR.14,"Yaren District",NR,Yaren
+NU.00,Niue,NU,Niuē
+NZ.10,"Chatham Islands",NZ,Wharekauri
+NZ.E7,Auckland,NZ,"Tāmaki Makaurau"
+NZ.E8,"Bay of Plenty",NZ,"Baia dell'Abbondanza|Te Moana-a-Toi"
+NZ.E9,Canterbury,NZ,Waitaha
+NZ.F1,Gisborne,NZ,"Te Tairāwhiti"
+NZ.F2,"Hawke's Bay Region",NZ,"Hawke's Bay|Te Matau-a-Māui"
+NZ.F3,Manawatu-Wanganui,NZ,
+NZ.F4,Marlborough,NZ,"Te Tauihu-o-te-waka"
+NZ.F5,"Nelson Region",NZ,Whakatū
+NZ.F6,Northland,NZ,"Te Tai-tokerau"
+NZ.F7,Otago,NZ,Ōtākou
+NZ.F8,Southland,NZ,Murihiku
+NZ.F9,"Taranaki Region",NZ,Taranaki
+NZ.G1,"Waikato Region",NZ,Waikato
+NZ.G2,"Wellington Region",NZ,Wellington|Whanganui-a-Tara
+NZ.G3,"West Coast",NZ,"Te Tai-poutini"
+NZ.TAS,"Tasman District",NZ,"Tasman|Te Tai-o-Aorere"
+OM.01,"Ad Dakhiliyah",OM,"governatorato di al-Dakhiliyya|المنطقة الداخلية"
+OM.02,"Al Batinah South",OM,"Al Batinah South Governorate|منطقة الباطنة"
+OM.03,"Al Wusta Governorate",OM,"governatorato di al-Wusta|المنطقة الوسطى"
+OM.04,"Southeastern Governorate",OM,"المنطقة الشرقية"
+OM.06,Muscat,OM,"governatorato di Mascate|محافظة مسقط"
+OM.07,"Musandam Governorate",OM,"Governatorato di Musandam|محافظة مسندم"
+OM.08,Dhofar,OM,"محافظة ظفار"
+OM.09,"Ad Dhahirah",OM,"governatorato di al-Zahira|منطقة الظاهرة"
+OM.10,"Al Buraimi",OM,"governatorato di al-Buraymi|محافظة البريمي"
+OM.11,"Al Batinah North",OM,"Al Batinah North Governorate|محافظة شمال الباطنة"
+OM.12,"Northeastern Governorate",OM,"Ash Sharqiyah North Governorate|محافظة شمال الشرقية"
+PA.01,"Bocas del Toro Province",PA,"provincia di Bocas del Toro|Provincia de Bocas del Toro"
+PA.02,"Chiriquí Province",PA,"provincia di Chiriquí|Provincia de Chiriquí|Chiriqui Province"
+PA.03,Coclé,PA,Cocle
+PA.04,Colón,PA,Colon
+PA.05,Darién,PA,Darien
+PA.06,"Herrera Province",PA,"provincia di Herrera|Provincia de Herrera"
+PA.07,"Los Santos Province",PA,"provincia di Los Santos|Provincia de Los Santos"
+PA.08,Panamá,PA,Panama
+PA.09,"Guna Yala",PA,"Kuna Yala"
+PA.10,"Veraguas Province",PA,"provincia di Veraguas|Provincia de Veraguas"
+PA.11,Embera,PA,
+PA.12,"Ngöbe-Buglé Comarca",PA,"Ngäbe-Buglé|Comarca Ngäbe-Buglé|Ngoebe-Bugle Comarca"
+PA.13,"Panamá Oeste Province",PA,"Panamá Oeste|Panama Oeste Province"
+PA.NT,"Naso Tjër Di",PA,"Naso Tjer Di"
+PE.01,Amazonas,PE,"Departamento de Amazonas|Amarumayu Suyu"
+PE.02,Ancash,PE,"Departamento de Áncash|Anqash Suyu"
+PE.03,"Apurímac Department",PE,"Apurímac|Apurimaq Suyu|Apurimac Department"
+PE.04,Arequipa,PE,"Departamento de Arequipa|Ariqipa Suyu"
+PE.05,Ayacucho,PE,"Departamento de Ayacucho|Ayakuchu Suyu"
+PE.06,"Cajamarca Department",PE,"Cajamarca|Departamento de Cajamarca|Kashamarka Suyu"
+PE.07,Callao,PE,"Qallaw Suyu"
+PE.08,"Cuzco Department",PE,"Cusco|Departamento de Cusco|Qusqu Suyu"
+PE.09,Huancavelica,PE,"Departamento de Huancavelica|Wankawillka Suyu"
+PE.10,"Huánuco Department",PE,"Huánuco|Departamento de Huánuco|Wanuku Suyu|Huanuco Department"
+PE.11,Ica,PE,"Departamento de Ica|Ika Suyu"
+PE.12,Junin,PE,"Junín|Departamento de Junín|Hunin Suyu"
+PE.13,"La Libertad",PE,"Departamento de La Libertad|Qispi kay Suyu"
+PE.14,Lambayeque,PE,"Departamento de Lambayeque|Lampalliqi Suyu"
+PE.15,"Lima region",PE,"Lima|Departamento de Lima|Lima Suyu"
+PE.16,Loreto,PE,"Departamento de Loreto|Luritu Suyu"
+PE.17,"Madre de Dios",PE,"regione di Madre de Dios|Departamento de Madre de Dios|Mayutata Suyu"
+PE.18,"Moquegua Department",PE,"Moquegua|Departamento de Moquegua|Muqiwa suyu"
+PE.19,Pasco,PE,"Departamento de Pasco|Pasqu Suyu"
+PE.20,Piura,PE,"Departamento de Piura|Piwra Suyu"
+PE.21,Puno,PE,"Regione di Puno|Punu Suyu"
+PE.22,"San Martín Department",PE,"San Martín|Departamento de San Martín|San Martin Suyu|San Martin Department"
+PE.23,Tacna,PE,"Departamento de Tacna|Taqna Suyu"
+PE.24,Tumbes,PE,"Departamento de Tumbes|Tumpis Suyu"
+PE.25,Ucayali,PE,"Regione di Ucayali|Ukayali Suyu"
+PE.LMA,"Lima Province",PE,"provincia di Lima|Provincia de Lima|Lima pruwinsya"
+PF.01,"Îles du Vent",PF,"Iles du Vent"
+PF.02,"Leeward Islands",PF,
+PF.03,"Tuamotu-Gambier Islands",PF,"Îles Tuamotu-Gambier"
+PF.04,"Marquesas Islands",PF,"Îles Marquises"
+PF.05,"Austral Islands",PF,"Îles Australes or Archipel des Australes"
+PG.01,"Central Province",PG,"provincia Centrale"
+PG.02,"Gulf Province",PG,"provincia del Golfo"
+PG.03,"Milne Bay Province",PG,"provincia di Baia di Milne"
+PG.04,"Oro Province",PG,"provincia di Oro"
+PG.05,"Southern Highlands Province",PG,"provincia degli Altopiani del Sud"
+PG.06,"Western Province",PG,"provincia Occidentale"
+PG.07,Bougainville,PG,
+PG.08,"Chimbu Province",PG,"provincia di Chimbu"
+PG.09,"Eastern Highlands Province",PG,"provincia degli Altopiani Orientali"
+PG.10,"East New Britain Province",PG,"Nuova Britannia Orientale"
+PG.11,"East Sepik Province",PG,"Sepik Orientale"
+PG.12,"Madang Province",PG,"provincia di Madang"
+PG.13,"Manus Province",PG,"provincia di Manus"
+PG.14,"Morobe Province",PG,"provincia di Morobe"
+PG.15,"New Ireland",PG,"provincia della Nuova Irlanda"
+PG.16,"Western Highlands Province",PG,"provincia degli Altopiani Occidentali"
+PG.17,"West New Britain Province",PG,"Nuova Britannia Occidentale"
+PG.18,"Sandaun Province",PG,"provincia di Sandaun"
+PG.19,"Enga Province",PG,"provincia di Enga"
+PG.20,"National Capital",PG,
+PG.21,"Hela Province",PG,"provincia di Hela"
+PG.22,"Jiwaka Province",PG,"provincia di Jiwaka"
+PH.01,Ilocos,PH,"Rehiyon ng Ilocos"
+PH.02,"Cagayan Valley",PH,"Valle di Cagayan|Lambak ng Cagayan"
+PH.03,"Central Luzon",PH,"Luzon Centrale|Gitnang Luzon"
+PH.05,"Bicol Region",PH,"Bicol|Rehiyon ng Bikol"
+PH.06,"Western Visayas",PH,"Visayas Occidentale|Kanlurang Kabisayaan"
+PH.07,"Central Visayas",PH,"Visayas Centrale|Gitnang Kabisayaan"
+PH.08,"Eastern Visayas",PH,"Visayas Orientale|Silangang Kabisayaan"
+PH.09,"Zamboanga Peninsula",PH,"Penisola di Zamboanga|Tangway ng Zamboanga"
+PH.10,"Northern Mindanao",PH,"Mindanao Settentrionale|Hilagang Mindanao"
+PH.11,"Davao Region",PH,Davao|Kadabawan
+PH.12,Soccsksargen,PH,
+PH.13,Caraga,PH,
+PH.14,"Autonomous Region in Muslim Mindanao",PH,"Regione Autonoma nel Mindanao Musulmano|Rehiyong Autonomo sa Muslim na Mindanao"
+PH.15,Cordillera,PH,"Regione amministrativa Cordillera|Rehiyong Administratibo ng Cordillera"
+PH.40,Calabarzon,PH,
+PH.41,Mimaropa,PH,
+PH.NCR,"National Capital Region",PH,
+PK.02,Balochistan,PK,Belucistan|بلوچستان|ਬਲੋਚਿਸਤਾਨ
+PK.03,"Khyber Pakhtunkhwa",PK,"خیبرپختونخوا|ਖ਼ੈਬਰ ਪਖ਼ਤੋਨਖ਼ਵਾ"
+PK.04,Punjab,PK,پنجاب|ਪੰਜਾਬ
+PK.05,Sindh,PK,سندھ|ਸਿੰਧ
+PK.06,"Azad Kashmir",PK,"آزاد کشمیر|ਅਜ਼ਾਦ ਕਸ਼ਮੀਰ"
+PK.07,Gilgit-Baltistan,PK,"گلگت بلتستان|ਗਿਲਗਿਤ-ਬਾਲਤਿਸਤਾਨ"
+PK.08,Islamabad,PK,"Territorio della capitale Islamabad|وفاقی دارالحکومت‎|ਇਸਲਾਮਾਬਾਦ ਰਾਜਧਾਨੀ ਖੇਤਰ"
+PL.72,"Lower Silesia",PL,"voivodato della Bassa Slesia|Województwo dolnośląskie"
+PL.73,Kujawsko-Pomorskie,PL,"Voivodato di Cuiavia-Pomerania|Województwo kujawsko-pomorskie"
+PL.74,"Łódź Voivodeship",PL,"voivodato di Łódź|Województwo łódzkie|Lodz Voivodeship"
+PL.75,Lublin,PL,"voivodato di Lublino|Województwo lubelskie"
+PL.76,Lubusz,PL,"voivodato di Lubusz|województwo lubuskie"
+PL.77,"Lesser Poland",PL,"voivodato della Piccola Polonia|Województwo małopolskie"
+PL.78,Mazovia,PL,"Voivodato della Masovia|Województwo mazowieckie"
+PL.79,"Opole Voivodeship",PL,"Voivodato di Opole|Województwo opolskie"
+PL.80,Subcarpathia,PL,"voivodato della Precarpazia|województwo podkarpackie"
+PL.81,Podlasie,PL,"Voivodato di Podlachia|Województwo podlaskie"
+PL.82,Pomerania,PL,"Województwo pomorskie"
+PL.83,Silesia,PL,"Voivodato di Slesia|Województwo śląskie"
+PL.84,Świętokrzyskie,PL,"Voivodato di Santacroce|Województwo świętokrzyskie|Swietokrzyskie"
+PL.85,Warmia-Masuria,PL,"voivodato della Varmia-Masuria|Województwo warmińsko-mazurskie"
+PL.86,"Greater Poland",PL,"voivodato della Grande Polonia|województwo wielkopolskie"
+PL.87,"West Pomerania",PL,"voivodato della Pomerania Occidentale|województwo zachodniopomorskie"
+PM.97501,Miquelon-Langlade,PM,
+PM.97502,Saint-Pierre,PM,
+PN.00,Pitcairn,PN,"Isole Pitcairn"
+PR.001,Adjuntas,PR,
+PR.003,Aguada,PR,
+PR.005,Aguadilla,PR,
+PR.007,"Aguas Buenas",PR,
+PR.009,Aibonito,PR,
+PR.011,Añasco,PR,Anasco
+PR.013,Arecibo,PR,
+PR.015,Arroyo,PR,
+PR.017,Barceloneta,PR,
+PR.019,Barranquitas,PR,
+PR.021,Bayamón,PR,Bayamon
+PR.023,"Cabo Rojo",PR,
+PR.025,Caguas,PR,
+PR.027,Camuy,PR,
+PR.029,Canóvanas,PR,Canovanas
+PR.031,Carolina,PR,
+PR.033,Cataño,PR,Catano
+PR.035,Cayey,PR,
+PR.037,Ceiba,PR,
+PR.039,Ciales,PR,
+PR.041,Cidra,PR,
+PR.043,Coamo,PR,
+PR.045,Comerío,PR,Comerio
+PR.047,Corozal,PR,
+PR.049,Culebra,PR,
+PR.051,Dorado,PR,
+PR.053,Fajardo,PR,
+PR.054,Florida,PR,
+PR.055,Guánica,PR,Guanica
+PR.057,Guayama,PR,
+PR.059,Guayanilla,PR,
+PR.061,Guaynabo,PR,
+PR.063,Gurabo,PR,
+PR.065,Hatillo,PR,
+PR.067,Hormigueros,PR,
+PR.069,Humacao,PR,
+PR.071,Isabela,PR,
+PR.073,Jayuya,PR,
+PR.075,"Juana Díaz",PR,"Juana Diaz"
+PR.077,Juncos,PR,
+PR.079,Lajas,PR,
+PR.081,Lares,PR,
+PR.083,"Las Marías",PR,"Las Marias"
+PR.085,"Las Piedras",PR,
+PR.087,Loíza,PR,Loiza
+PR.089,Luquillo,PR,
+PR.091,Manatí,PR,Manati
+PR.093,Maricao,PR,
+PR.095,Maunabo,PR,
+PR.097,Mayagüez,PR,Mayagueez
+PR.099,Moca,PR,
+PR.101,Morovis,PR,
+PR.103,Naguabo,PR,
+PR.105,Naranjito,PR,
+PR.107,Orocovis,PR,
+PR.109,Patillas,PR,
+PR.111,Peñuelas,PR,Penuelas
+PR.113,Ponce,PR,
+PR.115,Quebradillas,PR,
+PR.117,Rincón,PR,Rincon
+PR.119,"Río Grande",PR,"Rio Grande"
+PR.121,"Sabana Grande",PR,
+PR.123,Salinas,PR,
+PR.125,"San Germán",PR,"San German"
+PR.127,"San Juan",PR,
+PR.129,"San Lorenzo",PR,
+PR.131,"San Sebastián",PR,"San Sebastian"
+PR.133,"Santa Isabel",PR,
+PR.135,"Toa Alta",PR,
+PR.137,"Toa Baja",PR,
+PR.139,"Trujillo Alto",PR,
+PR.141,Utuado,PR,
+PR.143,"Vega Alta",PR,
+PR.145,"Vega Baja",PR,
+PR.147,Vieques,PR,"Vieques Municipio"
+PR.149,Villalba,PR,
+PR.151,Yabucoa,PR,
+PR.153,Yauco,PR,
+PS.GZ,"Gaza Strip",PS,"Striscia di Gaza|قطاع غزة"
+PS.WE,"West Bank",PS,"Cisgiordania|الضفة الغربية"
+PT.02,Aveiro,PT,"Distrito de Aveiro"
+PT.03,Beja,PT,"Distrito de Beja|Çtrito de Beija"
+PT.04,Braga,PT,"Distrito de Braga|Çtrito de Braga"
+PT.05,Bragança,PT,"Distrito de Bragança|Çtrito de Bergáncia|Braganca"
+PT.06,"Castelo Branco",PT,"Distrito de Castelo Branco|Çtrito de Castielho Branco"
+PT.07,Coimbra,PT,"Distrito de Coimbra|Çtrito de Coimbra"
+PT.08,Évora,PT,"Distrito de Évora|Çtrito de Ébora|Evora"
+PT.09,Faro,PT,"Distrito de Faro|Çtrito de Faro"
+PT.10,Madeira,PT,"Madera|Região Autónoma da Madeira|Region Outónoma de la Madeira"
+PT.11,Guarda,PT,"Distrito da Guarda|Çtrito de la Guarda"
+PT.13,Leiria,PT,"Distrito de Leiria|Çtrito de Lheirie"
+PT.14,Lisbon,PT,"Distretto di Lisbona|Distrito de Lisboa|Çtrito de Lhisboua"
+PT.16,Portalegre,PT,"Distrito de Portalegre|Çtrito de Portalegre"
+PT.17,Porto,PT,"Oporto|Distrito do Porto|Çtrito de l Porto"
+PT.18,Santarém,PT,"Distrito de Santarém|Çtrito de Santaren|Santarem"
+PT.19,Setúbal,PT,"Distrito de Setúbal|Çtrito de Setúbal|Setubal"
+PT.20,"Viana do Castelo",PT,"Distrito de Viana do Castelo|Çtrito de Biana de l Castielho"
+PT.21,"Vila Real",PT,"Distrito de Vila Real|Çtrito de Bila Rial"
+PT.22,Viseu,PT,"Distrito de Viseu|Çtrito de Biseu"
+PT.23,Azores,PT,"Azzorre|Região Autónoma dos Açores"
+PW.01,Aimeliik,PW,
+PW.02,Airai,PW,
+PW.03,Angaur,PW,
+PW.04,Hatohobei,PW,
+PW.05,Kayangel,PW,
+PW.06,Koror,PW,
+PW.07,Melekeok,PW,
+PW.08,Ngaraard,PW,
+PW.09,Ngarchelong,PW,
+PW.10,Ngardmau,PW,
+PW.11,Ngatpang,PW,
+PW.12,Ngchesar,PW,
+PW.13,Ngeremlengui,PW,Ngaremlengui
+PW.14,Ngiwal,PW,
+PW.15,Peleliu,PW,
+PW.16,Sonsorol,PW,
+PY.01,"Alto Paraná Department",PY,"Alto Parana Department"
+PY.02,"Amambay Department",PY,Amambay|Amambai
+PY.04,"Caaguazú Department",PY,"Caaguazu Department"
+PY.05,Caazapá,PY,"Tetãvore Ka'asapa|Caazapa"
+PY.06,"Central Department",PY,"dipartimento Central|Departamento Central|Tetãvore Central"
+PY.07,Concepción,PY,Concepcion
+PY.08,"Cordillera Department",PY,Cordillera
+PY.10,Guairá,PY,Guaira
+PY.11,Itapúa,PY,Itapua
+PY.12,"Misiones Department",PY,Misiones
+PY.13,"Ñeembucú Department",PY,"Neembucu Department"
+PY.15,Paraguarí,PY,Paraguari
+PY.16,"Presidente Hayes",PY,"Tetãvore Presidente Hayes"
+PY.17,"San Pedro Department",PY,"San Pedro|Tetãvore San Pedro"
+PY.19,Canindeyú,PY,Kanindeju|Canindeyu
+PY.22,Asuncion,PY,Asunción
+PY.23,"Alto Paraguay",PY,"Alto Paraguái"
+PY.24,"Boquerón Department",PY,"Boqueron Department"
+QA.01,"Baladiyat ad Dawhah",QA,"بَلَدِيَّة اَلدَّوْحَة"
+QA.04,"Al Khor",QA,"Al Khawr|بلدية الخور|Jor"
+QA.06,"Baladiyat ar Rayyan",QA,"بَلَدِيَّة اَلرَّيَّان"
+QA.08,"Madinat ash Shamal",QA,"بلدية مدينة الشمال"
+QA.09,"Umm Salal",QA,"بَلَدِيَّة أُمّ صَلاَل"
+QA.10,"Al Wakrah",QA,"بَلَدِيَّة اَلْوَكْرَة"
+QA.13,"Al Daayen",QA,"بلدية الظعاين"
+QA.14,Al-Shahaniya,QA,
+RE.RE,Reunion,RE,Riunione|Réunion
+RO.01,"Alba County",RO,"distretto di Alba|Județul Alba|Fehér megye"
+RO.02,"Arad County",RO,"distretto di Arad|Județul Arad|Arad megye"
+RO.03,Arges,RO,"distretto di Argeș|Județul Argeș|Argeș megye"
+RO.04,"Bacău County",RO,"distretto di Bacău|Județul Bacău|Bákó megye|Bacau County"
+RO.05,"Bihor County",RO,"distretto di Bihor|Județul Bihor|Bihar megye"
+RO.06,"Bistrița-Năsăud County",RO,"distretto di Bistrița-Năsăud|Județul Bistrița-Năsăud|Beszterce-Naszód megye|Bistrita-Nasaud County"
+RO.07,"Botoșani County",RO,"distretto di Botoșani|Județul Botoșani|Botoșani megye|Botosani County"
+RO.08,"Brăila County",RO,"distretto di Brăila|Județul Brăila|Brăila megye|Braila County"
+RO.09,"Brașov County",RO,"distretto di Brașov|Județul Brașov|Brassó megye|Brasov County"
+RO.10,Bucharest,RO,
+RO.11,"Buzău County",RO,"distretto di Buzău|Județul Buzău|Buzău megye|Buzau County"
+RO.12,"Caraș-Severin County",RO,"distretto di Caraș-Severin|Județul Caraș-Severin|Krassó-Szörény megye|Caras-Severin County"
+RO.13,"Cluj County",RO,"distretto di Cluj|Județul Cluj|Kolozs megye"
+RO.14,"Constanța County",RO,"distretto di Costanza|Județul Constanța|Constanța megye|Constanta County"
+RO.15,"Covasna County",RO,"distretto di Covasna|Județul Covasna|Kovászna megye"
+RO.16,"Dâmbovița County",RO,"distretto di Dâmbovița|Dâmbovița|Dâmbovița megye|Dambovita County"
+RO.17,Dolj,RO,"distretto di Dolj|Județul Dolj|Dolj megye"
+RO.18,"Galați County",RO,"distretto di Galați|Județul Galați|Galați megye|Galati County"
+RO.19,"Gorj County",RO,"distretto di Gorj|Județul Gorj|Gorj megye"
+RO.20,"Harghita County",RO,"Județul Harghita"
+RO.21,"Hunedoara County",RO,"distretto di Hunedoara|Județul Hunedoara|Hunyad megye"
+RO.22,"Ialomița County",RO,"distretto di Ialomița|Județul Ialomița|Ialomița megye|Ialomita County"
+RO.23,"Iași County",RO,"distretto di Iași|Județul Iași|Iași megye|Iasi County"
+RO.25,Maramureş,RO,"distretto di Maramureș|Județul Maramureș|Máramaros|Maramures"
+RO.26,"Mehedinți County",RO,"distretto di Mehedinți|Județul Mehedinți|Mehedinți megye|Mehedinti County"
+RO.27,"Mureș County",RO,"distretto di Mureș|Județul Mureș|Maros megye|Mures County"
+RO.28,"Neamț County",RO,"distretto di Neamț|Județul Neamț|Neamț megye|Neamt County"
+RO.29,Olt,RO,"distretto di Olt|Județul Olt|Olt megye"
+RO.30,Prahova,RO,"distretto di Prahova|Județul Prahova|Prahova megye"
+RO.31,"Sălaj County",RO,"distretto di Sălaj|Județul Sălaj|Szilágy megye|Salaj County"
+RO.32,"Satu Mare County",RO,"distretto di Satu Mare|Județul Satu Mare|Szatmár vármegye"
+RO.33,"Sibiu County",RO,"distretto di Sibiu|Județul Sibiu|Szeben megye"
+RO.34,Suceava,RO,"distretto di Suceava|Județul Suceava|Suceava megye"
+RO.35,"Teleorman County",RO,"distretto di Teleorman|Județul Teleorman|Teleorman megye"
+RO.36,"Timiș County",RO,"distretto di Timiș|Județul Timiș|Temes megye|Timis County"
+RO.37,"Tulcea County",RO,"distretto di Tulcea|Județul Tulcea|Tulcea megye"
+RO.38,"Vaslui County",RO,"Județul Vaslui"
+RO.39,"Vâlcea County",RO,"distretto di Vâlcea|Județul Vâlcea|Vâlcea megye|Valcea County"
+RO.40,Vrancea,RO,"distretto di Vrancea|Județul Vrancea|Vrancea megye"
+RO.41,"Călărași County",RO,"distretto di Călărași|Județul Călărași|Călărași megye|Calarasi County"
+RO.42,"Giurgiu County",RO,"distretto di Giurgiu|Județul Giurgiu|Giurgiu megye"
+RO.43,Ilfov,RO,"distretto di Ilfov|Ilfov megye"
+RS.SE,"Central Serbia",RS,"Централна Србија"
+RS.VO,Vojvodina,RS,"Voivodina|Војводина|Vajdaság Autonóm Tartomány"
+RU.01,"Adygeya Republic",RU,"Adighezia|Республика Адыгея|Адыгея"
+RU.03,Altai,RU,"Repubblica dell'Altaj|Республика Алтай|Алтай Республикасы"
+RU.04,"Altai Krai",RU,"Territorio dell'Altaj|Алтайский Край|Алтай крае"
+RU.05,"Amur Oblast",RU,"oblast' dell'Amur|Амурская Область|Амур өлкәсе"
+RU.06,Arkhangelskaya,RU,"oblast' di Arcangelo|Архангельская Область|Архангельск өлкәсе"
+RU.07,"Astrakhan Oblast",RU,"oblast' di Astrachan'|Астраханская Область|Әстерхан өлкәсе"
+RU.08,"Bashkortostan Republic",RU,"Baschiria|Республика Башкортостан|Башкортстан"
+RU.09,"Belgorod Oblast",RU,"oblast' di Belgorod|Белгородская Область|Белгород өлкәсе"
+RU.10,"Bryansk Oblast",RU,"oblast' di Brjansk|Брянская Область|Брәнск өлкәсе"
+RU.11,"Buryatiya Republic",RU,"Республика Бурятия|Бурятия Республикасы"
+RU.12,Chechnya,RU,"Cecenia|Чеченская Республика|Чечня"
+RU.13,Chelyabinsk,RU,"oblast' di Čeljabinsk|Челябинская Область|Чиләбе өлкәсе"
+RU.15,Chukotka,RU,"circondario autonomo della Čukotka|Чукотский АО|Чукотка автономияле округы"
+RU.16,"Chuvash Republic",RU,"Ciuvascia|Республика Чувашия|Чуашстан"
+RU.17,Dagestan,RU,"Daghestan|Республика Дагестан|Дагстан"
+RU.19,"Ingushetiya Republic",RU,"Ингушская республика|Ингушетия Республикасы"
+RU.20,"Irkutsk Oblast",RU,"Иркутская Область|Иркутск өлкәсе"
+RU.21,"Ivanovo Oblast",RU,"oblast' di Ivanovo|Ивановская Область|Иваново өлкәсе"
+RU.22,"Kabardino-Balkariya Republic",RU,"Cabardino-Balcaria|Республика Кабардино-Балкария|Кабарда-Балкария"
+RU.23,"Kaliningrad Oblast",RU,"oblast' di Kaliningrad|Калининградская Область|Калининград өлкәсе"
+RU.24,"Kalmykiya Republic",RU,"Calmucchia|Республика Калмыкия|Калмыкия"
+RU.25,"Kaluga Oblast",RU,"oblast' di Kaluga|Калужская Область|Калуга өлкәсе"
+RU.27,"Karachayevo-Cherkesiya Republic",RU,"Karačaj-Circassia|Республика Карачаево-Черкессия|Карачай-Чиркәсия"
+RU.28,Karelia,RU,"Repubblica di Carelia|Карельская республика|Kareliä Cömhüriäte"
+RU.29,Kuzbass,RU,"Кемеровская Область-Кузбасс|Кузбасс"
+RU.30,Khabarovsk,RU,"Territorio di Chabarovsk|Хабаровский Край|Хабарау крае"
+RU.31,"Khakasiya Republic",RU,"Chakassia|Хакасская республика|Хакасия"
+RU.32,Khanty-Mansia,RU,"Ханты-Мансийский Автономный Округ|Ханты-Мансий"
+RU.33,"Kirov Oblast",RU,"oblast' di Kirov|Кировская Область|Киров өлкәсе"
+RU.34,Komi,RU,"Repubblica dei Komi|Республика Коми|Коми Республикасы"
+RU.37,"Kostroma Oblast",RU,"oblast' di Kostroma|Костромская Область|Кострома өлкәсе"
+RU.38,"Krasnodar Krai",RU,"Territorio di Krasnodar|Краснодарский край|Краснодар крае"
+RU.40,"Kurgan Oblast",RU,"oblast' di Kurgan|Курганская Область|Курган өлкәсе"
+RU.41,"Kursk Oblast",RU,"oblast' di Kursk|Курская Область|Курск өлкәсе"
+RU.42,"Leningradskaya Oblast'",RU,"oblast' di Leningrado|Ленинградская область|Ленинград өлкәсе"
+RU.43,"Lipetsk Oblast",RU,"oblast' di Lipeck|Липецкая Область|Липецк өлкәсе"
+RU.44,"Magadan Oblast",RU,"oblast' di Magadan|Магаданская Область|Магадан өлкәсе"
+RU.45,"Mariy-El Republic",RU,"Repubblica dei Mari|Республика Марий Эл|Мари Иле"
+RU.46,"Mordoviya Republic",RU,"Mordovia|Республика Мордовия|Мордовия"
+RU.47,"Moscow Oblast",RU,"oblast' di Mosca|Московская область|Мәскәү өлкәсе"
+RU.48,Moscow,RU,Москва|Мәскәү
+RU.49,Murmansk,RU,"oblast' di Murmansk|Мурманская Область|Мурманск өлкәсе"
+RU.50,Nenets,RU,"circondario autonomo dei Nenec|Ненецкий АО|Ненец автономияле округы"
+RU.51,"Nizhny Novgorod Oblast",RU,"oblast' di Nižnij Novgorod|Нижегородская Область|Нижгар өлкәсе"
+RU.52,"Novgorod Oblast",RU,"oblast' di Novgorod|Новгородская Область|Новгород өлкәсе"
+RU.53,"Novosibirsk Oblast",RU,"oblast' di Novosibirsk|Новосибирская Область|Новосибирск өлкәсе"
+RU.54,"Omsk Oblast",RU,"oblast' di Omsk|Омская Область|Омск өлкәсе"
+RU.55,"Orenburg Oblast",RU,"Оренбургская Область|Оренбург область"
+RU.56,"Oryol oblast",RU,"oblast' di Orël|Орловская область|Орёл өлкәсе"
+RU.57,"Penza Oblast",RU,"oblast' di Penza|Пензенская Область|Пенза өлкәсе"
+RU.59,Primorye,RU,"Territorio del Litorale|Приморский Край|Диңгез буе крае"
+RU.60,"Pskov Oblast",RU,"oblast' di Pskov|Псковская Область|Псков өлкәсе"
+RU.61,Rostov,RU,"oblast' di Rostov|Ростовская Область|Ростов өлкәсе"
+RU.62,"Ryazan Oblast",RU,"oblast' di Rjazan'|Рязанская Область|Рязань өлкәсе"
+RU.63,Sakha,RU,"Республика Саха (Якутия)|Саха"
+RU.64,"Sakhalin Oblast",RU,"oblast' di Sachalin|Сахалин|Сахалин өлкәсе"
+RU.65,"Samara Oblast",RU,"oblast' di Samara|Самарская Область|Самар өлкәсе"
+RU.66,"St. Petersburg",RU,Санкт-Петербург
+RU.67,"Saratov Oblast",RU,"oblast' di Saratov|Саратовская область|Сарытау өлкәсе"
+RU.68,"North Ossetia–Alania",RU,"Ossezia Settentrionale-Alania|Республика Северная Осетия|Төньяк Осетия|North Ossetia-Alania"
+RU.69,"Smolensk Oblast",RU,"oblast' di Smolensk|Смоленская Область|Смоленск өлкәсе"
+RU.70,"Stavropol Kray",RU,"Territorio di Stavropol'|Ставрополье|Ставрополь крае"
+RU.71,"Sverdlovsk Oblast",RU,"oblast' di Sverdlovsk|Свердловская Область|Свердловск өлкәсе"
+RU.72,"Tambov Oblast",RU,"oblast' di Tambov|Тамбовская Область|Тамбов өлкәсе"
+RU.73,"Tatarstan Republic",RU,"Республика Татарстан|Татарстан"
+RU.75,"Tomsk Oblast",RU,"Томская Область|Томск өлкәсе"
+RU.76,"Tula Oblast",RU,"oblast' di Tula|Тульская Область|Тула өлкәсе"
+RU.77,"Tver Oblast",RU,"oblast' di Tver'|Тверская Область|Тверь өлкәсе"
+RU.78,"Tyumen Oblast",RU,"oblast' di Tjumen'|Тюменская Область|Төмән өлкәсе"
+RU.79,"Republic of Tyva",RU,"Tuva|Республика Тыва|Тыва"
+RU.80,"Udmurtiya Republic",RU,"Республика Удмуртия|Удмуртия Республикасы"
+RU.81,Ulyanovsk,RU,"Oblast' di Ul'janovsk|Ульяновская Область|Сембер өлкәсе"
+RU.83,"Vladimir Oblast",RU,"oblast' di Vladimir|Владимирская область|Владимир өлкәсе"
+RU.84,"Volgograd Oblast",RU,"oblast' di Volgograd|Волгоградская Область|Волгоград өлкәсе"
+RU.85,"Vologda Oblast",RU,"oblast' di Vologda|Вологодская Область|Вологда өлкәсе"
+RU.86,"Voronezh Oblast",RU,"oblast' di Voronež|Воронежская Область|Воронеж өлкәсе"
+RU.87,Yamalo-Nenets,RU,"circondario autonomo Jamalo-Nenec|Ямало-Ненецкий АО|Ямал-Ненец автономияле бүлгесе"
+RU.88,"Yaroslavl Oblast",RU,"oblast' di Jaroslavl'|Ярославская Область|Ярыслау өлкәсе"
+RU.89,"Jewish Autonomous Oblast",RU,"oblast' autonoma ebraica|Еврейская АО|Яһүд айрат өлкәсе"
+RU.90,"Perm Krai",RU,"Territorio di Perm'|Пермский край|Пермь крае"
+RU.91,"Krasnoyarsk Krai",RU,"Красноярский Край|Красноярск краеве"
+RU.92,Kamchatka,RU,"Камчатский край|Камчатка"
+RU.93,"Zabaykalskiy (Transbaikal) Kray",RU,"Забайкальский Край|Забайкальск (Трансбайкал) Край"
+RW.11,"Eastern Province",RW,"provincia Orientale|Intara y’ Iburasirazuba|Est"
+RW.12,Kigali,RW,"Ville de Kigali"
+RW.13,"Northern Province",RW,"provincia Settentrionale|Intara y’ Amajyaruguru|Nord"
+RW.14,"Western Province",RW,"provincia Occidentale|Intara y’ Iburengerazuba|Ouest"
+RW.15,"Southern Province",RW,"provincia Meridionale|Intara y’ Amajyepfo|Sud"
+SA.02,"Al Bahah Region",SA,"منطقة الباحة"
+SA.05,"Medina Region",SA,"منطقة المدينة المنورة"
+SA.06,"Eastern Province",SA,"Al-Sharqiyya|المنطقة الشرقية"
+SA.08,"Al-Qassim Region",SA,القصيم
+SA.10,"Riyadh Region",SA,"Al-Riyad|منطقة الرياض‎"
+SA.11,"'Asir Region",SA,'Asir|عسير
+SA.13,"Ha'il Region",SA,Ḩā’il
+SA.14,"Mecca Region",SA,"مكة المكرّمة"
+SA.15,"Northern Borders Region",SA,"منطقة الحدود الشمالية"
+SA.16,"Najran Region",SA,"Najran|منطقة نجران"
+SA.17,"Jazan Region",SA,جازان
+SA.19,"Tabuk Region",SA,"Tabuk|منطقة تبوك"
+SA.20,"Al Jawf Region",SA,الجوف
+SB.03,"Malaita Province",SB,"provincia di Malaita"
+SB.06,"Guadalcanal Province",SB,"provincia di Guadalcanal"
+SB.07,"Isabel Province",SB,"provincia di Isabel"
+SB.08,"Makira-Ulawa Province",SB,"provincia di Makira-Ulawa"
+SB.09,"Temotu Province",SB,"provincia di Temotu"
+SB.10,"Central Province",SB,"provincia Centrale"
+SB.11,"Western Province",SB,"provincia Occidentale"
+SB.12,"Choiseul Province",SB,"provincia di Choiseul"
+SB.13,"Rennell and Bellona Province",SB,"provincia di Rennell e Bellona"
+SB.14,Honiara,SB,
+SC.01,Anse-aux-Pins,SC,"Anse aux Pins"
+SC.02,"Anse Boileau",SC,
+SC.03,"Anse Etoile",SC,
+SC.05,"Anse Royale",SC,
+SC.06,"Baie Lazare",SC,
+SC.07,"Baie Sainte Anne",SC,
+SC.08,"Beau Vallon",SC,
+SC.09,"Bel Air",SC,
+SC.10,"Bel Ombre",SC,
+SC.11,Cascade,SC,
+SC.11876017,"Outer Islands",SC,
+SC.12,Glacis,SC,
+SC.12200079,"Ile Perseverance I",SC,
+SC.12200080,"Ile Perseverance II",SC,
+SC.14,"Grand Anse Praslin",SC,
+SC.17,"Mont Buxton",SC,
+SC.18,"Mont Fleuri",SC,
+SC.19,Plaisance,SC,
+SC.20,"Pointe La Rue",SC,
+SC.22,"Saint Louis",SC,
+SC.23,Takamaka,SC,
+SC.24,"Grand Anse Mahe",SC,
+SC.25,"La Digue and Inner Islands",SC,"La Digue ed altre isole interne|district de La Digue and Inner Islands"
+SC.26,"La Rivière Anglaise",SC,"La Riviere Anglaise"
+SC.27,"Port Glaud",SC,
+SC.28,"Au Cap",SC,
+SC.29,"Les Mamelles",SC,
+SC.30,"Roche Caiman",SC,"Roche Caïman"
+SD.29,Khartoum,SD,Khartum|الخرطوم
+SD.36,"Red Sea",SD,"Mar Rosso|ولاية البحر الاحمر"
+SD.38,"Al Jazirah",SD,"Gezira|ولاية الجزيرة"
+SD.39,"Al Qaḑārif",SD,"Gadaref|القضارف|Al Qadarif"
+SD.41,"White Nile",SD,"Nilo Bianco|النيل الأبيض"
+SD.42,"Blue Nile",SD,"Nilo Azzurro|النيل الازرق"
+SD.43,"Northern State",SD,Nord|الشمالية
+SD.47,"Western Darfur",SD,"Darfur Occidentale|غرب دارفور‎"
+SD.49,"Southern Darfur",SD,"Darfur Meridionale|جنوب دارفور‎"
+SD.50,"Southern Kordofan",SD,"Kordofan Meridionale|جنوب كردفان"
+SD.52,Kassala,SD,Cassala|كسلا
+SD.53,"River Nile",SD,"Nilo|ولاية نهر النيل"
+SD.55,"Northern Darfur",SD,"Darfur Settentrionale|شمال دارفور"
+SD.56,"North Kordofan",SD,"Kordofan Settentrionale|شمال كردفان‎"
+SD.58,Sennar,SD,سنار
+SD.60,"Eastern Darfur",SD,"East Darfur|ولاية شرق دارفور"
+SD.61,"Central Darfur",SD,"ولاية وسط دارفور"
+SD.62,"West Kordofan",SD,"Kordofan Occidentale|غرب كردفان"
+SE.02,Blekinge,SE,"contea di Blekinge|Blekinge län|Blekinge leatna"
+SE.03,Gävleborg,SE,"Gävleborgs län|Gävleborgga leatna|Gaevleborg"
+SE.05,Gotland,SE,"Contea di Gotland|Gotlands län|Gotlándda leatna"
+SE.06,Halland,SE,"contea di Halland|Hallands län|Hallándda leatna"
+SE.07,Jämtland,SE,"contea di Jämtland|Jämtlands län|Jämtlándda leatna|Jaemtland"
+SE.08,Jönköping,SE,"contea di Jönköping|Jönköpings län|Jönköpinga leatna|Joenkoeping"
+SE.09,Kalmar,SE,"Contea di Kalmar|Kalmar län|Kalmara leatna"
+SE.10,Dalarna,SE,"Contea di Dalarna|Dalarnas län|Dalarna leatna"
+SE.12,Kronoberg,SE,"Contea di Kronoberg|Kronobergs län|Kronobergga leatna"
+SE.14,Norrbotten,SE,"Norrbottens län|Norrbottena leatna"
+SE.15,Örebro,SE,"Örebro län|Örebro leatna|OErebro"
+SE.16,Östergötland,SE,"contea di Östergötland|Östergötlands län|Nuortagötlándda leatna|OEstergoetland"
+SE.18,Södermanland,SE,"contea di Södermanland|Södermanlands län|Södermanlándda leatna|Soedermanland"
+SE.21,Uppsala,SE,"contea di Uppsala|Uppsala län|Uppsala leatna"
+SE.22,Värmland,SE,"contea di Värmland|Värmlands län|Värmlándda leatna|Vaermland"
+SE.23,Västerbotten,SE,"Västerbottens län|Västerbottena leatna|Vaesterbotten"
+SE.24,Västernorrland,SE,"Västernorrlands län|Oarje-Norrlándda leatna|Vaesternorrland"
+SE.25,Västmanland,SE,"Västmanlands län|Västmanlándda leatna|Vaestmanland"
+SE.26,Stockholm,SE,"Stockholms län"
+SE.27,Skåne,SE,"contea della Scania|Skåne län|Skåne leatna|Skane"
+SE.28,"Västra Götaland",SE,"contea di Västra Götaland|Västra Götalands län|Oarje-Götalándda leatna|Vaestra Goetaland"
+SG.00,Singapore,SG,新加坡共和国|Singapura
+SH.01,Ascension,SH,
+SH.02,"Saint Helena",SH,
+SH.03,"Tristan da Cunha",SH,
+SI.01,"Municipality of Ajdovščina",SI,"Comune di Aidussina|Občina Ajdovščina|Municipality of Ajdovscina"
+SI.02,"Municipality of Beltinci",SI,"Občina Beltinci"
+SI.03,"Municipality of Bled",SI,"Občina Bled"
+SI.04,"Municipality of Bohinj",SI,"Bohinj|Občina Bohinj"
+SI.05,"Municipality of Borovnica",SI,"Občina Borovnica"
+SI.06,"Municipality of Bovec",SI,"Občina Bovec"
+SI.07,"Municipality of Brda",SI,"Občina Brda"
+SI.08,"Municipality of Brežice",SI,"Občina Brežice|Municipality of Brezice"
+SI.09,"Municipality of Brezovica",SI,"Občina Brezovica"
+SI.11,"Urban Municipality of Celje",SI,"Mestna občina Celje"
+SI.12,"Municipality of Cerklje na Gorenjskem",SI,"Občina Cerklje na Gorenjskem"
+SI.13,"Municipality of Cerknica",SI,"Občina Cerknica"
+SI.14,"Municipality of Cerkno",SI,"Circhina|Občina Cerkno"
+SI.15,"Municipality of Črenšovci",SI,"Občina Črenšovci|Municipality of Crensovci"
+SI.16,"Municipality of Črna na Koroškem",SI,"Črna na Koroškem|Občina Črna na Koroškem|Municipality of Crna na Koroskem"
+SI.17,"Municipality of Črnomelj",SI,"Črnomelj|Občina Črnomelj|Municipality of Crnomelj"
+SI.19,"Municipality of Divača",SI,"Občina Divača|Municipality of Divaca"
+SI.20,"Municipality of Dobrepolje",SI,"Občina Dobrepolje"
+SI.22,"Dol pri Ljubljani",SI,"Občina Dol pri Ljubljani"
+SI.24,"Municipality of Dornava",SI,"Dornava|Občina Dornava"
+SI.25,"Municipality of Dravograd",SI,"Občina Dravograd"
+SI.26,"Municipality of Duplek",SI,"Občina Duplek"
+SI.27,"Municipality of Gorenja Vas–Poljane",SI,"Gorenja vas-Poljane|Občina Gorenja vas - Poljane|Municipality of Gorenja Vas-Poljane"
+SI.28,"Municipality of Gorišnica",SI,"Občina Gorišnica|Municipality of Gorisnica"
+SI.29,"Municipality of Gornja Radgona",SI,"Občina Gornja Radgona"
+SI.30,"Municipality of Gornji Grad",SI,"Občina Gornji Grad"
+SI.31,"Municipality of Gornji Petrovci",SI,"Občina Gornji Petrovci"
+SI.32,"Municipality of Grosuplje",SI,"Občina Grosuplje"
+SI.34,"Municipality of Hrastnik",SI,"Hrastnik|Občina Hrastnik"
+SI.35,"Municipality of Hrpelje–Kozina",SI,"Občina Hrpelje - Kozina|Municipality of Hrpelje-Kozina"
+SI.36,"Municipality of Idrija",SI,"Idria|Občina Idrija"
+SI.37,"Municipality of Ig",SI,"Ig|Občina Ig"
+SI.38,"Municipality of Ilirska Bistrica",SI,"Bisterza|Občina Ilirska Bistrica"
+SI.39,"Municipality of Ivančna Gorica",SI,"Občina Ivančna Gorica|Municipality of Ivancna Gorica"
+SI.40,"Municipality of Izola",SI,"Comune di Isola|Občina Izola"
+SI.42,"Municipality of Juršinci",SI,"Občina Juršinci|Municipality of Jursinci"
+SI.44,"Municipality of Kanal ob Soči",SI,"Comune di Canale d'Isonzo|Občina Kanal ob Soči|Municipality of Kanal ob Soci"
+SI.45,"Municipality of Kidričevo",SI,"Občina Kidričevo|Municipality of Kidricevo"
+SI.46,"Municipality of Kobarid",SI,"Comune di Caporetto|Občina Kobarid"
+SI.47,"Municipality of Kobilje",SI,"Občina Kobilje"
+SI.49,"Municipality of Komen",SI,"Občina Komen"
+SI.50,"Urban Municipality of Koper",SI,"Comune Città di Capodistria|Mestna občina Koper"
+SI.51,"Municipality of Kozje",SI,"Občina Kozje"
+SI.52,"Urban Municipality of Kranj",SI,"Mestna občina Kranj"
+SI.53,"Municipality of Kranjska Gora",SI,"Občina Kranjska Gora"
+SI.54,"Urban Municipality of Krško",SI,"Mestna občina Krško|Urban Municipality of Krsko"
+SI.55,"Municipality of Kungota",SI,"Občina Kungota"
+SI.57,"Municipality of Laško",SI,"Laško|Občina Laško|Municipality of Lasko"
+SI.61,Ljubljana,SI,"Lubiana|Mestna občina Ljubljana"
+SI.62,"Municipality of Ljubno",SI,"Občina Ljubno"
+SI.64,Logatec,SI,"Comune di Longatico|Občina Logatec"
+SI.66,"Municipality of Loški Potok",SI,"Občina Loški Potok|Municipality of Loski Potok"
+SI.68,Lukovica,SI,"Občina Lukovica"
+SI.71,"Municipality of Medvode",SI,"Občina Medvode"
+SI.72,"Municipality of Mengeš",SI,"Občina Mengeš|Municipality of Menges"
+SI.73,"Municipality of Metlika",SI,"Občina Metlika"
+SI.74,"Municipality of Mežica",SI,"Občina Mežica|Municipality of Mezica"
+SI.76,"Municipality of Mislinja",SI,"Občina Mislinja"
+SI.77,"Municipality of Moravče",SI,"Občina Moravče|Municipality of Moravce"
+SI.78,"Municipality of Moravske Toplice",SI,"Moravske Toplice|Občina Moravske Toplice"
+SI.79,"Municipality of Mozirje",SI,"Občina Mozirje"
+SI.80,"Urban Municipality of Murska Sobota",SI,"Mestna občina Murska Sobota"
+SI.81,"Municipality of Muta",SI,"Občina Muta"
+SI.82,"Municipality of Naklo",SI,"Občina Naklo"
+SI.83,"Municipality of Nazarje",SI,"Občina Nazarje"
+SI.84,"Urban Municipality of Nova Gorica",SI,"Mestna občina Nova Gorica"
+SI.86,"Municipality of Odranci",SI,"Občina Odranci"
+SI.87,"Municipality of Ormož",SI,"Občina Ormož|Municipality of Ormoz"
+SI.88,"Municipality of Osilnica",SI,"Občina Osilnica"
+SI.89,Pesnica,SI,"Občina Pesnica"
+SI.91,Pivka,SI,"San Pietro del Carso|Občina Pivka"
+SI.92,"Municipality of Podčetrtek",SI,"Občina Podčetrtek|Municipality of Podcetrtek"
+SI.94,"Municipality of Postojna",SI,"Postumia|Občina Postojna"
+SI.97,"Municipality of Puconci",SI,"Občina Puconci"
+SI.98,"Municipality of Rače–Fram",SI,"Občina Rače-Fram|Municipality of Race-Fram"
+SI.99,"Municipality of Radeče",SI,"Občina Radeče|Municipality of Radece"
+SI.A1,"Municipality of Radenci",SI,"Občina Radenci"
+SI.A2,"Municipality of Radlje ob Dravi",SI,"Občina Radlje ob Dravi"
+SI.A3,Radovljica,SI,"Občina Radovljica"
+SI.A6,"Municipality of Rogašovci",SI,"Občina Rogaševci|Municipality of Rogasovci"
+SI.A7,"Municipality of Rogaška Slatina",SI,"Občina Rogaška Slatina|Municipality of Rogaska Slatina"
+SI.A8,"Municipality of Rogatec",SI,"Občina Rogatec"
+SI.B1,"Municipality of Semič",SI,"Občina Semič|Municipality of Semic"
+SI.B2,"Municipality of Šenčur",SI,"Občina Šenčur|Municipality of Sencur"
+SI.B3,"Municipality of Šentilj",SI,"Občina Šentilj|Municipality of Sentilj"
+SI.B4,"Municipality of Šentjernej",SI,"Občina Šentjernej|Municipality of Sentjernej"
+SI.B6,"Municipality of Sevnica",SI,"Comune di Sevnica|Občina Sevnica"
+SI.B7,"Municipality of Sežana",SI,"Občina Sežana|Municipality of Sezana"
+SI.B8,"Municipality of Škocjan",SI,"Občina Škocjan|Municipality of Skocjan"
+SI.B9,"Škofja Loka",SI,"Občina Škofja Loka|Skofja Loka"
+SI.C1,"Municipality of Škofljica",SI,"Občina Škofljica|Municipality of Skofljica"
+SI.C2,"Urban Municipality of Slovenj Gradec",SI,"Mestna Občina Slovenj Gradec"
+SI.C4,"Municipality of Slovenske Konjice",SI,"Občina Slovenske Konjice"
+SI.C5,"Municipality of Šmarje pri Jelšah",SI,"Občina Šmarje pri Jelšah|Municipality of Smarje pri Jelsah"
+SI.C6,"Municipality of Šmartno ob Paki",SI,"Občina Šmartno ob Paki|Municipality of Smartno ob Paki"
+SI.C7,"Municipality of Šoštanj",SI,"Občina Šoštanj|Municipality of Sostanj"
+SI.C8,"Municipality of Starše",SI,"Občina Starše|Municipality of Starse"
+SI.C9,"Municipality of Štore",SI,"Občina Štore|Municipality of Store"
+SI.D1,"Municipality of Sveti Jurij ob Ščavnici",SI,"Občina Sveti Jurij ob Ščavnici|Municipality of Sveti Jurij ob Scavnici"
+SI.D2,"Municipality of Tolmin",SI,"Občina Tolmin"
+SI.D3,"Municipality of Trbovlje",SI,"Občina Trbovlje"
+SI.D4,Trebnje,SI,"Comune di Trebnje|Občina Trebnje"
+SI.D5,"Municipality of Tržič",SI,"Občina Tržič|Municipality of Trzic"
+SI.D6,"Municipality of Turnišče",SI,"Občina Turnišče|Municipality of Turnisce"
+SI.D7,"Urban Municipality of Velenje",SI,"Mestna občina Velenje"
+SI.D8,"Municipality of Velike Lašče",SI,"Občina Velike Lašče|Municipality of Velike Lasce"
+SI.E1,"Municipality of Vipava",SI,"Občina Vipava"
+SI.E2,"Municipality of Vitanje",SI,"Občina Vitanje"
+SI.E3,"Municipality of Vodice",SI,"Občina Vodice"
+SI.E5,"Municipality of Vrhnika",SI,"Občina Vrhnika"
+SI.E6,"Municipality of Vuzenica",SI,"Občina Vuzenica"
+SI.E7,"Municipality of Zagorje ob Savi",SI,"Občina Zagorje ob Savi"
+SI.E9,"Municipality of Zavrč",SI,"Občina Zavrč|Municipality of Zavrc"
+SI.F1,"Municipality of Železniki",SI,"Železniki|Občina Železniki|Municipality of Zelezniki"
+SI.F2,"Municipality of Žiri",SI,"Občina Žiri|Municipality of Ziri"
+SI.F3,"Municipality of Zreče",SI,"Zreče|Občina Zreče|Municipality of Zrece"
+SI.F4,"Municipality of Benedikt",SI,"Občina Benedikt"
+SI.F5,"Municipality of Bistrica ob Sotli",SI,"Občina Bistrica ob Sotli"
+SI.F6,"Municipality of Bloke",SI,"Občina Bloke"
+SI.F7,"Municipality of Braslovče",SI,"Občina Braslovče|Municipality of Braslovce"
+SI.F8,"Municipality of Cankova",SI,"Občina Cankova"
+SI.F9,"Municipality of Cerkvenjak",SI,"Občina Cerkvenjak"
+SI.G1,Destrnik,SI,"Občina Destrnik"
+SI.G2,"Municipality of Dobje",SI,"Občina Dobje"
+SI.G3,Dobrna,SI,"Občina Dobrna"
+SI.G4,"Municipality of Dobrova–Polhov Gradec",SI,"Občina Dobrova - Polhov Gradec|Municipality of Dobrova-Polhov Gradec"
+SI.G5,"Municipality of Dobrovnik",SI,"Občina Dobrovnik"
+SI.G6,"Dolenjske Toplice",SI,"Občina Dolenjske Toplice"
+SI.G7,"Municipality of Domžale",SI,"Občina Domžale|Municipality of Domzale"
+SI.G8,Grad,SI,"Občina Grad"
+SI.G9,Hajdina,SI,"Občina Hajdina"
+SI.H1,"Municipality of Hoče–Slivnica",SI,"Občina Hoče - Slivnica|Municipality of Hoce-Slivnica"
+SI.H2,"Municipality of Hodoš",SI,"Občina Hodoš|Municipality of Hodos"
+SI.H3,"Municipality of Horjul",SI,"Občina Horjul"
+SI.H4,"Municipality of Jesenice",SI,"Občina Jesenice"
+SI.H5,"Municipality of Jezersko",SI,"Občina Jezersko"
+SI.H6,"Municipality of Kamnik",SI,"Občina Kamnik"
+SI.H7,"Municipality of Kočevje",SI,"Občina Kočevje|Municipality of Kocevje"
+SI.H8,Komenda,SI,"Občina Komenda"
+SI.H9,"Municipality of Kostel",SI,"Občina Kostel"
+SI.I1,"Municipality of Križevci",SI,"Občina Križevci|Municipality of Krizevci"
+SI.I2,"Municipality of Kuzma",SI,"Občina Kuzma"
+SI.I3,"Municipality of Lenart",SI,"Občina Lenart"
+SI.I4,"Municipality of Lendava",SI,"Občina Lendava"
+SI.I5,"Municipality of Litija",SI,"Občina Litija"
+SI.I6,Ljutomer,SI,"Občina Ljutomer"
+SI.I7,"Municipality of Loška Dolina",SI,"Comune di Loška Dolina|Občina Loška dolina|Municipality of Loska Dolina"
+SI.I8,"Municipality of Lovrenc na Pohorju",SI,"Občina Lovrenc na Pohorju"
+SI.I9,"Municipality of Luče",SI,"Občina Luče|Municipality of Luce"
+SI.J1,"Municipality of Majšperk",SI,"Občina Majšperk|Municipality of Majsperk"
+SI.J2,"Urban Municipality of Maribor",SI,"Comune di Maribor|Mestna občina Maribor"
+SI.J3,"Municipality of Markovci",SI,"Občina Markovci"
+SI.J4,"Municipality of Miklavž na Dravskem Polju",SI,"Občina Miklavž na Dravskem polju|Municipality of Miklavz na Dravskem Polju"
+SI.J5,"Municipality of Miren–Kostanjevica",SI,"Občina Miren - Kostanjevica|Municipality of Miren-Kostanjevica"
+SI.J6,"Municipality of Mirna Peč",SI,"Mirna Peč|Občina Mirna Peč|Municipality of Mirna Pec"
+SI.J7,"Urban Municipality of Novo Mesto",SI,"Mestna občina Novo mesto"
+SI.J8,"Municipality of Oplotnica",SI,"Oplotnica|Občina Oplotnica"
+SI.J9,"Municipality of Piran",SI,"Comune di Pirano|Občina Piran"
+SI.K1,"Municipality of Podlehnik",SI,"Občina Podlehnik"
+SI.K2,"Municipality of Podvelka",SI,"Občina Podvelka"
+SI.K3,"Municipality of Polzela",SI,"Občina Polzela"
+SI.K4,Prebold,SI,"Občina Prebold"
+SI.K5,"Municipality of Preddvor",SI,"Občina Preddvor"
+SI.K6,"Municipality of Prevalje",SI,"Občina Prevalje"
+SI.K7,"Urban Municipality of Ptuj",SI,"Mestna občina Ptuj"
+SI.K8,"Municipality of Ravne na Koroškem",SI,"Občina Ravne na Koroškem|Municipality of Ravne na Koroskem"
+SI.K9,"Municipality of Razkrižje",SI,"Občina Razkrižje|Municipality of Razkrizje"
+SI.L1,"Municipality of Ribnica",SI,"Občina Ribnica"
+SI.L2,"Municipality of Ribnica na Pohorju",SI,"Občina Ribnica na Pohorju"
+SI.L3,"Municipality of Ruše",SI,"Comune di Ruše|Občina Ruše|Municipality of Ruse"
+SI.L4,"Municipality of Šalovci",SI,"Občina Šalovci|Municipality of Salovci"
+SI.L5,"Municipality of Selnica ob Dravi",SI,"Občina Selnica ob Dravi"
+SI.L6,"Municipality of Šempeter–Vrtojba",SI,"Občina Šempeter - Vrtojba|Municipality of Sempeter-Vrtojba"
+SI.L7,Sentjur,SI,"Comune di Šentjur|Občina Šentjur"
+SI.L8,"Municipality of Slovenska Bistrica",SI,"Občina Slovenska Bistrica"
+SI.L9,"Municipality of Šmartno pri Litiji",SI,"Občina Šmartno pri Litiji|Municipality of Smartno pri Litiji"
+SI.M1,"Municipality of Sodražica",SI,"Občina Sodražica|Municipality of Sodrazica"
+SI.M2,"Municipality of Solčava",SI,"Solčava|Občina Solčava|Municipality of Solcava"
+SI.M3,"Municipality of Sveta Ana",SI,"Sveta Ana|Občina Sveta Ana"
+SI.M4,"Municipality of Sveti Andraž v Slovenskih Goricah",SI,"Občina Sveti Andraž v Slovenskih goricah|Municipality of Sveti Andraz v Slovenskih Goricah"
+SI.M5,"Municipality of Tabor",SI,"Občina Tabor"
+SI.M6,"Municipality of Tišina",SI,"Občina Tišina|Municipality of Tisina"
+SI.M7,"Municipality of Trnovska Vas",SI,"Občina Trnovska vas"
+SI.M8,"Municipality of Trzin",SI,"Občina Trzin"
+SI.M9,"Municipality of Velika Polana",SI,"Občina Velika Polana"
+SI.N1,"Municipality of Veržej",SI,"Občina Veržej|Municipality of Verzej"
+SI.N2,"Municipality of Videm",SI,"Občina Videm"
+SI.N3,"Municipality of Vojnik",SI,"Občina Vojnik"
+SI.N4,"Municipality of Vransko",SI,"Občina Vransko"
+SI.N5,"Municipality of Žalec",SI,"Občina Žalec|Municipality of Zalec"
+SI.N6,"Municipality of Žetale",SI,"Občina Žetale|Municipality of Zetale"
+SI.N7,"Municipality of Žirovnica",SI,"Občina Žirovnica|Municipality of Zirovnica"
+SI.N8,"Municipality of Žužemberk",SI,"Občina Žužemberk|Municipality of Zuzemberk"
+SI.N9,"Municipality of Apače",SI,"Občina Apače|Municipality of Apace"
+SI.O1,"Municipality of Cirkulane",SI,"Občina Cirkulane"
+SI.O2,Gorje,SI,"Občina Gorje"
+SI.O3,"Municipality of Kostanjevica na Krki",SI,"Občina Kostanjevica na Krki"
+SI.O4,Log–Dragomer,SI,"Občina Log - Dragomer|Log-Dragomer"
+SI.O5,"Municipality of Makole",SI,"Občina Makole"
+SI.O6,"Municipality of Mirna",SI,"Občina Mirna"
+SI.O7,"Municipality of Mokronog–Trebelno",SI,"Mokronog-Trebelno|Občina Mokronog - Trebelno|Municipality of Mokronog-Trebelno"
+SI.O8,"Municipality of Poljčane",SI,"Občina Poljčane|Municipality of Poljcane"
+SI.O9,"Municipality of Rečica ob Savinji",SI,"Občina Rečica ob Savinji|Municipality of Recica ob Savinji"
+SI.P1,"Municipality of Renče–Vogrsko",SI,"Commune di Ranziano-Voghersca|Municipality of Rence-Vogrsko"
+SI.P2,"Municipality of Šentrupert",SI,"Občina Šentrupert|Municipality of Sentrupert"
+SI.P3,"Municipality of Šmarješke Toplice",SI,"Občina Šmarješke Toplice|Municipality of Smarjeske Toplice"
+SI.P4,"Municipality of Središče ob Dravi",SI,"Občina Središče ob Dravi|Municipality of Sredisce ob Dravi"
+SI.P5,"Municipality of Straža",SI,"Občina Straža|Municipality of Straza"
+SI.P6,"Municipality of Sveta Trojica v Slovenskih Goricah",SI,"Občina Sveta Trojica v Slovenskih goricah"
+SI.P7,"Municipality of Sveti Jurij v Slovenskih Goricah",SI,"Občina Sveti Jurij v Slovenskih goricah"
+SI.P8,"Municipality of Sveti Tomaž",SI,"Občina Sveti Tomaž|Municipality of Sveti Tomaz"
+SI.P9,"Municipality of Ankaran",SI,"Comune di Ancarano|Občina Ankaran"
+SJ.21,Svalbard,SJ,"Isole Svalbard|Шпицберген"
+SJ.22,"Jan Mayen",SJ,
+SK.01,"Banská Bystrica Region",SK,"regione di Banská Bystrica|Banskobystrický|Besztercebányai körzet|Banska Bystrica Region"
+SK.02,"Bratislava Region",SK,"regione di Bratislava|Bratislavský|Pozsonyi körzet"
+SK.03,"Košice Region",SK,"regione di Košice|Košický|Kassai körzet|Kosice Region"
+SK.04,"Nitra Region",SK,"regione di Nitra|Nitriansky|Nyitrai körzet"
+SK.05,"Prešov Region",SK,"regione di Prešov|Prešovský|Eperjesi körzet|Presov Region"
+SK.06,"Trenčín Region",SK,"Trenčiansky|Trencséni körzet|Trencin Region"
+SK.07,"Trnava Region",SK,"regione di Trnava|Trnavský Kraj|Nagyszombati körzet"
+SK.08,"Žilina Region",SK,"regione di Žilina|Žilinský|Zsolnai körzet|Zilina Region"
+SL.01,"Eastern Province",SL,"provincia dell'Est"
+SL.02,"Northern Province",SL,"provincia del Nord"
+SL.03,"Southern Province",SL,"provincia del Sud"
+SL.04,"Western Area",SL,"Area occidentale della Sierra Leone"
+SL.05,"North West",SL,
+SM.01,Acquaviva,SM,
+SM.02,Chiesanuova,SM,
+SM.03,Domagnano,SM,
+SM.04,Faetano,SM,
+SM.05,Fiorentino,SM,
+SM.06,"Borgo Maggiore",SM,
+SM.07,"San Marino",SM,
+SM.08,Montegiardino,SM,
+SM.09,Serravalle,SM,
+SN.01,Dakar,SN,"Diiwaanu Ndakaaru"
+SN.03,"Diourbel Region",SN,"Regione di Diourbel|Diourbel|Diiwaanu Njaaréem"
+SN.05,Tambacounda,SN,"regione di Tambacounda|Diiwaanu Tambaakundaa"
+SN.07,Thies,SN,Thiès
+SN.09,Fatick,SN,"Diiwaanu Fatik"
+SN.10,Kaolack,SN,"Regione di Kaolack|Diiwaanu Kawlax"
+SN.11,Kolda,SN,"Diiwaanu Koldaa"
+SN.12,Ziguinchor,SN,"Diiwaanu Siggcoor"
+SN.13,Louga,SN,"Diiwaanu Luga"
+SN.14,Saint-Louis,SN,"Diiwaanu Ndar"
+SN.15,Matam,SN,"Diiwaanu Maatam"
+SN.16,Kaffrine,SN,"Diiwaanu Kafrin"
+SN.17,Kedougou,SN,Kédougou
+SN.18,Sédhiou,SN,"Diiwaanu Séeju|Sedhiou"
+SO.01,Bakool,SO,
+SO.02,Banaadir,SO,بنادر‎
+SO.03,Bari,SO,باري‎
+SO.04,Bay,SO,باي
+SO.05,Galguduud,SO,جلجدود‎
+SO.06,Gedo,SO,"جوبا الوسطى‎"
+SO.07,Hiiraan,SO,"Commissariat de l’Uebi Scebeli|حيران‎"
+SO.08,"Middle Juba",SO,"Juba Dhexe"
+SO.09,"Lower Juba",SO,"Gobolka Jubbada Hoose"
+SO.10,Mudug,SO,مدق
+SO.12,Sanaag,SO,سناج
+SO.13,"Middle Shabele",SO,"Shabeelle Dhexe"
+SO.14,"Lower Shabeelle",SO,"Shabeelle Hoose|شبيلي السفلى"
+SO.18,Nugaal,SO,"Gobolka Nugaal|نوغال"
+SO.19,Togdheer,SO,"Gobolka Togdheer|تُوجدَير‎"
+SO.20,"Woqooyi Galbeed",SO,"Gobolka Woqooyi Galbeed|وقويي جالبيد‎"
+SO.21,Awdal,SO,"Gobolka Awdal"
+SO.22,Sool,SO,"Gobolka Sool|سول‎"
+SR.10,"Brokopondo District",SR,"distretto di Brokopondo|Brokopondo|Pasuni fu Brokopondo"
+SR.11,"Commewijne District",SR,"distretto del Commewijne|Commewijne|Pasuni fu Commewijne"
+SR.12,"Coronie District",SR,"distretto di Coronie|Coronie|Pasuni fu Coronie"
+SR.13,"Marowijne District",SR,"distretto del Marowijne|Marowijne|Pasuni fu Marowijne"
+SR.14,"Nickerie District",SR,"distretto del Nickerie|Nickerie|Pasuni fu Nickerie"
+SR.15,"Para District",SR,"distretto del Para|Para|Pasuni fu Para"
+SR.16,"Paramaribo District",SR,"distretto di Paramaribo|Paramaribo|Pasuni fu Paramaribo"
+SR.17,"Saramacca District",SR,"distretto del Saramacca|Saramacca|Pasuni fu Saramacca"
+SR.18,"Sipaliwini District",SR,"distretto del Sipaliwini|Sipaliwini|Pasuni fu Sipaliwini"
+SR.19,"Wanica District",SR,"distretto di Wanica|Wanica|Pasuni fu Wanica"
+SS.01,"Central Equatoria",SS,"Equatoria Centrale"
+SS.02,"Eastern Equatoria",SS,"Equatoria Orientale"
+SS.03,Jonglei,SS,
+SS.04,Lakes,SS,Laghi
+SS.05,"Northern Bahr al Ghazal",SS,"Bahr al-Ghazal Settentrionale"
+SS.06,Unity,SS,Unità
+SS.07,"Upper Nile",SS,"Alto Nilo"
+SS.08,Warrap,SS,
+SS.09,"Western Bahr al Ghazal",SS,"Bahr al-Ghazal Occidentale"
+SS.10,"Western Equatoria",SS,"Equatoria Occidentale"
+ST.01,Príncipe,ST,"Ilha do Príncipe|Principe"
+ST.02,"São Tomé Island",ST,"Ilha de São Tomé|Sao Tome Island"
+SV.01,Ahuachapan,SV,Ahuachapán
+SV.02,Cabanas,SV,Cabañas
+SV.03,"Chalatenango Department",SV,"dipartimento di Chalatenango|Departamento de Chalatenango"
+SV.04,Cuscatlan,SV,Cuscatlán
+SV.05,"La Libertad Department",SV,"dipartimento di La Libertad|Departamento de La Libertad"
+SV.06,"La Paz Department",SV,"La Paz|Departamento de La Paz"
+SV.07,"La Union",SV,"La Unión"
+SV.08,Morazan,SV,Morazán
+SV.09,"San Miguel Department",SV,"dipartimento di San Miguel|Departamento de San Miguel"
+SV.10,"San Salvador Department",SV,"dipartimento di San Salvador|Departamento de San Salvador"
+SV.11,"Santa Ana Department",SV,"dipartimento di Santa Ana|Departamento de Santa Ana"
+SV.12,"San Vicente Department",SV,"dipartimento di San Vicente|Departamento de San Vicente"
+SV.13,"Sonsonate Department",SV,"dipartimento di Sonsonate|Departamento de Sonsonate"
+SV.14,Usulutan,SV,Usulután
+SX.00,"Sint Maarten",SX,
+SY.01,Al-Hasakah,SY,"governatorato di al-Hasaka|محافظة الحسكة|Parêzgeha Hesîçe"
+SY.02,Latakia,SY,"governatorato di Latakia|محافظة اللاذقية"
+SY.03,Quneitra,SY,"governatorato di Quneitra|محافظة القنيطرة"
+SY.04,Raqqa,SY,"محافظة الرقة|Parêzgeha Reqa"
+SY.05,Suwayda,SY,"governatorato di al-Suwayda|محافظة السويداء"
+SY.06,Daraa,SY,"governatorato di Dar'a|محافظة درعا"
+SY.07,"Deir ez-Zor",SY,"governatorato di Deir el-Zor|محافظة دير الزور|Parêzgeha Dêrezor"
+SY.08,Rif-dimashq,SY,"governatorato del Rif di Damasco|محافظة ريف دمشق"
+SY.09,Aleppo,SY,"governatorato di Aleppo|محافظة حلب|Parêzgeha Helebê"
+SY.10,Hama,SY,"governatorato di Hama|محافظة حماة"
+SY.11,Homs,SY,"governatorato di Homs|محافظة حمص"
+SY.12,Idlib,SY,"governatorato di Idlib|محافظة ادلب|Îdlib"
+SY.13,"Damascus Governorate",SY,"governatorato di Damasco|محافظة دمشق"
+SY.14,Tartus,SY,"governatorato di Tartus|محافظة طرطوس"
+SZ.01,"Hhohho Region",SZ,"distretto di Hhohho|Hhohho"
+SZ.02,"Lubombo Region",SZ,"distretto di Lubombo|Lubombo"
+SZ.03,"Manzini Region",SZ,"distretto di Manzini|Manzini"
+SZ.04,Shiselweni,SZ,
+TC.00,"Turks and Caicos Islands",TC,"Isole Turks e Caicos"
+TD.01,Batha,TD,"provincia di Batha|Région du Batha|إقليم البطحة"
+TD.02,"Wadi Fira",TD,"provincia di Wadi Fira|Région du Wadi Fira|إقليم وادي فيرا"
+TD.05,Guéra,TD,"provincia di Guéra|Région du Guéra|إقليم قيرا|Guera"
+TD.06,Kanem,TD,"provincia di Kanem|Région du Kanem|منطقة كانم"
+TD.07,Lac,TD,"provincia del Lago|Région du Lac|إقليم البحيرة"
+TD.08,"Logone Occidental",TD,"provincia del Logone Occidentale|Région du Logone Occidental|إقليم لوقون الغربي"
+TD.09,"Logone Oriental",TD,"provincia del Logone Orientale|Région du Logone Oriental|إقليم لوقون الشرقي"
+TD.12,Ouadaï,TD,"provincia di Ouaddaï|Région du Ouaddaï|إقليم واداي|Ouadai"
+TD.13,Salamat,TD,"provincia del Salamat|Région du Salamat|إقليم سلامات"
+TD.14,Tandjilé,TD,"provincia di Tandjilé|Région du Tandjilé|إقليم تانجيلي|Tandjile"
+TD.15,Chari-Baguirmi,TD,"provincia di Chari-Baguirmi|Région du Chari-Baguirmi|شاري باقرمي"
+TD.16,"Mayo-Kebbi Est",TD,"provincia di Mayo-Kebbi Est|إقليم مايو كيبي الشرقي"
+TD.17,Moyen-Chari,TD,"provincia di Moyen-Chari|Région du Moyen-Chari|إقليم شاري الأوسط"
+TD.18,Hadjer-Lamis,TD,"provincia di Hadjer-Lamis|Région du Hadjer-Lamis|ولاية حجر لميس"
+TD.19,Mandoul,TD,"provincia di Mandoul|Région du Mandoul|ولاية ماندول"
+TD.20,"Mayo-Kebbi Ouest",TD,"regione di Mayo-Kebbi Ovest|Région du Mayo-Kébbi Ouest|إقليم مايو كيبي الغربي"
+TD.21,N’Djaména,TD,"Région de la Ville de N'Djaména|انجمينا|N'Djamena"
+TD.22,"Barh el Gazel",TD,"Région du Barh el Gazel|ولاية بحر الغزال"
+TD.23,Borkou,TD,"provincia di Borkou|Région du Borkou|إقليم بوركو"
+TD.25,Sila,TD,"provincia del Sila|Région du Sila|ولاية سيلا"
+TD.26,Tibesti,TD,"provincia di Tibesti|Région du Tibesti|إقليم تبستي"
+TD.27,Ennedi-Est,TD,"provincia di Ennedi Est|ولاية إنيدي الشرقي"
+TD.28,Ennedi-Ouest,TD,"provincia di Ennedi Ovest|ولاية إنيدي الغربي"
+TF.01,Saint-Paul-et-Amsterdam,TF,
+TF.02,Crozet,TF,"Archipel Crozet"
+TF.03,Kerguelen,TF,
+TF.04,Terre-Adélie,TF,Terre-Adelie
+TF.05,"Îles Éparses",TF,"Îles Éparses or Îles éparses de l'océan indien|Iles Eparses"
+TG.22,Centrale,TG,"regione Centrale|Région centrale|Centrale Nuto"
+TG.23,Kara,TG,"regione di Kara|Région de la Kara|Kara Nuto"
+TG.24,Maritime,TG,"regione Marittima|Région maritime|Maritime Nuto"
+TG.25,Plateaux,TG,"regione degli Altopiani|Région des plateaux|Plateaux Nuto"
+TG.26,Savanes,TG,"regione delle Savane|Région des Savanes|Savanes Nuto"
+TH.01,"Mae Hong Son",TH,"provincia di Mae Hong Son|จังหวัดแม่ฮ่องสอน"
+TH.02,"Chiang Mai",TH,"provincia di Chiang Mai|จังหวัดเชียงใหม่"
+TH.03,"Chiang Rai",TH,"provincia di Chiang Rai|จังหวัดเชียงราย"
+TH.04,Nan,TH,จังหวัดน่าน
+TH.05,Lamphun,TH,"provincia di Lamphun|จังหวัดลำพูน"
+TH.06,Lampang,TH,"provincia di Lampang|จังหวัดลำปาง"
+TH.07,Phrae,TH,"provincia di Phrae|จังหวัดแพร่"
+TH.08,Tak,TH,"provincia di Tak|จังหวัดตาก"
+TH.09,Sukhothai,TH,"provincia di Sukhothai|จังหวัดสุโขทัย"
+TH.10,Uttaradit,TH,"provincia di Uttaradit|จังหวัดอุตรดิตถ์"
+TH.11,"Kamphaeng Phet",TH,"provincia di Kamphaeng Phet|จังหวัดกำแพงเพชร"
+TH.12,Phitsanulok,TH,"provincia di Phitsanulok|จังหวัดพิษณุโลก"
+TH.13,Phichit,TH,"provincia di Phichit|จังหวัดพิจิตร"
+TH.14,Phetchabun,TH,"provincia di Phetchabun|จังหวัดเพชรบูรณ์"
+TH.15,"Uthai Thani",TH,จังหวัดอุทัยธานี
+TH.16,"Nakhon Sawan",TH,"provincia di Nakhon Sawan|จังหวัดนครสวรรค์"
+TH.17,"Nong Khai",TH,"provincia di Nǭngkhāi|จังหวัดหนองคาย"
+TH.18,Loei,TH,"provincia di Loei|จังหวัดเลย"
+TH.20,"Sakon Nakhon",TH,"provincia di Sakon Nakhon|จังหวัดสกลนคร"
+TH.22,"Khon Kaen",TH,"provincia di Khǭnkǣn|จังหวัดขอนแก่น"
+TH.23,Kalasin,TH,"provincia di Kalasin|จังหวัดกาฬสินธุ์"
+TH.24,"Maha Sarakham",TH,"provincia di Maha Sarakham|จังหวัดมหาสารคาม"
+TH.25,"Roi Et",TH,"provincia di Roi Et|จังหวัดร้อยเอ็ด"
+TH.26,Chaiyaphum,TH,"provincia di Chaiyaphum|จังหวัดชัยภูมิ"
+TH.27,"Nakhon Ratchasima",TH,"provincia di Nakhon Ratchasima|จังหวัดนครราชสีมา"
+TH.28,Buriram,TH,"provincia di Buri Ram|จังหวัดบุรีรัมย์"
+TH.29,Surin,TH,"provincia di Surin|จังหวัดสุรินทร์"
+TH.30,"Si Sa Ket",TH,"provincia di Sisaket|จังหวัดศรีสะเกษ"
+TH.31,Narathiwat,TH,"provincia di Narathiwat|จังหวัดนราธิวาส"
+TH.32,"Chai Nat",TH,"provincia di Chainat|จังหวัดชัยนาท"
+TH.33,"Sing Buri",TH,"provincia di Sing Buri|จังหวัดสิงห์บุรี"
+TH.34,Lopburi,TH,"provincia di Lopburi|จังหวัดลพบุรี"
+TH.35,"Ang Thong",TH,จังหวัดอ่างทอง
+TH.36,"Phra Nakhon Si Ayutthaya",TH,"provincia di Ayutthaya|จังหวัดพระนครศรีอยุธยา"
+TH.37,Saraburi,TH,"provincia di Saraburi|จังหวัดสระบุรี"
+TH.38,Nonthaburi,TH,จังหวัดนนทบุรี
+TH.39,"Pathum Thani",TH,"provincia di Pathum Thani|จังหวัดปทุมธานี"
+TH.40,Bangkok,TH,กรุงเทพฯ
+TH.41,Phayao,TH,"provincia di Phayao|จังหวัดพะเยา"
+TH.42,"Samut Prakan",TH,"provincia di Samut Prakan|จังหวัดสมุทรปราการ"
+TH.43,"Nakhon Nayok",TH,"provincia di Nakhon Nayok|จังหวัดนครนายก"
+TH.44,Chachoengsao,TH,"provincia di Chachoengsao|จังหวัดฉะเชิงเทรา"
+TH.46,"Chon Buri",TH,"provincia di Chonburi|จังหวัดชลบุรี"
+TH.47,Rayong,TH,"provincia di Rayong|จังหวัดระยอง"
+TH.48,Chanthaburi,TH,"provincia di Chanthaburi|จังหวัดจันทบุรี"
+TH.49,Trat,TH,จังหวัดตราด
+TH.50,Kanchanaburi,TH,"provincia di Kanchanaburi|จังหวัดกาญจนบุรี"
+TH.51,"Suphan Buri",TH,"provincia di Suphanburi|จังหวัดสุพรรณบุรี"
+TH.52,Ratchaburi,TH,"provincia di Ratchaburi|จังหวัดราชบุรี"
+TH.53,"Nakhon Pathom",TH,"provincia di Nakhon Pathom|จังหวัดนครปฐม"
+TH.54,"Samut Songkhram",TH,"provincia di Samut Songkhram|จังหวัดสมุทรสงคราม"
+TH.55,"Samut Sakhon",TH,"provincia di Samut Sakhon|จังหวัดสมุทรสาคร"
+TH.56,Phetchaburi,TH,"provincia di Phetchaburi|จังหวัดเพชรบุรี"
+TH.57,"Prachuap Khiri Khan",TH,"provincia di Prachuap Khiri Khan|จังหวัดประจวบคีรีขันธ์"
+TH.58,Chumphon,TH,"provincia di Chumphon|จังหวัดชุมพร"
+TH.59,"Ranong province",TH,"provincia di Ranong|จังหวัดระนอง"
+TH.60,"Surat Thani",TH,"provincia di Surat Thani|จังหวัดสุราษฎร์ธานี"
+TH.61,"Phang Nga",TH,"provincia di Phang Nga|จังหวัดพังงา"
+TH.62,Phuket,TH,"provincia di Phuket|ภูเก็ต"
+TH.63,Krabi,TH,"provincia di Krabi|จังหวัดกระบี่"
+TH.64,"Nakhon Si Thammarat",TH,"provincia di Nakhon Si Thammarat|จังหวัดนครศรีธรรมราช"
+TH.65,Trang,TH,จังหวัดตรัง
+TH.66,Phatthalung,TH,"provincia di Phatthalung|จังหวัดพัทลุง"
+TH.67,Satun,TH,"provincia di Satun|จังหวัดสตูล"
+TH.68,Songkhla,TH,"provincia di Songkhla|จังหวัดสงขลา"
+TH.69,Pattani,TH,"provincia di Pattani|จังหวัดปัตตานี"
+TH.70,Yala,TH,"provincia di Yala|จังหวัดยะลา"
+TH.72,Yasothon,TH,"provincia di Yasothon|จังหวัดยโสธร"
+TH.73,"Nakhon Phanom",TH,"provincia di Nakhon Phanom|จังหวัดนครพนม"
+TH.74,"Prachin Buri",TH,"provincia di Prachinburi|ปราจีนบุรี"
+TH.75,"Ubon Ratchathani",TH,"provincia di Ubon Ratchathani|อุบลราชธานี"
+TH.76,"Udon Thani",TH,"provincia di Udon Thani|อุดรธานี"
+TH.77,"Amnat Charoen",TH,"provincia di Amnat Charoen|จังหวัดอำนาจเจริญ"
+TH.78,Mukdahan,TH,"provincia di Mukdahan|จังหวัดมุกดาหาร"
+TH.79,"Nong Bua Lamphu",TH,"provincia di Nǭngbūalamphū|จังหวัดหนองบัวลำภู"
+TH.80,"Sa Kaeo",TH,"provincia di Sa Kaeo|จังหวัดสระแก้ว"
+TH.81,"Bueng Kan",TH,"provincia di Bueng Kan|Changwat Bueng Kan"
+TJ.01,Gorno-Badakhshan,TJ,"Вилояти Мухтори Кӯҳистони Бадахшон"
+TJ.02,"Khatlon Province",TJ,"Chatlon|Вилояти Хатлон|Хатлонская область"
+TJ.03,Sughd,TJ,"Вилояти Суғд|Согдийская область"
+TJ.04,Dushanbe,TJ,Душанбе
+TJ.RR,"Republican Subordination",TJ,"Ноҳияҳои тобеи ҷумҳурӣ|Районы республиканского подчинения"
+TK.A,Atafu,TK,
+TK.F,Fakaofo,TK,
+TK.N,Nukunonu,TK,
+TL.AL,Aileu,TL,"distretto di Aileu|Distritu Aileu|Distrito Aileu"
+TL.AN,Ainaro,TL,"distretto di Ainaro|Distritu Ainaro|Distrito Ainaro"
+TL.BA,Baucau,TL,"distretto di Baucau|Distritu Baucau|Distrito Baucau"
+TL.BO,Bobonaro,TL,"distretto di Bobonaro|Bobonaru|Distrito Bobonaro"
+TL.CO,"Cova Lima",TL,"Distritu Cova Lima|Distrito Cova Lima"
+TL.DI,"Dili Municipality",TL,"distretto di Dili|Distritu Díli|Distrito Díli"
+TL.ER,Ermera,TL,
+TL.LA,Lautém,TL,"distretto di Lautém|Distritu Lautém|Distrito Lautém|Lautem"
+TL.LI,Liquiçá,TL,"distretto di Liquiçá|Distritu Liquiçá|Distrito Liquiçá|Liquica"
+TL.MF,Manufahi,TL,
+TL.MT,Manatuto,TL,"distretto di Manatuto|Distritu Manatuto|Distrito Manatuto"
+TL.OE,Oecusse,TL,"Distritu Oecussi-Ambeno|Distrito Oecussi-Ambeno"
+TL.VI,Viqueque,TL,"distretto di Viqueque|Distritu Viqueque|Distrito Viqueque"
+TM.00,Turkmenistan,TM,Türkmenistan|Туркменистан
+TM.01,Ahal,TM,"Provincia di Ahal|Ahal welaýaty|Ахалский велаят"
+TM.02,Balkan,TM,"Provincia di Balkan|Balkan welaýaty|Балканский велаят"
+TM.03,Dasoguz,TM,
+TM.04,Lebap,TM,"Provincia di Lebap|Lebap welaýaty|Лебапский велаят"
+TM.05,Mary,TM,"Provincia di Mary|Mary welaýaty|Марыйский велаят"
+TM.S,Ashgabat,TM,Aşgabat|Ашхабад
+TN.02,"Kasserine Governorate",TN,"governatorato di Kasserine|القصرين|Kasserine"
+TN.03,Kairouan,TN,"governatorato di Kairouan|القيروان"
+TN.06,"Jendouba Governorate",TN,"governatorato di Jendouba|جندوبة|Jendouba"
+TN.14,"Kef Governorate",TN,"governatorato del Kef|الكاف|Kef"
+TN.15,"Mahdia Governorate",TN,"governatorato di Mahdia|المهدية|Mahdia"
+TN.16,"Monastir Governorate",TN,"governatorato di Monastir|المنستير|Monastir"
+TN.17,"Béja Governorate",TN,"باجة|Béja|Beja Governorate"
+TN.18,"Bizerte Governorate",TN,"governatorato di Biserta|بنزرت|Bizerte"
+TN.19,"Nabeul Governorate",TN,"governatorato di Nabeul|نابل|Nabeul"
+TN.22,"Siliana Governorate",TN,"governatorato di Siliana|سليانة|Siliana"
+TN.23,"Sousse Governorate",TN,"governatorato di Susa|سوسة|Sousse"
+TN.27,"Ben Arous Governorate",TN,"governatorato di Ben Arous|ولاية بن عروس|Ben Arous"
+TN.28,"Medenine Governorate",TN,"governatorato di Médenine|مدنين|Médenine"
+TN.29,"Gabès Governorate",TN,"governatorato di Gabès|ولاية قابس|Gabès|Gabes Governorate"
+TN.30,Gafsa,TN,"governatorato di Gafsa|ولاية قفصة"
+TN.31,"Kebili Governorate",TN,"governatorato di Kébili|قبلي|Kebili"
+TN.32,"Sfax Governorate",TN,"governatorato di Sfax|صفاقس|Sfax"
+TN.33,"Sidi Bouzid Governorate",TN,"governatorato di Sidi Bouzid|سيدي بوزيد|Sidi Bou Zid"
+TN.34,Tataouine,TN,"governatorato di Tataouine|ولاية تطاوين"
+TN.35,"Tozeur Governorate",TN,"governatorato di Tozeur|توزر|Tozeur"
+TN.36,"Tunis Governorate",TN,"governatorato di Tunisi|ولاية تونس|Tunis"
+TN.37,"Zaghouan Governorate",TN,"governatorato di Zaghouan|زغوان|Zaghouan"
+TN.38,"Ariana Governorate",TN,"governatorato di Ariana|أريانة|Ariana"
+TN.39,Manouba,TN,"governatorato di Manouba|ولاية منوبة"
+TO.01,Haapai,TO,
+TO.02,Tongatapu,TO,
+TO.03,Vavau,TO,
+TO.EU,ʻEua,TO,EUA|'Eua
+TO.NI,Niuas,TO,"Isole Niua"
+TR.02,"Adıyaman Province",TR,"provincia di Adıyaman|Adıyaman|Adiyeman|Adiyaman Province"
+TR.03,"Afyonkarahisar Province",TR,"provincia di Afyonkarahisar|Afyonkarahisar|parêzgeha Afyonkarahisarê"
+TR.04,Ağrı,TR,"provincia di Ağrı|Agirî|Agri"
+TR.05,Amasya,TR,"provincia di Amasya"
+TR.07,Antalya,TR,
+TR.08,Artvin,TR,"Provincia di Artvin"
+TR.09,Aydın,TR,"provincia di Aydın|Aydin"
+TR.10,Balıkesir,TR,"provincia di Balıkesir|Balikesir"
+TR.11,Bilecik,TR,"provincia di Bilecik"
+TR.12,Bingöl,TR,"provincia di Bingöl|Bîngol|Bingoel"
+TR.13,Bitlis,TR,"provincia di Bitlis|Bidlîs"
+TR.14,Bolu,TR,"provincia di Bolu"
+TR.15,Burdur,TR,"provincia di Burdur"
+TR.16,"Bursa Province",TR,"provincia di Bursa|Bursa İli|parêzgeha Bursayê"
+TR.17,Canakkale,TR,"provincia di Çanakkale|Çanakkale|parêzgeha Çanakkaleyê"
+TR.19,Çorum,TR,"provincia di Çorum|Corum"
+TR.20,Denizli,TR,"Provincia di Denizli"
+TR.21,"Diyarbakır Province",TR,"provincia di Diyarbakır|Diyarbakır|Diyarbekir|Diyarbakir Province"
+TR.22,Edirne,TR,"provincia di Edirne"
+TR.23,Elazığ,TR,"provincia di Elâzığ|Parezgah Zilan|Elazig"
+TR.24,Erzincan,TR,"provincia di Erzincan|Ezirgan"
+TR.25,Erzurum,TR,"provincia di Erzurum|Erzîrom"
+TR.26,Eskişehir,TR,"provincia di Eskişehir|Eskisehir"
+TR.28,Giresun,TR,"provincia di Giresun"
+TR.31,Hatay,TR,"provincia di Hatay|Xetay"
+TR.32,Mersin,TR,"provincia di Mersin|Mêrsîn"
+TR.33,Isparta,TR,"provincia di Isparta"
+TR.34,Istanbul,TR,"provincia di Istanbul|İstanbul|Stembol"
+TR.35,"İzmir Province",TR,"provincia di Smirne|İzmir|Izmir Province"
+TR.37,Kastamonu,TR,"provincia di Kastamonu"
+TR.38,Kayseri,TR,"provincia di Kayseri"
+TR.39,Kırklareli,TR,"provincia di Kırklareli|Kirklareli"
+TR.40,Kırşehir,TR,"provincia di Kırşehir|Kirsehir"
+TR.41,Kocaeli,TR,"provincia di Kocaeli"
+TR.43,Kütahya,TR,"provincia di Kütahya|Kuetahya"
+TR.44,Malatya,TR,"provincia di Malatya|Meledî"
+TR.45,Manisa,TR,"provincia di Manisa"
+TR.46,Kahramanmaraş,TR,"provincia di Kahramanmaraş|Mereş|Kahramanmaras"
+TR.48,Muğla,TR,"Provincia di Muğla|Mugla"
+TR.49,Muş,TR,"provincia di Muş|Mûş|Mus"
+TR.50,"Nevşehir Province",TR,"provincia di Nevşehir|Nevşehir|Nevsehir Province"
+TR.52,Ordu,TR,"provincia di Ordu"
+TR.53,"Rize Province",TR,"provincia di Rize|Rize"
+TR.54,Sakarya,TR,"provincia di Sakarya"
+TR.55,Samsun,TR,"provincia di Samsun|Samsun İli"
+TR.57,Sinop,TR,"provincia di Sinope"
+TR.58,Sivas,TR,"provincia di Sivas|Sêwas"
+TR.59,Tekirdağ,TR,"provincia di Tekirdağ|Tekirdag"
+TR.60,"Tokat Province",TR,"provincia di Tokat|Tokat|Toqad"
+TR.61,Trabzon,TR,"provincia di Trebisonda"
+TR.62,Tunceli,TR,"provincia di Tunceli|Dêrsim"
+TR.63,Şanlıurfa,TR,"provincia di Şanlıurfa|Riha|Sanliurfa"
+TR.64,Uşak,TR,"provincia di Uşak|Usak"
+TR.65,Van,TR,"provincia di Van|Wan"
+TR.66,Yozgat,TR,"provincia di Yozgat"
+TR.68,Ankara,TR,"provincia di Ankara|parêzgeha Enqereyê"
+TR.69,"Gümüşhane Province",TR,"provincia di Gümüşhane|Gümüşhane|Guemueshane Province"
+TR.70,Hakkâri,TR,"provincia di Hakkâri|Hekarî|Hakkari"
+TR.71,Konya,TR,"provincia di Konya|Qonye"
+TR.72,Mardin,TR,"provincia di Mardin|Mêrdîn"
+TR.73,"Niğde Province",TR,"provincia di Niğde|Niğde|Nigde Province"
+TR.74,Siirt,TR,"provincia di Siirt|Sêrt"
+TR.75,Aksaray,TR,"provincia di Aksaray"
+TR.76,Batman,TR,"provincia di Batman"
+TR.77,"Bayburt Province",TR,"provincia di Bayburt|Bayburt"
+TR.78,Karaman,TR,"provincia di Karaman"
+TR.79,Kırıkkale,TR,"provincia di Kırıkkale|Kirikkale"
+TR.80,Şırnak,TR,"provincia di Şırnak|Şirnex|Sirnak"
+TR.81,Adana,TR,"Provincia di Adana"
+TR.82,Çankırı,TR,"provincia di Çankırı|Cankiri"
+TR.83,Gaziantep,TR,"provincia di Gaziantep|Entab"
+TR.84,"Kars Province",TR,Kars|Qers
+TR.85,"Zonguldak Province",TR,"provincia di Zonguldak|Zonguldak"
+TR.86,Ardahan,TR,"provincia di Ardahan|Erdêxan"
+TR.87,Bartın,TR,"provincia di Bartın|Bartin"
+TR.88,Iğdır,TR,"provincia di Iğdır|Îdir|Igdir"
+TR.89,"Karabük Province",TR,"provincia di Karabük|Karabük|Karabuek Province"
+TR.90,Kilis,TR,"provincia di Kilis|Kilîs"
+TR.91,Osmaniye,TR,"provincia di Osmaniye"
+TR.92,Yalova,TR,"provincia di Yalova"
+TR.93,Düzce,TR,Duzce
+TT.01,"Borough of Arima",TT,Arima
+TT.03,Mayaro,TT,"Rio Claro-Mayaro"
+TT.05,"Port of Spain",TT,Port-d'Espagne
+TT.10,"San Fernando",TT,
+TT.11,Tobago,TT,
+TT.CHA,Chaguanas,TT,
+TT.CTT,Couva-Tabaquite-Talparo,TT,"regione di Couva-Tabaquite-Talparo"
+TT.DMN,"Diego Martin Regional Corporation",TT,"regione di Diego Martin|Diego Martin"
+TT.PED,Penal/Debe,TT,Penal-Debe
+TT.PRT,"Princes Town",TT,"regione di Princes Town"
+TT.PTF,"Point Fortin",TT,
+TT.SGE,"Sangre Grande Regional Corporation",TT,"regione di Sangre Grande|Sangre Grande"
+TT.SIP,"Siparia Regional Corporation",TT,"regione di Siparia|Siparia"
+TT.SJL,"San Juan/Laventille",TT,"San Juan-Laventille"
+TT.TUP,Tunapuna/Piarco,TT,Tunapuna-Piarco
+TV.FUN,Funafuti,TV,
+TV.NIT,Niutao,TV,
+TV.NKF,Nukufetau,TV,
+TV.NKL,Nukulaelae,TV,
+TV.NMA,Nanumea,TV,
+TV.NMG,Nanumanga,TV,Nanumaga
+TV.NUI,Nui,TV,
+TV.VAI,Vaitupu,TV,
+TW.01,Fujian,TW,福建省
+TW.02,Takao,TW,高雄市
+TW.03,Taipei,TW,中国台北
+TW.04,Taiwan,TW,"臺灣省 or 台灣省"
+TZ.02,Pwani,TZ,"regione di Pwani|إقليم بواني"
+TZ.03,Dodoma,TZ,"regione di Dodoma|Mkoa wa Dodoma|إقليم دودوما"
+TZ.04,Iringa,TZ,"regione di Iringa|Mkoa wa Iringa|إقليم إيرينغا"
+TZ.05,Kigoma,TZ,"regione di Kigoma|Mkoa wa Kigoma|إقليم كيغوما"
+TZ.06,Kilimanjaro,TZ,"regione del Kilimangiaro|Mkoa wa Kilimanjaro|مقاطعة كليمنجارو"
+TZ.07,Lindi,TZ,"regione di Lindi|Mkoa wa Lindi|إقليم ليندي"
+TZ.08,Mara,TZ,"regione del Mara|Mkoa wa Mara|اقليم مارا"
+TZ.09,Mbeya,TZ,"regione di Mbeya|Mkoa wa Mbeya|إقليم مبيا"
+TZ.10,Morogoro,TZ,"regione di Morogoro|Mkoa wa Morogoro|إقليم موروغورو"
+TZ.11,Mtwara,TZ,"regione di Mtwara|Mkoa wa Mtwara|إقليم متوارا"
+TZ.12,Mwanza,TZ,"regione di Mwanza|Mkoa wa Mwanza|إقليم موانزا"
+TZ.13,"Pemba North",TZ,"Kaskazini Pemba"
+TZ.14,Ruvuma,TZ,"regione del Ruvuma|Mkoa wa Ruvuma|إقليم روفوما"
+TZ.15,Shinyanga,TZ,"regione di Shinyanga|Mkoa wa Shinyanga|إقليم شينيانغا"
+TZ.16,Singida,TZ,"regione di Singida|Mkoa wa Singida|اقليم سينغيدا"
+TZ.17,Tabora,TZ,"regione di Tabora|Mkoa wa Tabora|إقليم تابورا"
+TZ.18,Tanga,TZ,"regione di Tanga|Mkoa wa Tanga|إقليم  تانغا"
+TZ.19,Kagera,TZ,"regione del Kagera|Mkoa wa Kagera|إقليم كاجيرا"
+TZ.20,"Pemba South",TZ,"Kusini Pemba"
+TZ.21,"Zanzibar Central/South",TZ,"Kusini Unguja"
+TZ.22,"Zanzibar North",TZ,"Kaskazini Unguja"
+TZ.23,"Dar es Salaam Region",TZ,"regione di Dar es Salaam|Mkoa wa Dar es Salaam|إقليم دار السلام"
+TZ.24,Rukwa,TZ,"regione di Rukwa|Mkoa wa Rukwa|إقليم روكوا"
+TZ.25,"Zanzibar Urban/West",TZ,"Mjini Magharibi"
+TZ.26,Arusha,TZ,"regione di Arusha|Mkoa wa Arusha|إقليم أروشا"
+TZ.27,Manyara,TZ,"regione del Manyara|Mkoa wa Manyara|إقليم مانيارا"
+TZ.28,Geita,TZ,"Regione di Geita|Mkoa wa Geita|إقليم جيتا"
+TZ.29,Katavi,TZ,"Regione di Katavi|Mkoa wa Katavi|إقليم كاتافي"
+TZ.30,Njombe,TZ,"Regione di Njombe|Mkoa wa Njombe|إقليم نجومبي"
+TZ.31,Simiyu,TZ,"Regione del Simiyu|Mkoa wa Simiyu|اقليم سيميو"
+TZ.32,Songwe,TZ,"Mkoa wa Songwe"
+UA.01,Cherkasy,UA,"oblast' di Čerkasy|Черкаська область|Черкасская область"
+UA.02,"Chernihiv Oblast",UA,"oblast' di Černihiv|Chernihivska Oblast|Черниговская область"
+UA.03,Chernivtsi,UA,"Чернівецька область|Черновицкая область"
+UA.04,Dnipropetrovsk,UA,"Дніпропетровська область|Днепропетровская область"
+UA.05,Donetsk,UA,"oblast' di Donec'k|Донецька Область|Донецкая область"
+UA.06,Ivano-Frankivsk,UA,"oblast' di Ivano-Frankivs'k|Івано-Франківська область|Ивано-Франковская область"
+UA.07,Kharkiv,UA,"oblast' di Charkiv|Харківська Область|Харьковская область"
+UA.08,Kherson,UA,"Oblast' di Cherson|Херсонська область|Херсонская область"
+UA.09,Khmelnytskyi,UA,"oblast' di Chmel'nyc'kyj|Хмельницька область|Хмельницкая область"
+UA.10,Kirovohrad,UA,"oblast' di Kirovohrad|Кіровоградська область|Кировоградская область"
+UA.11,Crimea,UA,"Repubblica autonoma di Crimea|Республіка Крим|Крым"
+UA.12,"Kyiv City",UA,"Місто Київ|Киев"
+UA.13,"Kyiv Oblast",UA,"Oblast di Kyiv|Київська область|Киевская область"
+UA.14,Luhansk,UA,"oblast' di Luhans'k|Луганська Область|Луганская область"
+UA.15,Lviv,UA,"oblast' di Leopoli|Львівська Область|Львовская область"
+UA.16,Mykolaiv,UA,"oblast' di Mykolaïv|Миколаївська область|Николаевская область"
+UA.17,Odesa,UA,"oblast' di Odessa|Одеська Область|Одесская область"
+UA.18,Poltava,UA,"oblast' di Poltava|Полтавська область|Полтавская область"
+UA.19,"Rivne Oblast",UA,"Рівненська Область|Ровненская область"
+UA.20,"Sevastopol City",UA,"Місто Севастополь|Gorod Sevastopol"
+UA.21,Sumy,UA,"oblast' di Sumy|Sumska Oblast|Сумская область"
+UA.22,Ternopil,UA,"oblast' di Ternopil'|Тернопільська Область|Тернопольская область"
+UA.23,Vinnytsia,UA,"oblast' di Vinnycja|Вінницька область|Винницкая область"
+UA.24,Volyn,UA,"oblast' di Volinia|Волинська Область|Волынская область"
+UA.25,Zakarpattia,UA,"oblast' di Transcarpazia|Закарпатська Область|Закарпатская область"
+UA.26,Zaporizhzhia,UA,"oblast' di Zaporižžja|Запорізька область|Запорожская область"
+UA.27,"Zhytomyr Oblast",UA,"Житомирська Область|Житомирская область"
+UG.C,"Central Region",UG,"Regione Centrale|Mkoa wa Kati"
+UG.E,"Eastern Region",UG,"Regione orientale|Mkoa wa Mashariki"
+UG.N,"Northern Region",UG,"Regione settentrionale|Mkoa wa Kaskazini"
+UG.W,"Western Region",UG,"Regione occidentale|Mkoa wa Magharibi"
+UM.050,"Baker Island",UM,"Isola Baker"
+UM.100,"Howland Island",UM,
+UM.150,"Jarvis Island",UM,
+UM.200,"Johnston Atoll",UM,
+UM.250,"Kingman Reef",UM,
+UM.300,"Midway Islands",UM,
+UM.350,"Navassa Island",UM,"Isola Navassa"
+UM.400,"Palmyra Atoll",UM,
+UM.450,"Wake Island",UM,"Isola di Wake"
+US.AK,Alaska,US,‘Ālaka
+US.AL,Alabama,US,‘Alapama
+US.AR,Arkansas,US,‘Akanaka
+US.AZ,Arizona,US,‘Alikona
+US.CA,California,US,Kaleponi
+US.CO,Colorado,US,Kololako
+US.CT,Connecticut,US,Konekikuka
+US.DC,"District of Columbia",US,"Distretto di Columbia|Distrito de Columbia"
+US.DE,Delaware,US,Kelawea
+US.FL,Florida,US,Pololika
+US.GA,Georgia,US,Keokia
+US.HI,Hawaii,US,Hawai|Hawaiʻi
+US.IA,Iowa,US,‘Iowa
+US.ID,Idaho,US,‘Ikahō
+US.IL,Illinois,US,‘Ilinoe
+US.IN,Indiana,US,‘Inikiana
+US.KS,Kansas,US,Kanekaka
+US.KY,Kentucky,US,Kenekuke
+US.LA,Louisiana,US,Luikiana
+US.MA,Massachusetts,US,Makakukeka
+US.MD,Maryland,US,Melelana
+US.ME,Maine,US,
+US.MI,Michigan,US,Mikikana
+US.MN,Minnesota,US,Minekoka
+US.MO,Missouri,US,Mikouli
+US.MS,Mississippi,US,Mikikipi
+US.MT,Montana,US,Monekana
+US.NC,"North Carolina",US,"Carolina del Nord|Carolina del Norte|Kalolaina ‘Ākau"
+US.ND,"North Dakota",US,"Dakota del Nord|Dakota del Norte|Kakoka ‘Ākau"
+US.NE,Nebraska,US,Nepalaka
+US.NH,"New Hampshire",US,"Nueva Hampshire|Nū Hamekia"
+US.NJ,"New Jersey",US,"Nueva Jersey|Nū ‘Ieleke"
+US.NM,"New Mexico",US,"Nuovo Messico|Nuevo México|Nū Mekiko"
+US.NV,Nevada,US,Newaka
+US.NY,"New York",US,"Stato di New York|Nueva York|Nuioka"
+US.OH,Ohio,US,‘Ohaio
+US.OK,Oklahoma,US,‘Okalahoma
+US.OR,Oregon,US,Oregón|‘Olekona
+US.PA,Pennsylvania,US,Pensilvania|Penekelewinia
+US.RI,"Rhode Island",US,"Loke ‘Ailana"
+US.SC,"South Carolina",US,"Carolina del Sud|Carolina del Sur|Kalolaina Hema"
+US.SD,"South Dakota",US,"Dakota del Sud|Dakota del Sur|Kakoka Hema"
+US.TN,Tennessee,US,Kenekī
+US.TX,Texas,US,Kekeka
+US.UT,Utah,US,Uka
+US.VA,Virginia,US,Wilikinia
+US.VT,Vermont,US,Welemoneka
+US.WA,Washington,US,Wakinekona
+US.WI,Wisconsin,US,Wikonekina
+US.WV,"West Virginia",US,"Virginia Occidentale|Virginia Occidental|Wilikinia Komohana"
+US.WY,Wyoming,US,Waiomina
+UY.01,Artigas,UY,"dipartimento di Artigas|Departamento de Artigas"
+UY.02,Canelones,UY,"dipartimento di Canelones|Departamento de Canelones"
+UY.03,"Cerro Largo",UY,"dipartimento di Cerro Largo"
+UY.04,Colonia,UY,"dipartimento di Colonia|Departamento de Colonia"
+UY.05,"Durazno Department",UY,"dipartimento di Durazno|Departamento de Durazno"
+UY.06,"Flores Department",UY,"Departamento de Flores"
+UY.07,Florida,UY,"dipartimento di Florida|departamento de Florida"
+UY.08,Lavalleja,UY,"dipartimento di Lavalleja|Departamento de Lavalleja"
+UY.09,Maldonado,UY,"dipartimento di Maldonado|Departamento de Maldonado"
+UY.10,"Montevideo Department",UY,"dipartimento di Montevideo|Departamento de Montevideo"
+UY.11,"Paysandú Department",UY,"dipartimento di Paysandú|Departamento de Paysandú|Paysandu Department"
+UY.12,"Río Negro Department",UY,"dipartimento di Río Negro|Departamento de Río Negro|Rio Negro Department"
+UY.13,"Rivera Department",UY,"dipartimento di Rivera|Departamento de Rivera"
+UY.14,"Rocha Department",UY,"dipartimento di Rocha|Departamento de Rocha"
+UY.15,"Salto Department",UY,"dipartimento di Salto|Departamento de Salto"
+UY.16,"San José Department",UY,"dipartimento di San José|Departamento de San José|San Jose Department"
+UY.17,Soriano,UY,"dipartimento di Soriano|Departamento de Soriano"
+UY.18,"Tacuarembó Department",UY,"dipartimento di Tacuarembó|Departamento de Tacuarembó|Tacuarembo Department"
+UY.19,"Treinta y Tres Department",UY,"dipartimento di Treinta y Tres|Departamento de Treinta y Tres"
+UZ.01,"Andijan Region",UZ,"regione di Andijan|Andijon viloyati|Андижанская область"
+UZ.02,Bukhara,UZ,"regione di Bukhara|Buxoro viloyati|Бухарская область"
+UZ.03,Fergana,UZ,"regione di Fergana|Farg‘ona viloyati|Ферганская область"
+UZ.05,"Xorazm Region",UZ,"regione di Khorezm|Xorazm viloyati|Хорезмская область"
+UZ.06,Namangan,UZ,"regione di Namangan|Namangan viloyati|Наманганская область"
+UZ.07,"Navoiy Region",UZ,"regione di Navoiy|Navoiy viloyati|Навоийская область"
+UZ.08,Qashqadaryo,UZ,"regione di Kashkadarya|Qashqadaryo Viloyati|Кашкадаринская область"
+UZ.09,Karakalpakstan,UZ,Qoraqalpogʻiston|Каракалпакстан
+UZ.10,"Samarqand Region",UZ,"regione di Samarcanda|Samarqand viloyati|Самаркандская область"
+UZ.12,"Surxondaryo Region",UZ,"regione di Surkhandarya|Surxondaryo viloyati|Сурхандарьинская область"
+UZ.13,Tashkent,UZ,"Toshkent Shahri|Ташкент"
+UZ.14,"Tashkent Region",UZ,"regione di Tashkent|Toshkent viloyati|Ташкентская область"
+UZ.15,"Jizzakh Region",UZ,"regione di Jizzax|Jizzax viloyati|Жиззахская область"
+UZ.16,"Sirdaryo Region",UZ,"regione di Sirdarya|Sirdaryo viloyati|Сырдарьинская область"
+VA.00,Vatican,VA,"Città del Vaticano|Status Civitatis Vaticanæ"
+VC.01,"Charlotte Parish",VC,"parrocchia di Charlotte|Charlotte"
+VC.02,"Saint Andrew Parish",VC,"parrocchia di Saint Andrew|Saint-Andrew"
+VC.03,"Saint David Parish",VC,"parrocchia di Saint David|Saint-David"
+VC.04,"Saint George Parish",VC,"parrocchia di Saint George|Saint-George"
+VC.05,"Saint Patrick Parish",VC,"parrocchia di Saint Patrick|Saint-Patrick"
+VC.06,"Grenadines Parish",VC,"parrocchia delle Grenadine|Grenadines"
+VE.01,Amazonas,VE,"Estado Amazonas"
+VE.02,Anzoátegui,VE,Anzoategui
+VE.03,Apure,VE,"Estado Apure"
+VE.04,Aragua,VE,"Estado Aragua"
+VE.05,Barinas,VE,"Estado Barinas"
+VE.06,Bolívar,VE,"Estado Bolívar|Bolivar"
+VE.07,Carabobo,VE,"Estado Carabobo"
+VE.08,Cojedes,VE,"Estado Cojedes"
+VE.09,"Delta Amacuro",VE,"Territorio Delta Amacuro"
+VE.11,Falcón,VE,"Estado Falcón|Falcon"
+VE.12,Guárico,VE,"Estado Guárico|Guarico"
+VE.13,Lara,VE,"Estado Lara"
+VE.14,Mérida,VE,"Estado Mérida|Merida"
+VE.15,Miranda,VE,"Estado Miranda"
+VE.16,Monagas,VE,"Estado Monagas"
+VE.17,"Nueva Esparta",VE,
+VE.18,Portuguesa,VE,"Estado Portuguesa"
+VE.19,Sucre,VE,"Estado Sucre"
+VE.20,Táchira,VE,Tachira
+VE.21,Trujillo,VE,"Estado Trujillo"
+VE.22,Yaracuy,VE,
+VE.23,Zulia,VE,
+VE.24,"Dependencias Federales",VE,
+VE.25,"Distrito Federal",VE,"Distretto Capitale"
+VE.26,Vargas,VE,"Estado La Guaira"
+VG.00,"British Virgin Islands",VG,"Isole Vergini Britanniche"
+VI.010,"Saint Croix Island",VI,
+VI.020,"Saint John Island",VI,
+VI.030,"Saint Thomas Island",VI,
+VN.00,Vietnam,VN,"Việt Nam|Viêt Nam"
+VN.01,Hanoi,VN,Hanoï
+VN.04,"Cao Bằng Province",VN,"provincia di Cao Bang|Cao Bằng|Cao Bang Province"
+VN.08,"Tuyen Quang",VN,
+VN.11,"Điện Biên Province",VN,"Province de Điện Biên|GJien Bien Province"
+VN.12,"Lai Châu Province",VN,"provincia di Lai Chau|Lai Châu|Lai Chau Province"
+VN.14,"Sơn La Province",VN,"provincia di Son La|Sơn La|Son La Province"
+VN.15,"Lao Cai",VN,
+VN.19,"Thai Nguyen",VN,
+VN.20,"Lạng Sơn Province",VN,"provincia di Lang Son|Lạng Sơn|Lang Son Province"
+VN.22,"Quảng Ninh",VN,"provincia di Quang Ninh|Quang Ninh"
+VN.24,"Bac Ninh",VN,
+VN.25,"Phu Tho",VN,
+VN.31,"Hai Phong",VN,
+VN.33,"Hưng Yên Province",VN,"Hung Yen Province"
+VN.37,"Ninh Binh",VN,
+VN.38,"Thanh Hóa Province",VN,"provincia di Thanh Hoa|Thanh Hóa|Thanh Hoa Province"
+VN.40,"Nghệ An Province",VN,"Province de Nghe An|Nghe An Province"
+VN.42,"Hà Tĩnh Province",VN,"provincia di Ha Tinh|Hà Tĩnh|Ha Tinh Province"
+VN.44,"Quang Tri",VN,
+VN.46,"Thừa Thiên Huế Province",VN,"Province de Thua Thien Hue|Thua Thien Hue Province"
+VN.48,"Da Nang City",VN,"Đà Nẵng"
+VN.51,"Quang Ngai",VN,
+VN.52,"Gia Lai",VN,
+VN.56,"Khanh Hoa",VN,
+VN.66,"Dak Lak",VN,
+VN.68,"Lam Dong",VN,
+VN.75,"Dong Nai",VN,
+VN.79,"Ho Chi Minh City (HCMC)",VN,"Thành phố Hồ Chí Minh"
+VN.80,"Tay Ninh",VN,
+VN.82,"Dong Thap",VN,
+VN.86,"Vinh Long",VN,
+VN.91,"An Giang",VN,
+VN.92,"Can Tho City",VN,"Cần Thơ"
+VN.96,"Ca Mau",VN,
+VU.07,Torba,VU,
+VU.13,Sanma,VU,
+VU.15,Tafea,VU,
+VU.16,Malampa,VU,
+VU.17,Penama,VU,Pénama
+VU.18,Shefa,VU,
+WF.98611,Alo,WF,
+WF.98612,Sigave,WF,
+WF.98613,Uvea,WF,
+WS.01,A'ana,WS,
+WS.02,Aiga-i-le-Tai,WS,
+WS.03,Atua,WS,
+WS.04,Fa'asaleleaga,WS,
+WS.05,Gaga'emauga,WS,
+WS.06,Va'a-o-Fonoti,WS,
+WS.07,Gaga'ifomauga,WS,
+WS.08,Palauli,WS,
+WS.09,Satupa'itea,WS,
+WS.10,Tuamasaga,WS,
+WS.11,Vaisigano,WS,
+XK.10096138,Ferizaj,XK,"Урошевачки округ"
+XK.10096859,Gjakova,XK,"Ђаковички округ"
+XK.10097357,Gjilan,XK,"Гњилански округ"
+XK.10097358,Mitrovica,XK,"Косовскомитровачки округ"
+XK.10097359,Pec,XK,"Пећки округ"
+XK.10097360,Pristina,XK,"Приштински округ"
+XK.10097361,Prizren,XK,"Призренски округ"
+YE.01,"Abyan Governorate",YE,"governatorato di Abyan|ابين"
+YE.02,Aden,YE,"محافظة عدن"
+YE.03,"Al Mahrah Governorate",YE,"governatorato di al-Mahra|محافظة المهرة"
+YE.04,"Muhafazat Hadramaout",YE,"governatorato di Hadramawt|محافظة حضرموت"
+YE.05,Shabwah,YE,"governatorato di Shabwa|محافظة شبوة"
+YE.08,"Al Hudaydah",YE,"governatorato di al-Hudayda|محافظة الحديدة"
+YE.10,"Al Mahwit Governorate",YE,"governatorato di al-Mahwit|المحويت"
+YE.11,Dhamār,YE,"governatorato di Dhamar|محافظة ذمار|Dhamar"
+YE.14,Ma’rib,YE,"governatorato di Ma'rib|محافظة مأرب|Ma'rib"
+YE.15,Şa‘dah,YE,"governatorato di Sa'da|محافظة صعدة|Sa'dah"
+YE.16,"Sanaa Governorate",YE,"governatorato di San'a'|محافظة صنعاء"
+YE.18,"Aḑ Ḑāli‘",YE,"governatorato di al-Dali'|محافظة الضالع|Ad Dali'"
+YE.19,Omran,YE,"governatorato di 'Amran|محافظة عمران"
+YE.20,"Al Bayda",YE,"governatorato di al-Bayda'|محافظة البيضاء"
+YE.21,"Al Jawf",YE,"governatorato di al-Jawf|محافظة الجوف"
+YE.22,Ḩajjah,YE,"governatorato di Hajja|محافظة حجة|Hajjah"
+YE.23,"Ibb Governorate",YE,"governatorato di Ibb|محافظة إب"
+YE.24,Laḩij,YE,"governatorato di Lahij|محافظة لحج|Lahij"
+YE.25,Ta‘izz,YE,"governatorato di Ta'izz|محافظة تعز|Ta'izz"
+YE.26,"Amanat Alasimah",YE,"امانه العاصمه"
+YE.27,Raymah,YE,"governatorato di Rayma|ريمه"
+YE.28,Soqatra,YE,"governatorato di Socotra|سقطرى"
+YT.97601,Acoua,YT,
+YT.97602,Bandraboua,YT,
+YT.97603,Bandrele,YT,
+YT.97604,Bouéni,YT,Boueni
+YT.97605,Chiconi,YT,
+YT.97606,Chirongui,YT,
+YT.97607,Dembeni,YT,
+YT.97608,Dzaoudzi,YT,
+YT.97609,Kani-Kéli,YT,Kani-Keli
+YT.97610,Koungou,YT,
+YT.97611,Mamoudzou,YT,
+YT.97612,Mtsamboro,YT,
+YT.97613,M'Tsangamouji,YT,
+YT.97614,Ouangani,YT,
+YT.97615,Pamandzi,YT,
+YT.97616,Sada,YT,
+YT.97617,Tsingoni,YT,
+ZA.02,KwaZulu-Natal,ZA,KwaZulu-Natali|KwaZulu-Natala
+ZA.03,"Free State",ZA,"IFleyistata|IPhondo yaFreyistata"
+ZA.05,"Eastern Cape",ZA,"provincia del Capo Orientale|IMpumalanga Kapa|IPhondo yaMpuma-Koloni"
+ZA.06,Gauteng,ZA,"IGauteng|IPhondo yaRhawuti"
+ZA.07,Mpumalanga,ZA,"IPhondo yaMpumalanga"
+ZA.08,"Northern Cape",ZA,"provincia del Capo Settentrionale|INyakatho Kapa|IPhondo yaseMntla-Koloni"
+ZA.09,Limpopo,ZA,"provincia del Limpopo|ILimpopo|IPhondo yaLimpopo"
+ZA.10,"North West",ZA,"provincia del Nordovest|Nyakatho-Ntshonalanga|IPhondo yaseMntla-Ntshona"
+ZA.11,"Western Cape",ZA,"provincia del Capo Occidentale|INtshonalanga Kapa|Ntshona Koloni"
+ZM.01,"Western Province",ZM,"provincia Occidentale"
+ZM.02,"Central Province",ZM,"provincia Centrale"
+ZM.03,"Eastern Province",ZM,"Provincia orientale"
+ZM.04,"Luapula Province",ZM,"provincia di Luapula"
+ZM.05,"Northern Province",ZM,"provincia Settentrionale"
+ZM.06,North-Western,ZM,
+ZM.07,"Southern Province",ZM,"provincia Meridionale"
+ZM.08,Copperbelt,ZM,"provincia di Copperbelt"
+ZM.09,"Lusaka Province",ZM,"provincia di Lusaka"
+ZM.10,Muchinga,ZM,"Provincia di Muchinga"
+ZW.01,Manicaland,ZW,"provincia del Manicaland"
+ZW.02,"Midlands Province",ZW,"provincia delle Midland"
+ZW.03,"Mashonaland Central",ZW,"provincia del Mashonaland Centrale"
+ZW.04,"Mashonaland East Province",ZW,"provincia del Mashonaland Orientale|Mahusekwa"
+ZW.05,"Mashonaland West",ZW,"provincia del Mashonaland Occidentale"
+ZW.06,"Matabeleland North",ZW,"provincia del Matabeleland Settentrionale|Dunhu reMatabeleland North"
+ZW.07,"Matabeleland South Province",ZW,"provincia del Matabeleland Meridionale|Dunhu reMatabeleland South"
+ZW.08,"Masvingo Province",ZW,"Provincia di Masvingo"
+ZW.09,Bulawayo,ZW,
+ZW.10,Harare,ZW,

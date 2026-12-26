@@ -1,0 +1,11 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.subdivision.grid.main
+spec:
+  object: fedale.subdivision
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns: [name, country, other_names, { field: code, hidden: true }]
+    sort: { name: asc }

@@ -1,0 +1,21 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.city.grid.main
+spec:
+  object: fedale.city
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns:
+      - name
+      - subdivision
+      - country
+      - population
+      - capital
+      - other_names
+      - { field: timezone, hidden: true }
+      - { field: latitude, hidden: true }
+      - { field: longitude, hidden: true }
+      - { field: code, hidden: true }
+    sort: { name: asc }
