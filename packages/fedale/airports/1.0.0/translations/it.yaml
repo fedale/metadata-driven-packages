@@ -1,0 +1,35 @@
+format: metadata-driven/v2
+kind: Translations
+id: fedale.airports_translations.it
+spec:
+  locale: it
+  entries:
+    field.airport.city: 'Città'
+    field.airport.code: 'Codice OurAirports'
+    field.airport.country: 'Paese'
+    field.airport.elevation: 'Altitudine (piedi)'
+    field.airport.iata_code: 'Codice IATA'
+    field.airport.icao_code: 'Codice ICAO'
+    field.airport.latitude: 'Latitudine'
+    field.airport.longitude: 'Longitudine'
+    field.airport.name: 'Nome'
+    field.airport.other_names: 'Altri nomi'
+    field.airport.subdivision: 'Regione o stato'
+    field.airport.title: 'Aeroporto'
+    field.airport.type: 'Tipo'
+    field.airport.website: 'Sito web'
+    inverse.airport.city: 'Aeroporti'
+    inverse.airport.country: 'Aeroporti'
+    inverse.airport.subdivision: 'Aeroporti'
+    message.airport.iata_code: 'Tre lettere maiuscole (es. FCO).'
+    message.airport.icao_code: 'Quattro lettere maiuscole (es. LIRF).'
+    navigation.airports: 'Aeroporti'
+    object.airport.plural: 'Aeroporti'
+    object.airport.singular: 'Aeroporto'
+    option.airport.type.heliport: 'Eliporto'
+    option.airport.type.large_airport: 'Aeroporto grande'
+    option.airport.type.medium_airport: 'Aeroporto medio'
+    option.airport.type.seaplane_base: 'Idroscalo'
+    option.airport.type.small_airport: 'Aeroporto piccolo'
+    text.airport_what: 'Aeroporto'
+    text.airport_where: 'Dove si trova'

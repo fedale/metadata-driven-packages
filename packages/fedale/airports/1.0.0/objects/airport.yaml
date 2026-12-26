@@ -1,0 +1,119 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.airport
+spec:
+  name: airport
+  label: Airport
+  plural: Airports
+  label_field: fedale.airport.title
+  fields:
+    - id: fedale.airport.title
+      name: title
+      type: formula
+      label: Airport
+      settings:
+        expression: 'if(is_empty({iata_code}), {name}, {iata_code} & " · " & {name})'
+        returns: text
+    - id: fedale.airport.iata_code
+      name: iata_code
+      type: text
+      label: IATA code
+      unique: true
+      settings:
+        maxLength: 3
+        pattern: '^[A-Z]{3}$'
+        patternMessage: Three capital letters (e.g. FCO).
+    - id: fedale.airport.icao_code
+      name: icao_code
+      type: text
+      label: ICAO code
+      settings:
+        maxLength: 4
+        pattern: '^[A-Z]{4}$'
+        patternMessage: Four capital letters (e.g. LIRF).
+    - id: fedale.airport.name
+      name: name
+      type: text
+      label: Name
+      required: true
+      settings:
+        maxLength: 150
+    - id: fedale.airport.type
+      name: type
+      type: select
+      label: Type
+      required: true
+      settings:
+        options:
+          - { value: large_airport, label: Large airport }
+          - { value: medium_airport, label: Medium airport }
+          - { value: small_airport, label: Small airport }
+          - { value: heliport, label: Heliport }
+          - { value: seaplane_base, label: Seaplane base }
+    - id: fedale.airport.country
+      name: country
+      type: relation
+      label: Country
+      required: true
+      settings:
+        target: fedale.country
+        onDelete: restrict
+        inverseName: airports
+        inverseLabel: Airports
+    - id: fedale.airport.subdivision
+      name: subdivision
+      type: relation
+      label: Region or state
+      settings:
+        target: fedale.subdivision
+        onDelete: restrict
+        inverseName: airports
+        inverseLabel: Airports
+        dependsOn: fedale.airport.country
+        dependsVia: fedale.subdivision.country
+    - id: fedale.airport.city
+      name: city
+      type: relation
+      label: City
+      settings:
+        target: fedale.city
+        onDelete: restrict
+        inverseName: airports
+        inverseLabel: Airports
+        dependsOn: fedale.airport.subdivision
+        dependsVia: fedale.city.subdivision
+    - id: fedale.airport.latitude
+      name: latitude
+      type: number
+      label: Latitude
+      settings:
+        decimals: 5
+        min: -90
+        max: 90
+    - id: fedale.airport.longitude
+      name: longitude
+      type: number
+      label: Longitude
+      settings:
+        decimals: 5
+        min: -180
+        max: 180
+    - id: fedale.airport.elevation
+      name: elevation
+      type: number
+      label: Elevation (ft)
+    - id: fedale.airport.website
+      name: website
+      type: url
+      label: Website
+    - id: fedale.airport.other_names
+      name: other_names
+      type: tags
+      label: Other names
+    - id: fedale.airport.code
+      name: code
+      type: text
+      label: OurAirports code
+      unique: true
+      settings:
+        maxLength: 20

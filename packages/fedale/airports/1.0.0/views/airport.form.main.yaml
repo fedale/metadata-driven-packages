@@ -1,0 +1,15 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.airport.form.main
+spec:
+  object: fedale.airport
+  kind: form
+  name: main
+  default: true
+  source: |
+    <div class="md-columns">
+      <fieldset><legend>{t:airport_what}</legend>{name} {iata_code} {icao_code} {type} {website}</fieldset>
+      <fieldset><legend>{t:airport_where}</legend>{country} {subdivision} {city} {latitude} {longitude} {elevation}</fieldset>
+    </div>
+    {other_names}
+    {code}

@@ -1,0 +1,10 @@
+format: metadata-driven/v2
+kind: Navigation
+id: fedale.airports_navigation
+spec:
+  sections:
+    - id: fedale.airports_navigation.airports
+      name: airports
+      label: Airports
+      items:
+        - { object: fedale.airport }

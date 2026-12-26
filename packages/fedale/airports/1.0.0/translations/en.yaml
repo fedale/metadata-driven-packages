@@ -1,0 +1,8 @@
+format: metadata-driven/v2
+kind: Translations
+id: fedale.airports_translations.en
+spec:
+  locale: en
+  entries:
+    text.airport_what: 'Airport'
+    text.airport_where: 'Where it is'

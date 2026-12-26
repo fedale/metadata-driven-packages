@@ -1,0 +1,24 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.airport.grid.main
+spec:
+  object: fedale.airport
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns:
+      - iata_code
+      - name
+      - city
+      - country
+      - type
+      - icao_code
+      - { field: subdivision, hidden: true }
+      - { field: other_names, hidden: true }
+      - { field: elevation, hidden: true }
+      - { field: latitude, hidden: true }
+      - { field: longitude, hidden: true }
+      - { field: website, hidden: true }
+      - { field: code, hidden: true }
+    sort: { iata_code: asc }
