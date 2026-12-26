@@ -1,0 +1,22 @@
+format: metadata-driven/v2
+kind: Package
+id: fedale/airports
+spec:
+  version: 1.0.0
+  label: Airports
+  description: >-
+    The 4,134 airports of the world with scheduled flights and an IATA code, in 234 countries and
+    territories, each with its IATA and ICAO codes, its position, and the country, region and city it
+    serves, records of fedale/geo-world. The records are managed: new versions of the package follow
+    OurAirports. Data: OurAirports (https://ourairports.com), public domain, as downloaded on
+    2026-12-26.
+  license: CC0-1.0
+  requires:
+    format: metadata-driven/v2
+    fedale/geo-world: ^1.0
+  resources:
+    - 'objects/*.yaml'
+    - 'views/*.yaml'
+    - 'navigation/*.yaml'
+    - 'translations/*.yaml'
+    - 'seeds/*.yaml'

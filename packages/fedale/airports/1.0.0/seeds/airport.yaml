@@ -1,0 +1,8 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.airport
+spec:
+  object: fedale.airport
+  key: code
+  mode: managed
+  source: seeds/airport.csv
