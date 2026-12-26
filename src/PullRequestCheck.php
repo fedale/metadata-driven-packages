@@ -36,6 +36,10 @@ use Fedale\PackageFormat\Versions\VersionCheck;
  * verifying it. Anything else about it, and catalog.pub or the tools, is left to the
  * maintainers' review.
  *
+ * categories.yaml must stay valid and classify published packages, or those the pull request
+ * publishes, of a vendor the author owns; only a maintainer changes the list of categories, and
+ * may classify any package.
+ *
  * The author owns a vendor when listed among its owners, or when a public member of an
  * organization listed there.
  */
@@ -44,6 +48,7 @@ final readonly class PullRequestCheck
     public const string PACKAGES = 'packages';
     public const string YANKED = 'yanked.yaml';
     public const string VENDORS = 'vendors.yaml';
+    public const string CATEGORIES = 'categories.yaml';
 
     /**
      * 20 MB per version, files of the seeds included: well below GitHub's 50 MB warning per file
@@ -73,6 +78,7 @@ final readonly class PullRequestCheck
     {
         $problems = [];
         $versions = [];
+        $classifies = false;
         foreach ($changes as $change) {
             $parts = explode('/', $change->path);
             if (self::YANKED === $change->path) {
@@ -81,6 +87,10 @@ final readonly class PullRequestCheck
             }
             if (self::VENDORS === $change->path) {
                 $problems = [...$problems, ...self::checkVendors($root, $base, $author)];
+                continue;
+            }
+            if (self::CATEGORIES === $change->path) {
+                $classifies = true;
                 continue;
             }
             if (self::PACKAGES !== $parts[0]) {
@@ -95,6 +105,11 @@ final readonly class PullRequestCheck
                 continue;
             }
             $versions[implode('/', \array_slice($parts, 0, 4))] = [$parts[1], $parts[2], $parts[3]];
+        }
+
+        if ($classifies) {
+            // Once the versions added are known: a package is classified with its first one.
+            $problems = [...$problems, ...$this->checkCategories($root, $base, array_keys($versions), $author)];
         }
 
         ksort($versions);
@@ -260,6 +275,43 @@ final readonly class PullRequestCheck
         }
 
         return false;
+    }
+
+    /**
+     * A change of categories.yaml: valid, its list of categories changed by a maintainer only, each
+     * package classified published and classified by an owner of its vendor, or a maintainer.
+     *
+     * @param list<string> $added the version directories the pull request adds
+     *
+     * @return list<string>
+     */
+    private function checkCategories(string $root, BaseBranch $base, array $added, ?string $author): array
+    {
+        $file = $root.'/'.self::CATEGORIES;
+        $content = is_file($file) && !is_link($file) ? file_get_contents($file) : '';
+        try {
+            $categories = Categories::fromYaml(false === $content ? '' : $content);
+        } catch (\InvalidArgumentException $e) {
+            return [$e->getMessage()];
+        }
+
+        $before = $base->categories ?? Categories::fromYaml('');
+        $maintainer = null === $author || ($base->maintainers?->has($author) ?? false);
+        $problems = [];
+        if (!$maintainer && $categories->hasOtherCategoriesThan($before)) {
+            $problems[] = \sprintf('%s: only the maintainers (%s) change the list of categories.', self::CATEGORIES, Maintainers::CODEOWNERS);
+        }
+        $classified = $categories->packages();
+        foreach ($categories->differences($before) as $name) {
+            $vendor = explode('/', $name)[0];
+            if (\in_array($name, $classified, true) && [] === array_filter([...$base->published, ...$added], static fn (string $directory): bool => str_starts_with($directory, self::PACKAGES.'/'.$name.'/'))) {
+                $problems[] = \sprintf('%s: %s is not published.', self::CATEGORIES, $name);
+            } elseif (!$maintainer && true !== ($owns = $this->owns($base->vendors, $vendor, $author))) {
+                $problems[] = \is_string($owns) ? \sprintf('%s: %s', self::CATEGORIES, $owns) : \sprintf('%s: %s is not an owner of the vendor "%s": only its owners classify its packages.', self::CATEGORIES, $author, $vendor);
+            }
+        }
+
+        return $problems;
     }
 
     /**

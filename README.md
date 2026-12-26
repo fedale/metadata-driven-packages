@@ -74,7 +74,8 @@ A `README.md` at the root of the version is optional: the package's page shows i
 GitHub-flavored Markdown (raw HTML is shown as text, `javascript:`, `vbscript:`, `file:` and
 non-image `data:` links are dropped, 100 kB at most). It travels in the archive too.
 
-The pull request must come from an owner of the vendor, and may only add version directories:
+The pull request must come from an owner of the vendor, and may only add version directories (and
+classify its packages, below):
 
 - **Published versions never change.** Installations compare against them when they upgrade:
   to fix something, publish a new version.
@@ -97,16 +98,33 @@ The pull request must come from an owner of the vendor, and may only add version
   packages would require each other: …`).
 - **20 MB at most** per version, files of the seeds included. No symbolic links.
 
-### 3. Review
+### 3. Classify it
+
+[`categories.yaml`](categories.yaml) says what each package is about: one category and up to 10
+tags, which the catalog's home page filters on.
+
+```yaml
+packages:
+  acme/shop: { category: commerce, tags: [products, orders] }
+```
+
+Add your package's line in the pull request that publishes its first version, or change it later:
+it is not part of the package, so it takes no new version. A tag is lowercase letters, digits and
+hyphens; look at those in use before making a new one. Only an owner of the vendor, or a
+maintainer, classifies its packages; a package left out is listed without a category.
+
+The categories are a short list the maintainers decide: open an issue when none fits.
+
+### 4. Review
 
 The **Check** action runs on every pull request and lists each problem with the file it is in.
 When it passes, a maintainer reviews the package and merges it.
 
-### 4. Publication
+### 5. Publication
 
 Once merged, the **Publish** action packs every version, lists it in the signed index and
 deploys them on GitHub Pages with the catalog's pages, within a few minutes: the home page
-(every package, searchable), a page per package at `packages/<vendor>/<name>/` (its README,
+(every package, searchable, by category and tag), a page per package at `packages/<vendor>/<name>/` (its README,
 objects and fields, forms, dashboards, navigation, workflows, roles, data, versions) and `search.json`, the same list for tools. Your
 version is then installable:
 

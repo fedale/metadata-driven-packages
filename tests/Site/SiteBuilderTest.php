@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Fedale\PackageCatalog\Tests\Site;
 
+use Fedale\PackageCatalog\BuildFailed;
 use Fedale\PackageCatalog\CatalogBuilder;
 use Fedale\PackageCatalog\Site\SiteBuilder;
 use Fedale\PackageCatalog\Tests\Support\TemporaryCatalog;
@@ -116,13 +117,15 @@ final class SiteBuilderTest extends TestCase
         self::assertStringContainsString('PACKAGE_CATALOG_URL=https://fedale.github.io/metadata-driven-packages/index.json', $site['index.html']);
         self::assertStringContainsString('PACKAGE_CATALOG_KEY='.$this->keys['public'], $site['index.html']);
 
-        self::assertSame(['packages' => [[
+        self::assertSame(['categories' => [], 'packages' => [[
             'name' => 'acme/shop',
             'label' => 'Shop',
             'description' => 'Products, their categories and their tags.',
             'version' => '1.1.0',
             'license' => 'MIT',
             'verified' => false,
+            'category' => null,
+            'tags' => [],
             'objects' => ['category', 'product', 'tag'],
             'url' => 'packages/acme/shop/',
         ]]], json_decode($site['search.json'], true));
@@ -134,10 +137,41 @@ final class SiteBuilderTest extends TestCase
         $site = $this->build();
 
         self::assertStringNotContainsString('packages/acme/shop/', $site['index.html']);
-        self::assertSame(['packages' => []], json_decode($site['search.json'], true));
+        self::assertSame(['categories' => [], 'packages' => []], json_decode($site['search.json'], true));
         self::assertStringContainsString('removed from the catalog', $site['packages/acme/shop/index.html']);
         // Installable by its exact version only: the command names one.
         self::assertStringContainsString('metadata:package:install acme/shop@1.1.0', $site['packages/acme/shop/index.html']);
+    }
+
+    public function testThePackagesAreFilteredByCategoryAndTag(): void
+    {
+        file_put_contents($this->root.'/categories.yaml', "categories: { commerce: Buying & selling, people: People }\npackages:\n  acme/shop: { category: commerce, tags: [orders, stock] }\n");
+        $site = $this->build();
+
+        self::assertStringContainsString('<button type="button" data-category="commerce" aria-pressed="false">Buying &amp; selling (1)</button>', $site['index.html']);
+        // A category without packages is not offered.
+        self::assertStringNotContainsString('data-category="people"', $site['index.html']);
+        self::assertStringContainsString('data-category="commerce" data-tags="orders stock"', $site['index.html']);
+        self::assertStringContainsString('Buying &amp; selling · #orders · #stock', $site['index.html']);
+        self::assertStringContainsString('<a class="badge" href="../../../?category=commerce">Buying &amp; selling</a>', $site['packages/acme/shop/index.html']);
+        self::assertStringContainsString('<a class="badge" href="../../../?tag=stock">#stock</a>', $site['packages/acme/shop/index.html']);
+
+        $search = json_decode($site['search.json'], true);
+        self::assertIsArray($search);
+        self::assertSame(['commerce' => 'Buying & selling', 'people' => 'People'], $search['categories']);
+        self::assertStringContainsString('"category": "commerce"', $site['search.json']);
+    }
+
+    public function testACategoryOfAPackageNotPublishedStopsTheBuild(): void
+    {
+        file_put_contents($this->root.'/categories.yaml', "categories: { commerce: Commerce }\npackages:\n  acme/other: { category: commerce }\n");
+
+        try {
+            $this->build();
+            self::fail('Built.');
+        } catch (BuildFailed $e) {
+            self::assertSame(['categories.yaml: acme/other is not published.'], $e->problems);
+        }
     }
 
     public function testAVerifiedVendorIsShown(): void

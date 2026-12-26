@@ -1,0 +1,20 @@
+# What each package is about: one category, among those listed here, and any number of tags. The
+# catalog's home page filters on them.
+#
+# It is kept out of the packages: a published version never changes, and a package can be put
+# elsewhere without a new one. The owners of a vendor classify its packages, in the pull request
+# that publishes the first version or later; the maintainers decide the list of categories.
+#
+# packages:
+#   acme/shop: { category: commerce, tags: [products, orders] }
+
+# The categories, by the name packages use, in the order the home page shows them.
+categories:
+  geography: Geography
+  people: People
+  transport: Transport
+
+packages:
+  fedale/geo-italy: { category: geography, tags: [italy, regions, municipalities, istat] }
+  fedale/registration: { category: people, tags: [accounts, profiles, sign-up] }
+  fedale/vehicles: { category: transport, tags: [cars, motorcycles, plates, makes] }

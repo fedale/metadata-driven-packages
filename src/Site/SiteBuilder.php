@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Fedale\PackageCatalog\Site;
 
 use Fedale\PackageCatalog\BuildFailed;
+use Fedale\PackageCatalog\Categories;
 use Fedale\PackageCatalog\Vendors;
 use Fedale\PackageFormat\IndexEntry;
 use Fedale\PackageFormat\Package;
@@ -37,17 +38,18 @@ final readonly class SiteBuilder
     }
 
     /**
-     * @param array<string, Package> $packages  every version, by directory
-     * @param list<IndexEntry>       $entries   their entries in the index, in the same order
-     * @param string                 $siteUrl   where the site is served, ending with "/"
-     * @param string|null            $publicKey the catalog's public key; null for an unsigned build
-     * @param list<string>           $removed   the packages removed from the catalog (yanked.yaml:
-     *                                          all): their pages stay, the lists leave them out
-     * @param Vendors|null           $vendors   which vendors the maintainers verified
+     * @param array<string, Package> $packages   every version, by directory
+     * @param list<IndexEntry>       $entries    their entries in the index, in the same order
+     * @param string                 $siteUrl    where the site is served, ending with "/"
+     * @param string|null            $publicKey  the catalog's public key; null for an unsigned build
+     * @param list<string>           $removed    the packages removed from the catalog (yanked.yaml:
+     *                                           all): their pages stay, the lists leave them out
+     * @param Vendors|null           $vendors    which vendors the maintainers verified
+     * @param Categories|null        $categories what each package is about
      *
      * @throws BuildFailed
      */
-    public function build(array $packages, array $entries, string $output, string $siteUrl, ?string $publicKey, array $removed = [], ?Vendors $vendors = null): void
+    public function build(array $packages, array $entries, string $output, string $siteUrl, ?string $publicKey, array $removed = [], ?Vendors $vendors = null, ?Categories $categories = null): void
     {
         $byName = [];
         foreach (array_values($packages) as $i => $package) {
@@ -70,8 +72,12 @@ final readonly class SiteBuilder
             \in_array($versions[0][0]->name(), $removed, true),
             $vendors?->isVerified(explode('/', $versions[0][0]->name())[0]) ?? false,
             $requiredBy[$versions[0][0]->name()] ?? [],
+            $categories?->categoryOf($versions[0][0]->name()),
+            $categories?->tagsOf($versions[0][0]->name()) ?? [],
         ), array_values($byName));
         $listed = array_values(array_filter($pages, static fn (PackagePage $page): bool => !$page->removed));
+        $labels = $categories?->labels() ?? [];
+        $used = array_count_values(array_filter(array_map(static fn (PackagePage $page): ?string => $page->category, $listed), is_string(...)));
 
         foreach ($pages as $page) {
             $this->write($output.'/'.$page->path().'index.html', $this->render('package.html.twig', [
@@ -80,16 +86,22 @@ final readonly class SiteBuilder
                 'title' => $page->label,
                 // The packages with a page: a requirement links to its own.
                 'names' => array_keys($byName),
+                'categories' => $labels,
             ]));
         }
         $this->write($output.'/index.html', $this->render('home.html.twig', [
             'root' => '',
             'pages' => $listed,
+            'categories' => $labels,
+            // How many packages each category lists: an empty one is not offered.
+            'used' => $used,
             'title' => null,
             'index_url' => $siteUrl.'index.json',
             'public_key' => $publicKey,
         ]));
         $this->write($output.'/'.self::SEARCH, json_encode([
+            // An object even when empty, not a list.
+            'categories' => (object) $labels,
             'packages' => array_map(static fn (PackagePage $page): array => [
                 'name' => $page->name,
                 'label' => $page->label,
@@ -97,6 +109,8 @@ final readonly class SiteBuilder
                 'version' => $page->version,
                 'license' => $page->license,
                 'verified' => $page->verified,
+                'category' => $page->category,
+                'tags' => $page->tags,
                 'objects' => array_map(static fn (array $object): string => $object['name'], $page->objects),
                 'url' => $page->path(),
             ], $listed),

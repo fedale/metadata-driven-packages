@@ -55,6 +55,12 @@
         .card .name { color: var(--muted); font-size: 14px; margin-left: 6px; }
         .card p { margin: 6px 0 0; color: var(--muted); }
         input[type=search] { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--text); margin: 0 0 16px; }
+        .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+        .filters button { font: inherit; font-size: 14px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); cursor: pointer; }
+        .filters button:hover { border-color: var(--accent); }
+        .filters button[aria-pressed=true] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+        .tags { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
+        a.badge { text-decoration: none; }
         .readme { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 4px 20px; }
         .readme img { max-width: 100%; }
         [hidden] { display: none !important; }

@@ -131,6 +131,17 @@ templates** (metadata-driven's phase 8, step 6) on branch `feature/requires-chec
    `acme/places` and `acme/people` (copied from metadata-driven), `TemporaryCatalog::
    addFixture()`.
 
+6. **Categories and tags** (2026-12-26, branch `package_categories`). As built: `categories.yaml`
+   (`Categories`) lists the categories (name => label, in the order shown) and gives each package
+   one of them and tags. Kept out of the manifest on purpose: published versions never change, so
+   the packages already listed could not have been classified without a new version each. The
+   check (`PullRequestCheck::checkCategories()`): valid; packages published, or published by the
+   same pull request, classified by an owner of the vendor or a maintainer; the list of categories
+   changed by a maintainer only. The build refuses a package it does not have. The home page
+   filters by category and tag (`?category=`, `?tag=`), a package's page links there;
+   `search.json` has `categories`, and `category` and `tags` for each package. index.json is
+   unchanged. Next: metadata-driven's admin, whose available packages read index.json only.
+
 ## Not in scope
 
 Paid or private templates (a private index covers them), comments and ratings, download counts
