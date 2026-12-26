@@ -1,0 +1,16 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.city.form.main
+spec:
+  object: fedale.city
+  kind: form
+  name: main
+  default: true
+  source: |
+    <div class="md-columns">
+      <fieldset><legend>{t:geo_city}</legend>{name} {country} {subdivision} {capital} {population}</fieldset>
+      <fieldset><legend>{t:geo_position}</legend>{latitude} {longitude} {timezone}</fieldset>
+    </div>
+    {other_names}
+    {code}
+    <p><small><a href="https://www.geonames.org">{t:geo_data_credit}</a></small></p>

@@ -1,0 +1,8 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.country
+spec:
+  object: fedale.country
+  key: code
+  mode: managed
+  source: seeds/country.csv

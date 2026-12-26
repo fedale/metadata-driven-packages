@@ -1,0 +1,58 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.country
+spec:
+  name: country
+  label: Country
+  plural: Countries
+  label_field: fedale.country.name
+  fields:
+    - id: fedale.country.code
+      name: code
+      type: text
+      label: ISO code
+      required: true
+      unique: true
+      settings:
+        maxLength: 2
+        pattern: '^[A-Z]{2}$'
+        patternMessage: Two capital letters, as ISO 3166 writes them (e.g. IT).
+    - id: fedale.country.name
+      name: name
+      type: text
+      label: Name
+      required: true
+      unique: true
+      settings:
+        maxLength: 100
+    - id: fedale.country.iso3
+      name: iso3
+      type: text
+      label: Three-letter ISO code
+      unique: true
+      settings:
+        maxLength: 3
+        pattern: '^[A-Z]{3}$'
+        patternMessage: Three capital letters (e.g. ITA).
+    - id: fedale.country.continent
+      name: continent
+      type: select
+      label: Continent
+      required: true
+      settings:
+        options:
+          - { value: africa, label: Africa }
+          - { value: antarctica, label: Antarctica }
+          - { value: asia, label: Asia }
+          - { value: europe, label: Europe }
+          - { value: north_america, label: North America }
+          - { value: oceania, label: Oceania }
+          - { value: south_america, label: South America }
+    - id: fedale.country.currency
+      name: currency
+      type: currency
+      label: Currency
+    - id: fedale.country.other_names
+      name: other_names
+      type: tags
+      label: Other names

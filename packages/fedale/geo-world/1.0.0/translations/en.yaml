@@ -1,0 +1,9 @@
+format: metadata-driven/v2
+kind: Translations
+id: fedale.geo_world_translations.en
+spec:
+  locale: en
+  entries:
+    text.geo_city: 'City'
+    text.geo_data_credit: 'Data: GeoNames, CC BY 4.0'
+    text.geo_position: 'Position'

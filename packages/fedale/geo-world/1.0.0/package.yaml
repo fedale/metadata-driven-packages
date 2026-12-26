@@ -1,0 +1,21 @@
+format: metadata-driven/v2
+kind: Package
+id: fedale/geo-world
+spec:
+  version: 1.0.0
+  label: World, countries to cities
+  description: >-
+    The 250 countries and territories of the world, their 3,831 regions, states and provinces (the first
+    level each country is divided into) and 33,749 cities: those of 15,000 inhabitants or more, the
+    capitals, and the smaller places with an airport. Found by their English, Italian and local
+    names. The records are managed: new versions of the package follow GeoNames. Data: GeoNames
+    (https://www.geonames.org), CC BY 4.0, as downloaded on 2026-12-26.
+  license: CC-BY-4.0
+  requires:
+    format: metadata-driven/v2
+  resources:
+    - 'objects/*.yaml'
+    - 'views/*.yaml'
+    - 'navigation/*.yaml'
+    - 'translations/*.yaml'
+    - 'seeds/*.yaml'

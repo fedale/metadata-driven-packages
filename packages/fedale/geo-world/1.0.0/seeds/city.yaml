@@ -1,0 +1,8 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.city
+spec:
+  object: fedale.city
+  key: code
+  mode: managed
+  source: seeds/city.csv

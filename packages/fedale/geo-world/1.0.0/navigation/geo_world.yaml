@@ -1,0 +1,12 @@
+format: metadata-driven/v2
+kind: Navigation
+id: fedale.geo_world_navigation
+spec:
+  sections:
+    - id: fedale.geo_world_navigation.world
+      name: world
+      label: World
+      items:
+        - { object: fedale.city }
+        - { object: fedale.subdivision }
+        - { object: fedale.country }

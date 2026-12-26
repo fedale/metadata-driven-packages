@@ -1,0 +1,37 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.subdivision
+spec:
+  name: subdivision
+  label: Region or state
+  plural: Regions and states
+  label_field: fedale.subdivision.name
+  fields:
+    - id: fedale.subdivision.name
+      name: name
+      type: text
+      label: Name
+      required: true
+      settings:
+        maxLength: 100
+    - id: fedale.subdivision.country
+      name: country
+      type: relation
+      label: Country
+      required: true
+      settings:
+        target: fedale.country
+        onDelete: restrict
+        inverseName: subdivisions
+        inverseLabel: Regions and states
+    - id: fedale.subdivision.other_names
+      name: other_names
+      type: tags
+      label: Other names
+    - id: fedale.subdivision.code
+      name: code
+      type: text
+      label: GeoNames code
+      unique: true
+      settings:
+        maxLength: 20

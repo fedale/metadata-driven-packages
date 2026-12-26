@@ -1,0 +1,251 @@
+code,name,iso3,continent,currency,other_names
+AD,Andorra,AND,europe,EUR,"Principat d’Andorra"
+AE,"United Arab Emirates",ARE,asia,AED,"Emirati Arabi Uniti|الإمارات العربية المتحدة|امارات متحدهٔ عربی"
+AF,Afghanistan,AFG,asia,AFN,افغانستان
+AG,"Antigua and Barbuda",ATG,north_america,XCD,"Antigua e Barbuda"
+AI,Anguilla,AIA,north_america,XCD,
+AL,Albania,ALB,europe,ALL,Shqipëri|Αλβανία
+AM,Armenia,ARM,asia,AMD,Հայաստան
+AO,Angola,AGO,africa,AOA,
+AQ,Antarctica,ATA,antarctica,,Antartide
+AR,Argentina,ARG,south_america,ARS,Argentinien
+AS,"American Samoa",ASM,oceania,USD,"Samoa Americane|Haʻamoa ʻAmelika"
+AT,Austria,AUT,europe,EUR,Österreich|Austrija
+AU,Australia,AUS,oceania,AUD,
+AW,Aruba,ABW,north_america,AWG,
+AX,"Aland Islands",ALA,europe,EUR,"Isole Åland|Ålands län"
+AZ,Azerbaijan,AZE,asia,AZN,Azerbaigian|Azərbaycan|Азербайджан
+BA,"Bosnia and Herzegovina",BIH,europe,BAM,"Bosnia ed Erzegovina|Bosna i Hercegovina"
+BB,Barbados,BRB,north_america,BBD,
+BD,Bangladesh,BGD,asia,BDT,বাংলাদেশ
+BE,Belgium,BEL,europe,EUR,Belgio|België|Belgique
+BF,"Burkina Faso",BFA,africa,XOF,
+BG,Bulgaria,BGR,europe,BGN,България|Bulgaristan
+BH,Bahrain,BHR,asia,BHD,Bahrein|البحرين|بحرین
+BI,Burundi,BDI,africa,BIF,Uburundi
+BJ,Benin,BEN,africa,XOF,Bénin
+BL,"Saint Barthelemy",BLM,north_america,EUR,Saint-Barthélemy
+BM,Bermuda,BMU,north_america,BMD,Bermudas
+BN,Brunei,BRN,asia,BND,
+BO,Bolivia,BOL,south_america,BOB,
+BQ,"Bonaire, Saint Eustatius and Saba ",BES,north_america,USD,"Caraibi olandesi"
+BR,Brazil,BRA,south_america,BRL,Brasile|Brasil
+BS,Bahamas,BHS,north_america,BSD,
+BT,Bhutan,BTN,asia,BTN,འབྲུག
+BV,"Bouvet Island",BVT,antarctica,NOK,"Isola Bouvet"
+BW,Botswana,BWA,africa,BWP,
+BY,Belarus,BLR,europe,BYN,Bielorussia|Беларусь
+BZ,Belize,BLZ,north_america,BZD,Belice
+CA,Canada,CAN,north_america,CAD,
+CC,"Cocos Islands",CCK,asia,AUD,"Isole Cocos (Keeling)|Kepulauan Cocos (Keeling)"
+CD,"Democratic Republic of the Congo",COD,africa,CDF,"Repubblica Democratica del Congo|République Démocratique du Congo|Kongó-Kinsásá"
+CF,"Central African Republic",CAF,africa,XAF,"Repubblica Centrafricana|République Centrafricaine|Ködörösêse tî Bêafrîka"
+CG,"Republic of the Congo",COG,africa,XAF,"Repubblica del Congo|République du Congo|Repubilika ya Kongo"
+CH,Switzerland,CHE,europe,CHF,Svizzera|Schweiz|Suisse
+CI,"Ivory Coast",CIV,africa,XOF,"Costa d'Avorio|Côte d’Ivoire"
+CK,"Cook Islands",COK,oceania,NZD,"Isole Cook|Kuki Airani"
+CL,Chile,CHL,south_america,CLP,Cile
+CM,Cameroon,CMR,africa,XAF,Camerun|Cameroun
+CN,China,CHN,asia,CNY,Cina|中国
+CO,Colombia,COL,south_america,COP,
+CR,"Costa Rica",CRI,north_america,CRC,
+CU,Cuba,CUB,north_america,CUP,"República de Cuba"
+CV,"Cabo Verde",CPV,africa,CVE,"Capo Verde"
+CW,Curacao,CUW,north_america,XCG,Curaçao|Kòrsou
+CX,"Christmas Island",CXR,oceania,AUD,"Isola Christmas|圣诞岛|Pulau Krismas"
+CY,Cyprus,CYP,europe,EUR,Cipro|Κύπρος|Kıbrıs
+CZ,Czechia,CZE,europe,CZK,Cechia|Česko
+DE,Germany,DEU,europe,EUR,"Germania|Bundesrepublik Deutschland"
+DJ,Djibouti,DJI,africa,DJF,Gibuti|جيبوتي
+DK,Denmark,DNK,europe,DKK,Danimarca|Danmark
+DM,Dominica,DMA,north_america,XCD,
+DO,"Dominican Republic",DOM,north_america,DOP,"Repubblica Dominicana|República Dominicana"
+DZ,Algeria,DZA,africa,DZD,الجزائر
+EC,Ecuador,ECU,south_america,USD,
+EE,Estonia,EST,europe,EUR,"Eesti Vabariik|Эстония"
+EG,Egypt,EGY,africa,EGP,Egitto|مصر|Égypte
+EH,"Western Sahara",ESH,africa,MAD,"Sahara Occidentale|الصحراء الغربية"
+ER,Eritrea,ERI,africa,ERN,Eretria|إريتريا
+ES,Spain,ESP,europe,EUR,Spagna|España|Espanya
+ET,Ethiopia,ETH,africa,ETB,Etiopia|ኢትዮጵያ|Itoophiyaa
+FI,Finland,FIN,europe,EUR,Finlandia|Suomi
+FJ,Fiji,FJI,oceania,FJD,Figi|Viti
+FK,"Falkland Islands",FLK,south_america,FKP,"Isole Falkland"
+FM,Micronesia,FSM,oceania,USD,
+FO,"Faroe Islands",FRO,europe,DKK,"Isole Faroe|Føroyar|Færøerne"
+FR,France,FRA,europe,EUR,Francia
+GA,Gabon,GAB,africa,XAF,
+GB,"United Kingdom",GBR,europe,GBP,"Regno Unito|Y Deyrnas Unedig|RA"
+GD,Grenada,GRD,north_america,XCD,
+GE,Georgia,GEO,asia,GEL,საქართველო|Грузия
+GF,"French Guiana",GUF,south_america,EUR,"Guyana francese|Guyane Française"
+GG,Guernsey,GGY,europe,GBP,
+GH,Ghana,GHA,africa,GHS,"Gaana|Ghana nutome"
+GI,Gibraltar,GIB,europe,GIP,Gibilterra
+GL,Greenland,GRL,north_america,DKK,"Groenlandia|Kalaallit Nunaat|Grønland"
+GM,Gambia,GMB,africa,GMD,
+GN,Guinea,GIN,africa,GNF,Guinée
+GP,Guadeloupe,GLP,north_america,EUR,Guadalupa
+GQ,"Equatorial Guinea",GNQ,africa,XAF,"Guinea Equatoriale|República de Guinea Ecuatorial|Guinée équatoriale"
+GR,Greece,GRC,europe,EUR,Grecia|Ελλάδα|Grèce
+GS,"South Georgia and the South Sandwich Islands",SGS,antarctica,GBP,"Georgia del Sud e Sandwich australi"
+GT,Guatemala,GTM,north_america,GTQ,
+GU,Guam,GUM,oceania,USD,"Islan Guåhan"
+GW,Guinea-Bissau,GNB,africa,XOF,Guiné-Bissau
+GY,Guyana,GUY,south_america,GYD,
+HK,"Hong Kong",HKG,asia,HKD,香港
+HM,"Heard Island and McDonald Islands",HMD,antarctica,AUD,"Isole Heard e McDonald"
+HN,Honduras,HND,north_america,HNL,
+HR,Croatia,HRV,europe,EUR,"Croazia|Republika Hrvatska|Хрватска"
+HT,Haiti,HTI,north_america,HTG,Ayiti|Haïti
+HU,Hungary,HUN,europe,HUF,Ungheria|Magyarország
+ID,Indonesia,IDN,asia,IDR,Indonesië
+IE,Ireland,IRL,europe,EUR,Irlanda|Éire
+IL,Israel,ISR,asia,ILS,Israele|ישראל|إسرائيل
+IM,"Isle of Man",IMN,europe,GBP,"Isola di Man|Ellan Vannin"
+IN,India,IND,asia,INR,भारत|ভারত
+IO,"British Indian Ocean Territory",IOT,asia,USD,"Territorio Britannico dell’Oceano Indiano"
+IQ,Iraq,IRQ,asia,IQD,العراق
+IR,Iran,IRN,asia,IRR,"Iran (Repubblica Islamica)|جمهوری اسلامی ايران|Îran"
+IS,Iceland,ISL,europe,ISK,Islanda|Ísland|Island
+IT,Italy,ITA,europe,EUR,Italia|Italien|Italie
+JE,Jersey,JEY,europe,GBP,
+JM,Jamaica,JAM,north_america,JMD,Giamaica
+JO,Jordan,JOR,asia,JOD,Giordania|الأردن
+JP,Japan,JPN,asia,JPY,Giappone|日本
+KE,Kenya,KEN,africa,KES,
+KG,Kyrgyzstan,KGZ,asia,KGS,Kirghizistan|Кыргызстан|Qirgʻiziston
+KH,Cambodia,KHM,asia,KHR,Cambogia|កម្ពុជា|Cambodge
+KI,Kiribati,KIR,oceania,AUD,
+KM,Comoros,COM,africa,KMF,"Comore|جزر القمر|Comores"
+KN,"Saint Kitts and Nevis",KNA,north_america,XCD,"Saint Kitts e Nevis"
+KP,"North Korea",PRK,asia,KPW,"Corea del Nord|조선민주주의인민공화국"
+KR,"South Korea",KOR,asia,KRW,"Corea del Sud|대한민국"
+KW,Kuwait,KWT,asia,KWD,الكويت
+KY,"Cayman Islands",CYM,north_america,KYD,"Isole Cayman"
+KZ,Kazakhstan,KAZ,asia,KZT,Kazakistan|Қазақстан|Казахстан
+LA,Laos,LAO,asia,LAK,ລາວ
+LB,Lebanon,LBN,asia,LBP,Libano|لبنان|Liban
+LC,"Saint Lucia",LCA,north_america,XCD,"Santa Lucia"
+LI,Liechtenstein,LIE,europe,CHF,
+LK,"Sri Lanka",LKA,asia,LKR,"ශ්‍රී ලංකාව|இலங்கை"
+LR,Liberia,LBR,africa,LRD,
+LS,Lesotho,LSO,africa,LSL,iLesotho
+LT,Lithuania,LTU,europe,EUR,Lituania|Lietuva|Литва
+LU,Luxembourg,LUX,europe,EUR,Lussemburgo|Lëtzebuerg|Luxemburg
+LV,Latvia,LVA,europe,EUR,Lettonia|Latvija|Латвия
+LY,Libya,LBY,africa,LYD,Libia|ليبيا
+MA,Morocco,MAR,africa,MAD,Marocco|المغرب
+MC,Monaco,MCO,europe,EUR,
+MD,Moldova,MDA,europe,MDL,"Moldavia|Republica Moldova|Молдова"
+ME,Montenegro,MNE,europe,EUR,"Црна Гора|Montenegró"
+MF,"Saint Martin",MAF,north_america,EUR,"Saint-Martin (Antilles françaises)"
+MG,Madagascar,MDG,africa,MGA,Madagasikara
+MH,"Marshall Islands",MHL,oceania,USD,"Isole Marshall|Aolepān Aorōkin M̧ajeļ"
+MK,"North Macedonia",MKD,europe,MKD,"Macedonia del Nord|Северна Македонија|Maqedonia e Veriut"
+ML,Mali,MLI,africa,XOF,
+MM,Myanmar,MMR,asia,MMK,Birmania|မြန်မာ
+MN,Mongolia,MNG,asia,MNT,Монгол|Монголия
+MO,Macao,MAC,asia,MOP,澳门
+MP,"Northern Mariana Islands",MNP,oceania,USD,"Isole Marianne settentrionali|Sankattan Siha Na Islas Mariånas"
+MQ,Martinique,MTQ,north_america,EUR,Martinica
+MR,Mauritania,MRT,africa,MRU,موريتانيا
+MS,Montserrat,MSR,north_america,XCD,
+MT,Malta,MLT,europe,EUR,
+MU,Mauritius,MUS,africa,MUR,"Île Maurice"
+MV,Maldives,MDV,asia,MVR,"Maldive|ދިވެހި ރާއްޖެ"
+MW,Malawi,MWI,africa,MWK,Malaŵi
+MX,Mexico,MEX,north_america,MXN,Messico|México
+MY,Malaysia,MYS,asia,MYR,马来西亚
+MZ,Mozambique,MOZ,africa,MZN,Mozambico|Moçambique
+NA,Namibia,NAM,africa,NAD,Namibië
+NC,"New Caledonia",NCL,oceania,XPF,"Nuova Caledonia|Nouvelle-Calédonie"
+NE,Niger,NER,africa,XOF,Nijar
+NF,"Norfolk Island",NFK,oceania,AUD,"Isola Norfolk"
+NG,Nigeria,NGA,africa,NGN,Najeriya|Nàìjíríà
+NI,Nicaragua,NIC,north_america,NIO,
+NL,"The Netherlands",NLD,europe,EUR,"Paesi Bassi|Nederland|Nederlân"
+NO,Norway,NOR,europe,NOK,Norvegia|Norge
+NP,Nepal,NPL,asia,NPR,नेपाल
+NR,Nauru,NRU,oceania,AUD,Naoero
+NU,Niue,NIU,oceania,NZD,Niuē
+NZ,"New Zealand",NZL,oceania,NZD,"Nuova Zelanda|Aotearoa"
+OM,Oman,OMN,asia,OMR,عُمان
+PA,Panama,PAN,north_america,PAB,Panamá
+PE,Peru,PER,south_america,PEN,Perù|Perú
+PF,"French Polynesia",PYF,oceania,XPF,"Polinesia francese|Polynésie française"
+PG,"Papua New Guinea",PNG,oceania,PGK,"Papua Nuova Guinea"
+PH,Philippines,PHL,asia,PHP,"Filippine|Pilipinas|República de Filipinas"
+PK,Pakistan,PAK,asia,PKR,پاکستان|ਪਾਕਿਸਤਾਨ
+PL,Poland,POL,europe,PLN,Polonia|Polska
+PM,"Saint Pierre and Miquelon",SPM,north_america,EUR,"Saint-Pierre e Miquelon|Saint-Pierre-et-Miquelon"
+PN,Pitcairn,PCN,oceania,NZD,"Isole Pitcairn"
+PR,"Puerto Rico",PRI,north_america,USD,Portorico
+PS,"Palestinian Territory",PSE,asia,ILS,Palestina|فلسطين
+PT,Portugal,PRT,europe,EUR,Portogallo
+PW,Palau,PLW,oceania,USD,Belau
+PY,Paraguay,PRY,south_america,PYG,Paraguái
+QA,Qatar,QAT,asia,QAR,قطر|Catar
+RE,Reunion,REU,africa,EUR,"Riunione|La Réunion"
+RO,Romania,ROU,europe,RON,România|Románia
+RS,Serbia,SRB,europe,RSD,Србија|Szerbia
+RU,Russia,RUS,europe,RUB,Россия
+RW,Rwanda,RWA,africa,RWF,"Ruanda|U Rwanda"
+SA,"Saudi Arabia",SAU,asia,SAR,"Arabia Saudita|المملكة العربية السعودية"
+SB,"Solomon Islands",SLB,oceania,SBD,"Isole Salomone|Solomon Ailans"
+SC,Seychelles,SYC,africa,SCR,
+SD,Sudan,SDN,africa,SDG,السودان
+SE,Sweden,SWE,europe,SEK,Svezia|Sverige|Ruoŧŧa
+SG,Singapore,SGP,asia,SGD,新加坡共和国|Singapura
+SH,"Saint Helena",SHN,africa,SHP,
+SI,Slovenia,SVN,europe,EUR,Slovenija
+SJ,"Svalbard and Jan Mayen",SJM,europe,NOK,"Svalbard e Jan Mayen|Svalbard og Jan Mayen|Шпицберген и Ян-Майен"
+SK,Slovakia,SVK,europe,EUR,Slovacchia|Slovensko|Szlovákia
+SL,"Sierra Leone",SLE,africa,SLE,
+SM,"San Marino",SMR,europe,EUR,
+SN,Senegal,SEN,africa,XOF,Sénégal|Senegaal
+SO,Somalia,SOM,africa,SOS,Soomaaliya|الصومال
+SR,Suriname,SUR,south_america,SRD,
+SS,"South Sudan",SSD,africa,SSP,"Sud Sudan"
+ST,"Sao Tome and Principe",STP,africa,STN,"São Tomé e Príncipe"
+SV,"El Salvador",SLV,north_america,USD,
+SX,"Sint Maarten",SXM,north_america,XCG,
+SY,Syria,SYR,asia,SYP,Siria|سوريا|Sûrî
+SZ,Eswatini,SWZ,africa,SZL,"Swaziland|Umbuso weSwatini"
+TC,"Turks and Caicos Islands",TCA,north_america,USD,"Isole Turks e Caicos"
+TD,Chad,TCD,africa,XAF,Ciad|Tchad|تشاد
+TF,"French Southern Territories",ATF,antarctica,EUR,"Terre australi francesi|Terres Australes et Antarctiques Françaises"
+TG,Togo,TGO,africa,XOF,"Togo nutome"
+TH,Thailand,THA,asia,THB,Thailandia|ไทย
+TJ,Tajikistan,TJK,asia,TJS,Tagikistan|Тоҷикистон|Таджикистан
+TK,Tokelau,TKL,oceania,NZD,
+TL,"Timor Leste",TLS,oceania,USD,"Timor Est|Repúblika Demokrátika Timor Lorosa’e|Timor-Leste"
+TM,Turkmenistan,TKM,asia,TMT,Türkmenistan|Туркменистан
+TN,Tunisia,TUN,africa,TND,تونس|Tunisie
+TO,Tonga,TON,oceania,TOP,
+TR,Turkey,TUR,asia,TRY,"Turchia|Türkiye Cumhuriyeti|Tirkiye"
+TT,"Trinidad and Tobago",TTO,north_america,TTD,"Trinidad e Tobago|Trinité-et-Tobago"
+TV,Tuvalu,TUV,oceania,AUD,
+TW,Taiwan,TWN,asia,TWD,台湾
+TZ,Tanzania,TZA,africa,TZS,تنزانيا
+UA,Ukraine,UKR,europe,UAH,Ucraina|Україна|Украина
+UG,Uganda,UGA,africa,UGX,Yuganda
+UM,"United States Minor Outlying Islands",UMI,oceania,USD,"Isole minori lontane dagli Stati Uniti"
+US,"United States",USA,north_america,USD,"Stati Uniti|Estados Unidos"
+UY,Uruguay,URY,south_america,UYU,
+UZ,Uzbekistan,UZB,asia,UZS,Oʻzbekiston|Узбекистан
+VA,Vatican,VAT,europe,EUR,"Città del Vaticano|Status Civitatis Vaticanæ"
+VC,"Saint Vincent and the Grenadines",VCT,north_america,XCD,"Saint Vincent e Grenadine|Saint-Vincent-et-les-Grenadines"
+VE,Venezuela,VEN,south_america,VES,
+VG,"British Virgin Islands",VGB,north_america,USD,"Isole Vergini Britanniche"
+VI,"U.S. Virgin Islands",VIR,north_america,USD,"Isole Vergini Americane"
+VN,Vietnam,VNM,asia,VND,"Việt Nam|Viêt Nam"
+VU,Vanuatu,VUT,oceania,VUV,"Ripablik blong Vanuatu"
+WF,"Wallis and Futuna",WLF,oceania,XPF,"Wallis e Futuna"
+WS,Samoa,WSM,oceania,WST,
+XK,Kosovo,XKX,europe,EUR,Kosovë|Косово
+YE,Yemen,YEM,asia,YER,اليمن
+YT,Mayotte,MYT,africa,EUR,
+ZA,"South Africa",ZAF,africa,ZAR,"Sudafrica|iNingizimu Afrika|eMzantsi Afrika"
+ZM,Zambia,ZMB,africa,ZMW,
+ZW,Zimbabwe,ZWE,africa,ZWG,

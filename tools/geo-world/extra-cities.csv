@@ -1,0 +1,804 @@
+code,name
+3766,Āsāvleh
+89090,"Al Abraq"
+128372,"Kāveh Kālī"
+130216,Khārk
+141656,"Bandar-e Shenās"
+142812,‘Askarī
+145777,Chitato
+251280,Zakynthos
+252920,Firá
+253456,Soúda
+253614,Skýros
+253643,Skiáthos
+253759,Sitia
+255721,Páros
+256627,"Néa Anchiálos"
+256632,Náxos
+257056,Mykonos
+257080,Megísti
+259917,Chóra
+262217,Fry
+263870,"Agios Kirykos"
+264364,Atsikí
+264408,Astypálaia
+264668,Argostólion
+265711,Adámas
+314826,Gaziemir
+323897,Altıntaş
+347702,Taba
+352736,"Marsa Alam"
+361612,"Al ‘Alamayn"
+362041,"Abu Simbel"
+480410,Tunoshna
+511793,Pechora
+535839,Leshukonskoye
+541224,Solovetsky
+569360,Cherdakly
+603761,Pajala
+606086,Gällivare
+649924,Kuusamo
+652590,Kittilä
+656220,Ivalo
+660229,Enontekiö
+662963,Vidrasău
+665382,Tăuții-Măgherăuș
+671590,Otopeni
+736754,"Argos Orestiko"
+740616,Pendik
+755907,Wielbark
+777019,Vardø
+777381,Storslett
+778707,Mehamn
+779082,Lakselv
+779303,Kirkenes
+779554,Honningsvåg
+779683,Hammerfest
+780687,Berlevåg
+780717,Båtsfjord
+921721,Ouani
+933077,Shakawe
+934169,"Plaine Magnien"
+975511,Mkuze
+991664,Kathu
+996195,Hoedspruit
+1066702,Besalampy
+1140605,Guz̄arah
+1180729,Dalbandin
+1213593,Takengon
+1213851,Siborong-Borong
+1253081,Vovale
+1267449,Katra
+1268084,Kangra
+1270463,Halwāra
+1271074,Gohpur
+1279901,Tashqorghan
+1280579,Mengdong
+1281184,Golmud
+1281378,Delingha
+1282779,Simikoṭ
+1283285,Jumla
+1299371,Putao
+1488903,Turukhansk
+1492566,Severo-Yeniseyskiy
+1498314,Motygino
+1505991,Igarka
+1511696,Amderma
+1517721,Urzhar
+1517836,Usharal
+1528512,Cholpon-Ata
+1528992,Zhaosu
+1529013,Yining
+1570752,"Phù Cát"
+1586517,"Thị Trấn Cái Rồng"
+1622310,Waioti
+1622728,Kolaka
+1625453,"Talang Ubi"
+1626478,Stagen
+1630146,Ranai
+1630281,Putussibau
+1634436,"Nangah Pinoh"
+1634750,Mukomuko
+1637426,Lolak
+1638479,Langgur
+1640135,Ketapang
+1642133,Kaimana
+1644922,Enemawira
+1646732,Cijulang
+1647574,Buol
+1648354,Bikondini
+1649108,Benteng
+1649674,Batulicin
+1678576,Jieshoucun
+1680954,Tugdan
+1687474,"San Vicente"
+1695262,Panglao
+1702348,Mambajao
+1708051,Lagindingan
+1715212,"Del Carmen, Surigao del Norte"
+1716397,Cuyo
+1716834,Coron
+1717729,Cauayan
+1717886,Caticlan
+1721720,Cabatuan
+1726449,Basco
+1734949,"Kampung Tekek"
+1735447,Pangkor
+1762628,"Titi Gajah"
+1793440,Tangdukou
+1805754,Jin’an
+1810271,Ganzi
+1848266,Yonakuni
+1848988,Wadomari
+1855847,Nakano
+1857737,Makinohara
+1858740,Koseda
+1862855,Higashi
+1864655,Chabana
+1865376,Amagi
+1865526,Akaren
+1904386,"Ban Simuangngam"
+1906170,Yaolu
+1928258,Woshao
+1969826,Getengan
+2012530,Zhigansk
+2013392,Vilyuysk
+2013639,Verkhnevilyuysk
+2013727,Vanavara
+2013918,Ust-Maya
+2013921,Ust-Kuyga
+2014833,Tura
+2015306,Tiksi
+2015701,Taksimo
+2015913,Suntar
+2017155,Saskylakh
+2017912,Plastun
+2018571,Olyokminsk
+2019199,Nizhneangarsk
+2022572,Khatanga
+2027042,Batagay-Alyta
+2027044,Batagay
+2028164,Deputatsky
+2033822,Mohe
+2034137,Wudalianchi
+2044104,Hoemul-li
+2060436,"Tennant Creek"
+2061676,Denham
+2062151,"Roxby Downs"
+2063036,"Port Lincoln"
+2063055,"Port Augusta West"
+2064735,Nhulunbuy
+2064768,Newman
+2065578,"Mount Magnet"
+2066591,Meekatharra
+2067089,Maningrida
+2067792,Leonora
+2067890,Laverton
+2068110,Kununurra
+2068835,Kalbarri
+2071536,"Fitzroy Crossing"
+2071860,Esperance
+2073985,"Coober Pedy"
+2074685,Ceduna
+2074865,Carnarvon
+2075720,Broome
+2079492,Exmouth
+2082430,"Tanah Merah"
+2092188,Londolovit
+2093846,Kiunga
+2094027,Kieta
+2105575,Munda
+2119283,Zyryanka
+2119447,Yuzhno-Kurilsk
+2120048,Ust-Nera
+2121025,Srednekolymsk
+2121367,Shakhtërsk
+2122605,Okhotsk
+2122783,Nogliki
+2123979,Kuril’sk
+2124598,Khonuu
+2126123,Chokurdakh
+2126199,Cherskiy
+2126638,Bogorodskoye
+2135517,Norsup
+2137713,Wala
+2137773,Vao
+2137873,Touho
+2140450,"La Roche"
+2140558,Koumac
+2141305,Ouvéa
+2143350,Winton
+2144209,Weipa
+2145049,Walgett
+2151187,Roma
+2151651,Richmond
+2152257,Quilpie
+2152490,Proserpine
+2153778,Parkes
+2154656,Oakey
+2155085,Normanton
+2155731,Narrandera
+2155742,Narrabri
+2156834,Moruya
+2156927,Moree
+2158020,Merimbula
+2159630,Longreach
+2160063,Lismore
+2160232,"Lightning Ridge"
+2161022,Kowanyama
+2161798,Karumba
+2162098,"Julia Creek"
+2162976,Hughenden
+2166819,Fawkner
+2167426,Emerald
+2169638,Currie
+2169728,Cunnamulla
+2170534,Coonamble
+2170577,Cooma
+2170658,Cooktown
+2171216,Cobar
+2171306,Cloncurry
+2171764,Charleville
+2174467,Bourke
+2175650,Blackall
+2175819,Biloela
+2176895,Barcaldine
+2177023,Bamaga
+2177069,Ballina
+2177484,Aurukun
+2177580,Ascot
+2178174,Albury
+2179624,Washdyke
+2184707,Wanaka
+2188874,Kerikeri
+2198520,Savusavu
+2206894,Hokitika
+2206900,Westport
+2217440,Ghadames
+2261658,"Vila Baleira"
+2343982,Effurun
+2400547,Gamba
+2473358,Enfidha
+2509841,Valverde
+2513978,Mazo
+2519149,Corvera
+2522293,Alajeró
+2523890,Pantelleria
+2524459,Lampedusa
+2539114,"Oulad Yaïch"
+2614553,Rønne
+2619068,Karup
+2623199,Byrum
+2624144,Billund
+2625189,Vopnafjörður
+2630299,Höfn
+2633982,Wick
+2636790,Stornoway
+2639896,Prestwick
+2640298,Pierowall
+2644605,Lerwick
+2645198,Kirkwall
+2653915,Campbeltown
+2661836,Agno
+2662935,Vilhelmina
+2666695,Uddeholm
+2667876,Torsby
+2670061,Sveg
+2680615,Sälen
+2681825,Ronneby
+2687678,Nyland
+2691400,Mora
+2693347,Lycksele
+2725136,Arvidsjaur
+2779671,"Feldkirchen bei Graz"
+2801983,Bierset
+2804051,Zirchow
+2813410,Weeze
+2814266,"Nordseeheilbad Wangerooge"
+2822118,Tinnum
+2856619,Oesterdeichstrich
+2861939,Nordholz
+2862041,Norderney
+2862136,Norddeich
+2879861,Lautzenhausen
+2882141,Laage
+2894569,Juist
+2940412,Calden
+2946206,Borkum
+2953006,Baltrum
+2964307,Fieries
+2964752,Donegal
+2965518,Charlestown
+2965746,Carraroe
+2972527,Figari
+2974354,Solgne
+2976742,Saint-Tropez
+2979415,Saint-Jacques-de-la-Lande
+2999838,Lesquin
+3021668,Deauville
+3026436,Chaspuzac
+3029090,Calvi
+3045520,Sármellék
+3057576,Sliač
+3070292,Mošnov
+3103896,Balice
+3104002,Babimost
+3106397,"Valverde de la Virgen"
+3109143,"La Seu d'Urgell"
+3112286,Ranón
+3131500,Visnes
+3135020,Svolvær
+3136690,Stokmarknes
+3137469,Sørland
+3140431,Sandane
+3141214,Røst
+3141310,Rørvik
+3141332,Røros
+3142061,Rensvik
+3145023,Namsos
+3145386,Mosjøen
+3147822,Leirvik
+3156804,Førde
+3156980,Florø
+3159954,Brønnøysund
+3160100,Brekstad
+3163094,Andselv
+3163146,Andenes
+3186496,"Zgornji Brnik"
+3201060,"Dubrave Gornje"
+3203765,Bol
+3208547,Helgoland
+3209426,Rheinmünster
+3310247,Shannon
+3336588,Ørsta
+3354071,Oranjemund
+3372485,Velas
+3372643,"Santa Cruz das Flores"
+3372644,"Santa Cruz da Graciosa"
+3372760,"Praia da Vitória"
+3372988,Horta
+3373314,Bandeiras
+3373361,Almagreira
+3374201,"São Pedro"
+3374301,Rabil
+3374315,Preguiça
+3380994,Maripasoula
+3382783,Wageningen
+3383494,Moengo
+3385075,"Vila dos Remédios"
+3401487,Cruz
+3418910,Upernavik
+3419714,Kangerlussuaq
+3420635,Qeqertarsuaq
+3420768,Qasigiannguit
+3421193,Paamiut
+3421719,Narsaq
+3421765,Nanortalik
+3421982,Maniitsoq
+3422683,Kangaatsiaq
+3424607,Tasiilaq
+3426193,Uummannaq
+3440939,"Punta del Este"
+3444199,"Puerto Suárez"
+3458651,Lençóis
+3489200,Oracabessa
+3513146,"Upper Hell's Gate"
+3517251,"Santa María Huatulco"
+3572906,"Andros Town"
+3575717,Massacre
+3577027,"Cockburn Harbour"
+3577039,"Bottle Creek Settlements"
+3577369,"Spanish Town"
+3577911,Dovers
+3578441,Saint-François
+3579232,Beauséjour
+3579247,Grand-Case
+3579250,Grand-Bourg
+3580663,"Frenchman’s Fort"
+3581447,Placencia
+3581905,"Independence and Mango Creek"
+3582431,"Caye Caulker"
+3600232,Yarumela
+3609293,Guanaja
+3620266,"South End"
+3622193,Quepos
+3623656,Golfito
+3623716,"La Fortuna"
+3627798,"San Pedro de Coche"
+3641622,"Los Roques"
+3642031,"San Rafael del Piñal"
+3652694,"Puerto Villamil"
+3667410,Tarapacá
+3668257,Saravena
+3668290,"San Vicente del Caguán"
+3673690,Nuquí
+3674272,"The Mountain"
+3678176,"La Pedrera"
+3679509,"La Chorrera"
+3681505,Guapí
+3686867,Chachagüí
+3689325,"Bahía Solano"
+3691474,Tarapoto
+3701861,"Río Hato"
+3702382,"Puerto Piña"
+3703239,Pedasí
+3827693,"La Macarena"
+3831208,Qaanaaq
+3841475,"Perito Moreno"
+3854981,"Gobernador Gregores"
+3892760,Dalcahue
+3901903,Uyuni
+3906209,Rurrenabaque
+3920736,Chimoré
+3995236,Mulegé
+3998287,Loreto
+4004294,Ixtapa
+4020109,Atuona
+4021858,"Guerrero Negro"
+4030556,Rikitea
+4030754,"Hanga Roa"
+4032535,Leimātu'a
+4032670,Fangale’ounga
+4033243,Tukuhora
+4033514,Teavaro
+4034036,Otepa
+4034188,Moerai
+4034228,Mataura
+4034496,Fare
+4034551,Faanui
+4034590,Avatoru
+4034886,Alele
+4035863,Tubou
+4041579,Songsong
+4078964,"Muscle Shoals"
+4113956,Harrison
+4153188,Destin
+4167695,"Panama City Beach"
+4170894,"Saint Augustine"
+4176316,Valparaiso
+4364312,"Ocean City"
+4378219,Branson
+4487941,Richlands
+4607201,Blountville
+4711647,"Mineral Wells"
+4793125,"Weyers Cave"
+4795479,Christiansted
+4798258,Beaver
+4800081,Bridgeport
+4812015,Lewisburg
+4832458,Rockland
+4910663,Savoy
+4930183,Bedford
+4940190,Hyannis
+4944903,Nantucket
+4955117,"West Tisbury"
+4957320,"Bar Harbor"
+4975966,"Presque Isle"
+4984075,Alpena
+4992232,Escanaba
+4993402,Freeland
+4994999,Gwinn
+4995201,Hancock
+4997249,Ironwood
+4998189,Kingsford
+5000611,Manistee
+5005247,Pellston
+5019116,Brainerd
+5031404,"International Falls"
+5049970,"Thief River Falls"
+5058868,"Devils Lake"
+5088597,Lebanon
+5100542,"Little Ferry"
+5126194,Massena
+5127321,Montauk
+5129626,Ogdensburg
+5136322,"Saranac Lake"
+5181407,Bradford
+5187432,DuBois
+5197227,Latrobe
+5223587,"New Shoreham"
+5263580,Mosinee
+5268720,Rhinelander
+5307778,Page
+5314245,"Show Low"
+5318611,Tusayan
+5328808,Bishop
+5370006,"Mammoth Lakes"
+5411479,Alamosa
+5412230,Aspen
+5418104,Cortez
+5420328,Eagle
+5424099,Gunnison
+5441199,Telluride
+5491487,"Silver City"
+5493811,Taos
+5543307,Moab
+5554194,Kake
+5554428,Ketchikan
+5554566,Klawock
+5555695,Metlakatla
+5556338,Petersburg
+5557293,Sitka
+5557317,Skagway
+5558586,Wrangell
+5558615,Yakutat
+5562087,"Crescent City"
+5577864,Hayden
+5594956,Hailey
+5600363,McCall
+5606275,Salmon
+5654320,Glasgow
+5654391,Glendive
+5656497,Havre
+5677735,Sidney
+5685767,"West Yellowstone"
+5687028,"Wolf Point"
+5693164,Alliance
+5694163,Chadron
+5697383,McCook
+5699404,Scottsbluff
+5742974,"North Bend"
+5784154,Vernal
+5795104,"Friday Harbor"
+5821593,Cody
+5828648,Jackson
+5836665,Riverton
+5845544,Craig
+5846901,Haines
+5847155,Hoonah
+5847504,Kailua-Kona
+5848652,Kaunakakai
+5849718,Kualapu‘u
+5849996,Lahaina
+5850059,"Lanai City"
+5850248,Lihue
+5854571,Waimea
+5855471,Hana
+5859114,Chevak
+5859888,Cordova
+5860695,Dillingham
+5861668,Emmonak
+5862371,"Fort Yukon"
+5862664,Gambell
+5864145,Homer
+5864197,"Hooper Bay"
+5865891,Kasigluk
+5866063,Kenai
+5866308,"King Cove"
+5866390,Kipnuk
+5866583,Kodiak
+5866719,Kotlik
+5866726,Kotzebue
+5866985,Kwethluk
+5869366,"Mountain Village"
+5869587,Naknek
+5869874,"New Stuyahok"
+5870091,Noatak
+5870133,Nome
+5870154,Noorvik
+5870502,Nunapitchuk
+5871601,"Pilot Station"
+5871791,"Point Hope"
+5872126,"Prudhoe Bay"
+5872343,Quinhagak
+5873208,"St. Mary's"
+5873349,"Sand Point"
+5873445,Savoonga
+5873474,"Scammon Bay"
+5873663,Selawik
+5874015,Shishmaref
+5875125,Stebbins
+5876357,Togiak
+5876363,Tok
+5876385,"Toksook Bay"
+5877192,Unalakleet
+5877208,Unalaska
+5877389,Valdez
+5877543,Wainwright
+5878990,Akiachak
+5879048,Akutan
+5879057,Alakanuk
+5879487,Aniak
+5880054,Utqiagvik
+5880568,Bethel
+5881254,Faleāsao
+5881544,Ofu
+5882953,Aklavik
+5882994,Akulivik
+5886735,"Arctic Bay"
+5887448,Arviat
+5888118,Attawapiskat
+5891871,"Baker Lake"
+5897730,"Bella Bella"
+5905616,Bonnyville
+5908481,Breslau
+5911745,"Burns Lake"
+5913698,"Cambridge Bay"
+5915327,Cap-aux-Meules
+5915732,Kinngait
+5918118,Castlegar
+5920668,Chemainus
+5921147,Chibougamau
+5921588,Chisasibi
+5922111,Churchill
+5924351,"Clyde River"
+5926432,Comox
+5927708,"Coral Harbour"
+5928474,Côte-Nord-du-Golfe-du-Saint-Laurent
+5935341,Dauphin
+5937252,"Deer Lake"
+5954718,"Flin Flon"
+5955777,"Fort Albany"
+5955793,"Fort Chipewyan"
+5955826,"Fort Frances"
+5955840,"Fort Good Hope"
+5955898,"Fort McPherson"
+5955902,"Fort Nelson"
+5955953,"Fort Simpson"
+5955954,"Fort Smith"
+5959335,Gander
+5959360,Ganges
+5959878,Gaspé
+5961153,Gillam
+5961560,"Gjoa Haven"
+5962499,"Gods River"
+5965546,Gravenhurst
+5969475,Sanirajak
+5970458,"Happy Valley-Goose Bay"
+5972291,Havre-Saint-Pierre
+5972762,"Hay River"
+5975004,"High Level"
+5979345,Igloolik
+5983577,Inukjuak
+5983607,Inuvik
+5989203,Kangiqsualujjuaq
+5989205,Kangiqsujuaq
+5989520,Kashechewan
+5989831,Kawawachikamach
+5994330,Kugaaruk
+5994339,Kugluktuk
+5994517,Kuujjuaq
+5994519,Kuujjuarapik
+6050066,"La Ronge"
+6065568,"Maple Bay"
+6067676,Masset
+6078372,Moosonee
+6089245,"Norman Wells"
+6095788,"Oxford House"
+6096551,Pangnirtung
+6100069,"Peace River"
+6109205,"Pond Inlet"
+6111862,"Port Hardy"
+6111953,"Port McNeill"
+6112608,"Powell River"
+6113406,"Prince Rupert"
+6114471,Puvirnituq
+6114862,"Qualicum Beach"
+6115187,Quesnel
+6115754,Gamèti
+6116548,"Rankin Inlet"
+6118425,"Red Lake"
+6119528,Naujaat
+6125653,Roberval
+6137462,Saint-Augustin
+6139393,Salluit
+6140995,Sanikiluaq
+6148373,"Sioux Lookout"
+6149996,Smithers
+6151026,Sointula
+6155302,"St. Anthony"
+6164499,"The Pas"
+6165406,Thompson
+6168326,Trail
+6171824,Umiujaq
+6174844,Wabush
+6176563,Waskaganish
+6176992,"Watson Lake"
+6180144,Whistler
+6180285,Whitecourt
+6182212,"Williams Lake"
+6204696,Queenstown
+6228827,Kaitaia
+6243776,Picton
+6316343,"Alta Floresta"
+6354950,Tofino
+6355222,Yulara
+6533368,Moranbah
+6534703,"Campo nell'Elba"
+6534807,"Isole Tremiti"
+6569940,Mositai
+6620083,Ouessant
+6694966,Hopedale
+6700544,"Kuala Tuha"
+6822156,Tarama
+6822157,Kumejima
+6943072,"St Mary's"
+6943610,Nain
+6943713,"Dawson City"
+6943714,Deline
+6943825,Bonaventure
+6944113,Mont-Joli
+6950957,"St Lawrence"
+6951006,Pánormos
+6957320,"Churchill Falls"
+7069199,Wuhu
+7288345,Sogndal
+7302183,"Cap Skirring"
+7303387,"Rishiri Town"
+7336551,Radamata
+7521903,"Banana Village"
+7535668,"Treasure Cay"
+7552914,Nangan
+7576713,"Buariki Village"
+7610467,"Mangga Dua"
+7626391,Silvalen
+7626400,Leknes
+7648250,Tafunsak
+7649119,Surkhet
+7732488,"Norway House"
+7910166,Natuashish
+7910491,Jomsom
+8029784,"Mount Coolum"
+8062543,"Bella Coola"
+8219764,Galiwinku
+8299862,"Isle of Islay"
+8299866,Barra
+8299868,Benbecula
+8310698,Doomadgee
+8310706,Gapuwiyak
+8310726,Lajamanu
+8310729,Leinster
+8310734,"Lockhart River"
+8310742,Milingimbi
+8310764,Paraburdoo
+8310768,Pormpuraaw
+8310770,Ramingining
+8310780,"Thursday Island"
+8382614,Lekik
+8410622,"Open Stage"
+8421218,Buyungta
+8424515,Watowiti
+8520810,Tabubil
+8521759,"Río Turbio"
+8530839,Bilogai
+8541559,"Bontang Baru"
+8555963,"Côn Đảo"
+8556287,Wiarton
+8571734,Bambol
+8571825,"Adil Makmur"
+8629285,Grand'Anse
+8629790,Lifau
+8647231,Tanta
+8651153,Nishida
+8660721,"Kuala Pembuang"
+9645432,Bhuntar
+10140824,Nōkan
+10206733,Contadora
+10375621,"Portland West"
+10630441,Ozora
+11001762,"St Just"
+11010427,Tiakur
+11012574,Oksibil
+11592143,Dunbeg
+11611618,Miyake
+11611619,Hachijō
+11611620,Ōshima
+11704375,"West Lamington"
+11829674,"Al Mulaydā’"
+11903652,Kamara
+12069941,Dunlop
+12070757,"Cross Lake 19A"
+12088818,Maafaru
+12128611,Gadhdhoo
+12188701,"Anahim Lake"
+12196228,Vaadhoo
+12382221,Agatti
+12719583,"Queen's Terrace"
+13132769,Higashikagura
+13156871,Majgaon
+13405661,Minamidaito
+13457912,Yueyang
+13494684,Kumaragiri
+13526952,"Zee Hpyu Kone"
+13527027,Ha'atu'a
+13631331,Lookout
