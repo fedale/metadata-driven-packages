@@ -1,0 +1,18 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.task.grid.main
+spec:
+  object: fedale.task
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns:
+      - title
+      - { field: status, renderer: badge, options: { tones: { todo: neutral, in_progress: info, done: success } } }
+      - due_at
+      - assignee
+      - companies
+      - people
+      - opportunities
+    sort: { due_at: asc }

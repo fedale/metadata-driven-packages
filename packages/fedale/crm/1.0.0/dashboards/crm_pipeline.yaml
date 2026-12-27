@@ -1,0 +1,47 @@
+format: metadata-driven/v2
+kind: Dashboard
+id: fedale.dashboard.crm_pipeline
+spec:
+  name: crm_pipeline
+  definition:
+    label: Pipeline
+    description: 'The open opportunities by stage. The amounts are never added across currencies.'
+    roles: [fedale.role.crm_user, fedale.role.crm_manager]
+    filters:
+      - { name: owner, type: record, label: Owner, object: fedale.member, fields: { fedale.opportunity: owner } }
+      - { name: expected, type: period, label: Expected close, fields: { fedale.opportunity: close_date } }
+    tiles:
+      - { type: number, label: 'New', object: fedale.opportunity, filters: [{ field: stage, value: new }] }
+      - { type: number, label: 'Screening', object: fedale.opportunity, filters: [{ field: stage, value: screening }] }
+      - { type: number, label: 'Meeting', object: fedale.opportunity, filters: [{ field: stage, value: meeting }] }
+      - { type: number, label: 'Proposal', object: fedale.opportunity, filters: [{ field: stage, value: proposal }] }
+      # A chart adds its own total: one tile per currency, so that no total mixes two.
+      - { type: bar, label: 'Open amount by stage, EUR', object: fedale.opportunity, group_by: stage, value: sum.amount, width: 4, filters: [{ field: currency, value: EUR }, { field: stage, operator: in, value: [new, screening, meeting, proposal] }] }
+      - { type: bar, label: 'Open amount by stage, USD', object: fedale.opportunity, group_by: stage, value: sum.amount, width: 4, filters: [{ field: currency, value: USD }, { field: stage, operator: in, value: [new, screening, meeting, proposal] }] }
+      - { type: bar, label: 'Open amount by stage, GBP', object: fedale.opportunity, group_by: stage, value: sum.amount, width: 4, filters: [{ field: currency, value: GBP }, { field: stage, operator: in, value: [new, screening, meeting, proposal] }] }
+      - { type: number, label: 'Won this year, EUR', object: fedale.opportunity, value: sum.amount, width: 4, filters: [{ field: currency, value: EUR }, { field: stage, value: won }, { field: closed_at, operator: period, value: this_year }] }
+      - { type: number, label: 'Won this year, USD', object: fedale.opportunity, value: sum.amount, width: 4, filters: [{ field: currency, value: USD }, { field: stage, value: won }, { field: closed_at, operator: period, value: this_year }] }
+      - { type: number, label: 'Won this year, GBP', object: fedale.opportunity, value: sum.amount, width: 4, filters: [{ field: currency, value: GBP }, { field: stage, value: won }, { field: closed_at, operator: period, value: this_year }] }
+      - { type: bar, label: Opportunities by stage, object: fedale.opportunity, group_by: stage }
+      - { type: pie, label: Why opportunities are lost, object: fedale.opportunity, group_by: lost_reason, filters: [{ field: stage, value: lost }] }
+      - type: records
+        label: Next to close
+        object: fedale.opportunity
+        fields: [name, company, stage, amount, currency, close_date, owner]
+        filters: [{ field: stage, operator: in, value: [new, screening, meeting, proposal] }]
+        sort: close_date
+        width: 12
+        limit: 20
+      - type: records
+        label: Open in other currencies
+        object: fedale.opportunity
+        fields: [name, company, stage, amount, currency, owner]
+        filters:
+          - { field: stage, operator: in, value: [new, screening, meeting, proposal] }
+          - { field: currency, operator: not_empty }
+          - { field: currency, operator: neq, value: EUR }
+          - { field: currency, operator: neq, value: USD }
+          - { field: currency, operator: neq, value: GBP }
+        sort: close_date
+        width: 12
+        limit: 20

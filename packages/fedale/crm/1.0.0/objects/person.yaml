@@ -1,0 +1,58 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.person
+spec:
+  name: person
+  label: Person
+  plural: People
+  label_field: fedale.person.full_name
+  search:
+    fields: [fedale.person.first_name, fedale.person.last_name, fedale.person.email, fedale.person.phone]
+  fields:
+    - { id: fedale.person.first_name, name: first_name, type: text, label: First name, required: true }
+    - { id: fedale.person.last_name, name: last_name, type: text, label: Last name }
+    - id: fedale.person.full_name
+      name: full_name
+      type: formula
+      label: Full name
+      settings: { expression: 'trim({first_name} & " " & {last_name})', returns: text }
+    - id: fedale.person.company
+      name: company
+      type: relation
+      label: Company
+      settings: { target: fedale.company, onDelete: set_null, inverseName: people, inverseLabel: People }
+    - id: fedale.person.owner
+      name: owner
+      type: relation
+      label: Owner
+      settings: { target: fedale.member, onDelete: set_null, inverseName: people, inverseLabel: People }
+    - { id: fedale.person.job_title, name: job_title, type: text, label: Job title }
+    - { id: fedale.person.email, name: email, type: email, label: Email }
+    # What two people are compared on.
+    - id: fedale.person.email_key
+      name: email_key
+      type: formula
+      label: Email compared
+      settings: { expression: 'lower(trim({email}))', returns: text }
+    - { id: fedale.person.phone, name: phone, type: tel, label: Phone }
+    - { id: fedale.person.linkedin, name: linkedin, type: url, label: LinkedIn }
+    - { id: fedale.person.avatar, name: avatar, type: file, label: Photo, settings: { image: true } }
+    - { id: fedale.person.do_not_contact, name: do_not_contact, type: boolean, label: Do not contact, settings: { default: false, display: switch } }
+    - id: fedale.person.marketing_consent
+      name: marketing_consent
+      type: select
+      label: Marketing consent
+      settings:
+        default: unknown
+        options:
+          - { value: unknown, label: Unknown }
+          - { value: granted, label: Granted }
+          - { value: denied, label: Denied }
+    - { id: fedale.person.marketing_consent_at, name: marketing_consent_at, type: date, label: Consent given or denied on, settings: { includeTime: true } }
+    - { id: fedale.person.marketing_consent_source, name: marketing_consent_source, type: text, label: Source of the consent }
+    # "Do not contact" wins over any consent: what a mailing filters on.
+    - id: fedale.person.contactable
+      name: contactable
+      type: formula
+      label: May receive marketing
+      settings: { expression: 'not coalesce({do_not_contact}, false) and coalesce({marketing_consent}, "unknown") = "granted"', returns: boolean }

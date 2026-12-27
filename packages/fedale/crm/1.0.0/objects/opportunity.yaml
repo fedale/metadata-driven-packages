@@ -1,0 +1,72 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.opportunity
+spec:
+  name: opportunity
+  label: Opportunity
+  plural: Opportunities
+  label_field: fedale.opportunity.name
+  fields:
+    - { id: fedale.opportunity.name, name: name, type: text, label: Name, required: true }
+    - id: fedale.opportunity.company
+      name: company
+      type: relation
+      label: Company
+      settings: { target: fedale.company, onDelete: set_null, inverseName: opportunities, inverseLabel: Opportunities }
+    - id: fedale.opportunity.owner
+      name: owner
+      type: relation
+      label: Owner
+      settings: { target: fedale.member, onDelete: set_null, inverseName: opportunities, inverseLabel: Opportunities }
+    - id: fedale.opportunity.stage
+      name: stage
+      type: select
+      label: Stage
+      required: true
+      settings:
+        default: new
+        options:
+          - { value: new, label: New }
+          - { value: screening, label: Screening }
+          - { value: meeting, label: Meeting }
+          - { value: proposal, label: Proposal }
+          - { value: won, label: Won }
+          - { value: lost, label: Lost }
+    # Asked for a lost one, emptied in any other stage.
+    - id: fedale.opportunity.lost_reason
+      name: lost_reason
+      type: select
+      label: Reason of the loss
+      required: true
+      condition: { field: fedale.opportunity.stage, values: [lost] }
+      settings:
+        options:
+          - { value: price, label: Price }
+          - { value: competitor, label: Competitor }
+          - { value: no_budget, label: No budget }
+          - { value: no_decision, label: No decision }
+          - { value: timing, label: Timing }
+          - { value: other, label: Other }
+    # Emptied when the opportunity is reopened.
+    - id: fedale.opportunity.closed_at
+      name: closed_at
+      type: date
+      label: Closed on
+      condition: { field: fedale.opportunity.stage, values: [won, lost] }
+      settings: { includeTime: true }
+    - { id: fedale.opportunity.probability, name: probability, type: number, label: Probability (%), settings: { min: 0, max: 100 } }
+    - { id: fedale.opportunity.amount, name: amount, type: number, label: Amount, settings: { decimals: 2 } }
+    - { id: fedale.opportunity.currency, name: currency, type: currency, label: Currency, settings: { preferred: [EUR, USD, GBP] } }
+    - { id: fedale.opportunity.close_date, name: close_date, type: date, label: Expected close }
+    - id: fedale.opportunity.source
+      name: source
+      type: select
+      label: Source
+      settings:
+        options:
+          - { value: inbound, label: Inbound }
+          - { value: outbound, label: Outbound }
+          - { value: referral, label: Referral }
+          - { value: partner, label: Partner }
+          - { value: event, label: Event }
+          - { value: other, label: Other }

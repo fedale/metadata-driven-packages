@@ -1,0 +1,20 @@
+format: metadata-driven/v2
+kind: Form
+id: fedale.crm_opportunity
+spec:
+  name: crm_opportunity
+  definition:
+    label: New opportunity
+    description: 'The opportunity and the people it is discussed with, saved together.'
+    object: fedale.opportunity
+    fields: [name, company, owner, stage, lost_reason, closed_at, probability, amount, currency, close_date, source]
+    columns: 2
+    sections:
+      -
+        name: contacts
+        label: Contacts
+        object: fedale.opportunity_contact
+        via: fedale.opportunity_contact.opportunity
+        mode: many
+        inline: true
+        fields: [person, role, is_primary]

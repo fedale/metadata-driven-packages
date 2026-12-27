@@ -1,0 +1,16 @@
+format: metadata-driven/v2
+kind: Translations
+id: fedale.crm_translations.en
+spec:
+  locale: en
+  entries:
+    text.crm_address: Address
+    text.crm_company: Company
+    text.crm_consent: Consent
+    text.crm_online: Online
+    text.crm_opportunity: Opportunity
+    text.crm_person: Person
+    text.crm_progress: Progress
+    text.crm_reach: How to reach them
+    text.crm_revenue: Revenue
+    text.crm_value: Value
