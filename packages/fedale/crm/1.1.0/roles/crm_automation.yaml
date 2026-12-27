@@ -1,0 +1,14 @@
+format: metadata-driven/v2
+kind: Role
+id: fedale.role.crm_automation
+spec:
+  name: ROLE_CRM_AUTOMATION
+  label: CRM automation
+  description: "What the CRM's workflows act as. Give it to no one: it writes the stage history."
+  records:
+    - { object: fedale.member, actions: [read] }
+    - { object: fedale.company, actions: [read] }
+    - { object: fedale.person, actions: [read] }
+    - { object: fedale.opportunity, actions: [read] }
+    - { object: fedale.opportunity_contact, actions: [read, update] }
+    - { object: fedale.stage_history, actions: [read, create] }

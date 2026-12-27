@@ -1,0 +1,23 @@
+format: metadata-driven/v2
+kind: Workflow
+id: fedale.workflow.one_primary_contact
+spec:
+  name: 'CRM: one primary contact'
+  description: 'A contact made the primary one of its opportunity takes the place of the one before.'
+  definition:
+    trigger: { on: created_or_updated, object: fedale.opportunity_contact, when: before, fields: [is_primary, opportunity] }
+    steps:
+      - { key: primary, type: filter, when: { field: $trigger.record.is_primary, op: eq, value: true } }
+      - key: before
+        type: search_records
+        object: fedale.opportunity_contact
+        where:
+          - { field: opportunity, op: eq, value: '{{ $trigger.record.opportunity }}' }
+          - { field: is_primary, op: eq, value: true }
+        act_as: ROLE_CRM_AUTOMATION
+      - key: each
+        type: iterator
+        items: '{{ before.records }}'
+        steps:
+          - { key: other, type: filter, when: { field: each.item.id, op: neq, value: '{{ $trigger.record.id }}' } }
+          - { key: no_longer, type: update_record, object: fedale.opportunity_contact, id: '{{ each.item.id }}', values: { is_primary: false }, act_as: ROLE_CRM_AUTOMATION }

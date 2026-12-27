@@ -1,0 +1,23 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.task
+spec:
+  object: fedale.task
+  mode: sample
+  # Of all three statuses, one of them late.
+  records:
+    - { _key: call_hannah_about_the_labels, title: Call Hannah about the labels, status: todo, due_at: '-1 day 17:00', assignee: tom, body: The expected close has passed., companies: [bramblewick], people: [hannah_birch], opportunities: [bramblewick_labels] }
+    - { _key: send_the_price_of_one_greenhouse, title: Send the price of one greenhouse, status: todo, due_at: 'today 18:00', assignee: jonas, companies: [waterlinie], people: [femke_dewit], opportunities: [waterlinie_sensors] }
+    - { _key: answer_caleb_on_the_discount, title: Answer Caleb on the discount, status: in_progress, due_at: '+1 day 12:00', assignee: grace, body: 'Same terms as the first order, if they take the fifty seats together.', companies: [tallgrass], people: [caleb_whitlock], opportunities: [tallgrass_seats] }
+    - { _key: prepare_the_offer_for_the_wind_farm, title: Prepare the offer for the wind farm, status: in_progress, due_at: '+4 days 17:00', assignee: diego, body: 'Two sites, one contract.', companies: [ventolera], people: [nuria_beltran], opportunities: [ventolera_monitoring] }
+    - { _key: contract_for_the_supply_portal, title: Contract for the supply portal, status: in_progress, due_at: '+3 days 16:00', assignee: grace, companies: [coppervale], people: [stephen_adler, monica_reyes], opportunities: [coppervale_supply] }
+    - { _key: hear_anke_after_the_board, title: Hear Anke after the board, status: todo, due_at: '+6 days 10:00', assignee: jonas, companies: [nordlys], people: [anke_voss], opportunities: [nordlys_tracking] }
+    - { _key: book_a_demo_with_giulia, title: Book a demo with Giulia, status: todo, due_at: '+2 days 11:00', assignee: marta, companies: [altavetta], people: [giulia_zanella], opportunities: [altavetta_shop] }
+    - { _key: estimate_four_boats, title: Estimate four boats, status: todo, due_at: '+5 days 15:00', assignee: grace, body: Then the other seven., companies: [harborpine], people: [nora_pelletier], opportunities: [harborpine_fleet] }
+    - { _key: technical_call_with_yusuf, title: Technical call with Yusuf, status: todo, due_at: '+3 days 14:30', assignee: jonas, companies: [lumenfield], people: [yusuf_demir], opportunities: [lumenfield_line] }
+    - { _key: offer_for_the_calibration_records, title: Offer for the calibration records, status: todo, due_at: '+8 days 17:00', assignee: leila, body: In Swiss francs., companies: [edelgrat], people: [regula_amstutz], opportunities: [edelgrat_calibration] }
+    - { _key: plan_the_start_with_davide, title: Plan the start with Davide, status: todo, due_at: '+10 days 09:30', assignee: marta, companies: [pietrarosa], people: [davide_serra], opportunities: [pietrarosa_kilns] }
+    - { _key: ask_lucia_about_the_training, title: 'Ask Lucía about the training', status: todo, due_at: '+2 days 16:30', assignee: diego, companies: [solmarina], people: [lucia_ferrer], opportunities: [solmarina_booking] }
+    - { _key: send_the_invoice_for_the_first_forty_seats, title: Send the invoice for the first forty seats, status: done, due_at: 'today 12:00', assignee: grace, companies: [tallgrass], people: [caleb_whitlock], opportunities: [tallgrass_first] }
+    - { _key: write_up_the_visit_to_the_control_room, title: Write up the visit to the control room, status: done, due_at: '-16 days 18:00', assignee: diego, companies: [ventolera], people: [iker_salas], opportunities: [ventolera_monitoring] }
+    - { _key: update_the_list_of_the_spring_fairs, title: Update the list of the spring fairs, status: todo, due_at: '+14 days 17:00', assignee: leila, body: 'Trento, Leipzig and Lyon at least.' }

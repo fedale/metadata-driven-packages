@@ -1,0 +1,26 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.note
+spec:
+  name: note
+  label: Note
+  plural: Notes
+  label_field: fedale.note.title
+  fields:
+    - { id: fedale.note.title, name: title, type: text, label: Title, required: true }
+    - { id: fedale.note.body, name: body, type: text, label: Text, settings: { multiline: true, maxLength: 10000 } }
+    - id: fedale.note.companies
+      name: companies
+      type: many_to_many
+      label: Companies
+      settings: { target: fedale.company, inverseName: notes, inverseLabel: Notes }
+    - id: fedale.note.people
+      name: people
+      type: many_to_many
+      label: People
+      settings: { target: fedale.person, inverseName: notes, inverseLabel: Notes }
+    - id: fedale.note.opportunities
+      name: opportunities
+      type: many_to_many
+      label: Opportunities
+      settings: { target: fedale.opportunity, inverseName: notes, inverseLabel: Notes }

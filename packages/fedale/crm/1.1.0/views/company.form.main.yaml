@@ -1,0 +1,17 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.company.form.main
+spec:
+  object: fedale.company
+  kind: form
+  name: main
+  default: true
+  source: |
+    <div class="md-columns">
+      <fieldset><legend>{t:crm_company}</legend>{name} {status} {owner} {industry} {vat_number}</fieldset>
+      <fieldset><legend>{t:crm_online}</legend>{domain} {domain_key} {linkedin}</fieldset>
+    </div>
+    <div class="md-columns">
+      <fieldset><legend>{t:crm_address}</legend>{street} {street2} {postcode} {city} {state} {country}</fieldset>
+      <fieldset><legend>{t:crm_revenue}</legend>{annual_revenue} {revenue_currency}</fieldset>
+    </div>

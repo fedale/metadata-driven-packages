@@ -1,0 +1,47 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.opportunity_contact
+spec:
+  object: fedale.opportunity_contact
+  mode: sample
+  # One primary contact at most in each opportunity.
+  records:
+    - { _key: altavetta_shop_giulia, opportunity: altavetta_shop, person: giulia_zanella, role: decision_maker, is_primary: true }
+    - { _key: waterlinie_sensors_femke, opportunity: waterlinie_sensors, person: femke_dewit, role: decision_maker, is_primary: true }
+    - { _key: harborpine_fleet_nora, opportunity: harborpine_fleet, person: nora_pelletier, role: decision_maker, is_primary: true }
+    - { _key: harborpine_fleet_wade, opportunity: harborpine_fleet, person: wade_hutchins, role: user, is_primary: false }
+    - { _key: fennimore_archive_isla, opportunity: fennimore_archive, person: isla_fennimore, role: decision_maker, is_primary: true }
+    - { _key: lumenfield_line_karin, opportunity: lumenfield_line, person: karin_thiele, role: decision_maker, is_primary: true }
+    - { _key: lumenfield_line_yusuf, opportunity: lumenfield_line, person: yusuf_demir, role: technical, is_primary: false }
+    - { _key: coppervale_pilot_monica, opportunity: coppervale_pilot, person: monica_reyes, role: procurement, is_primary: true }
+    - { _key: bramblewick_cold_owen, opportunity: bramblewick_cold, person: owen_tranter, role: user, is_primary: true }
+    - { _key: bramblewick_cold_hannah, opportunity: bramblewick_cold, person: hannah_birch, role: decision_maker, is_primary: false }
+    - { _key: clairbois_showroom_elodie, opportunity: clairbois_showroom, person: elodie_garnier, role: decision_maker, is_primary: true }
+    - { _key: ventolera_monitoring_nuria, opportunity: ventolera_monitoring, person: nuria_beltran, role: decision_maker, is_primary: true }
+    - { _key: ventolera_monitoring_iker, opportunity: ventolera_monitoring, person: iker_salas, role: technical, is_primary: false }
+    - { _key: tallgrass_seats_priya, opportunity: tallgrass_seats, person: priya_raman, role: decision_maker, is_primary: true }
+    - { _key: tallgrass_seats_caleb, opportunity: tallgrass_seats, person: caleb_whitlock, role: procurement, is_primary: false }
+    - { _key: fennimore_rollout_isla, opportunity: fennimore_rollout, person: isla_fennimore, role: decision_maker, is_primary: true }
+    - { _key: fennimore_rollout_callum, opportunity: fennimore_rollout, person: callum_reid, role: user, is_primary: false }
+    - { _key: edelgrat_calibration_regula, opportunity: edelgrat_calibration, person: regula_amstutz, role: decision_maker, is_primary: true }
+    - { _key: edelgrat_calibration_beat, opportunity: edelgrat_calibration, person: beat_kunz, role: technical, is_primary: false }
+    - { _key: nordlys_tracking_anke, opportunity: nordlys_tracking, person: anke_voss, role: decision_maker, is_primary: true }
+    - { _key: nordlys_tracking_piet, opportunity: nordlys_tracking, person: piet_lorenzen, role: technical, is_primary: false }
+    - { _key: solmarina_booking_lucia, opportunity: solmarina_booking, person: lucia_ferrer, role: decision_maker, is_primary: true }
+    - { _key: solmarina_booking_andres, opportunity: solmarina_booking, person: andres_molina, role: technical, is_primary: false }
+    - { _key: coppervale_supply_stephen, opportunity: coppervale_supply, person: stephen_adler, role: decision_maker, is_primary: true }
+    - { _key: coppervale_supply_monica, opportunity: coppervale_supply, person: monica_reyes, role: procurement, is_primary: false }
+    - { _key: bramblewick_labels_hannah, opportunity: bramblewick_labels, person: hannah_birch, role: decision_maker, is_primary: true }
+    - { _key: pietrarosa_kilns_chiara, opportunity: pietrarosa_kilns, person: chiara_montanari, role: decision_maker, is_primary: true }
+    - { _key: pietrarosa_kilns_davide, opportunity: pietrarosa_kilns, person: davide_serra, role: user, is_primary: false }
+    - { _key: nordlys_warehouse_anke, opportunity: nordlys_warehouse, person: anke_voss, role: decision_maker, is_primary: true }
+    - { _key: tallgrass_first_priya, opportunity: tallgrass_first, person: priya_raman, role: decision_maker, is_primary: true }
+    - { _key: tallgrass_first_caleb, opportunity: tallgrass_first, person: caleb_whitlock, role: procurement, is_primary: false }
+    - { _key: bramblewick_orders_hannah, opportunity: bramblewick_orders, person: hannah_birch, role: decision_maker, is_primary: true }
+    - { _key: bramblewick_orders_owen, opportunity: bramblewick_orders, person: owen_tranter, role: user, is_primary: false }
+    - { _key: solmarina_front_lucia, opportunity: solmarina_front, person: lucia_ferrer, role: decision_maker, is_primary: true }
+    - { _key: quillhaven_renewal_edith, opportunity: quillhaven_renewal, person: edith_marlowe, role: decision_maker, is_primary: true }
+    - { _key: clairbois_transport_mathis, opportunity: clairbois_transport, person: mathis_roche, role: decision_maker, is_primary: true }
+    - { _key: clairbois_transport_elodie, opportunity: clairbois_transport, person: elodie_garnier, role: influencer, is_primary: false }
+    - { _key: harborpine_yard_nora, opportunity: harborpine_yard, person: nora_pelletier, role: decision_maker, is_primary: true }
+    - { _key: lumenfield_parts_karin, opportunity: lumenfield_parts, person: karin_thiele, role: decision_maker, is_primary: true }

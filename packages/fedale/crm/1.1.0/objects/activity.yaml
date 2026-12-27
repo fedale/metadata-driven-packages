@@ -1,0 +1,43 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.activity
+spec:
+  name: activity
+  label: Activity
+  plural: Activities
+  label_field: fedale.activity.subject
+  fields:
+    - id: fedale.activity.type
+      name: type
+      type: select
+      label: Type
+      required: true
+      settings:
+        options:
+          - { value: call, label: Call }
+          - { value: email, label: Email }
+          - { value: meeting, label: Meeting }
+          - { value: other, label: Other }
+    - { id: fedale.activity.subject, name: subject, type: text, label: Subject, required: true }
+    - { id: fedale.activity.occurred_at, name: occurred_at, type: date, label: Happened on, required: true, settings: { includeTime: true } }
+    - id: fedale.activity.user
+      name: user
+      type: relation
+      label: Done by
+      settings: { target: fedale.member, onDelete: set_null, inverseName: activities, inverseLabel: Activities }
+    - { id: fedale.activity.body, name: body, type: text, label: Text, settings: { multiline: true, maxLength: 10000 } }
+    - id: fedale.activity.companies
+      name: companies
+      type: many_to_many
+      label: Companies
+      settings: { target: fedale.company, inverseName: activities, inverseLabel: Activities }
+    - id: fedale.activity.people
+      name: people
+      type: many_to_many
+      label: People
+      settings: { target: fedale.person, inverseName: activities, inverseLabel: Activities }
+    - id: fedale.activity.opportunities
+      name: opportunities
+      type: many_to_many
+      label: Opportunities
+      settings: { target: fedale.opportunity, inverseName: activities, inverseLabel: Activities }

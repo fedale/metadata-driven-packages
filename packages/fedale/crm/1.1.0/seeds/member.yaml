@@ -1,0 +1,14 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.member
+spec:
+  object: fedale.member
+  mode: sample
+  # Change one of the emails to that of your own account: "My work" is then filled for you.
+  records:
+    - { _key: marta, name: Marta Rinaldi, email: marta.rinaldi@example.com }
+    - { _key: tom, name: Tom Ashworth, email: tom.ashworth@example.com }
+    - { _key: leila, name: Leila Haddad, email: leila.haddad@example.com }
+    - { _key: jonas, name: Jonas Brandt, email: jonas.brandt@example.com }
+    - { _key: grace, name: Grace Okoye, email: grace.okoye@example.com }
+    - { _key: diego, name: Diego Navarro, email: diego.navarro@example.com }

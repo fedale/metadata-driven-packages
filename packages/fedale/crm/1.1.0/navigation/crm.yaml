@@ -1,0 +1,24 @@
+format: metadata-driven/v2
+kind: Navigation
+id: fedale.crm_navigation
+spec:
+  sections:
+    - id: fedale.crm_navigation.crm
+      name: crm
+      label: CRM
+      items:
+        - { dashboard: fedale.dashboard.crm_my_work }
+        - { dashboard: fedale.dashboard.crm_pipeline }
+        - { form: fedale.crm_opportunity }
+        - { view: fedale.opportunity.grid.pipeline }
+        - { object: fedale.opportunity }
+        - { object: fedale.opportunity_contact }
+        - { object: fedale.company }
+        - { object: fedale.person }
+        - { object: fedale.activity }
+        - { object: fedale.task }
+        - { object: fedale.note }
+        - { object: fedale.member }
+  # Reached through an opportunity.
+  hidden:
+    - fedale.stage_history

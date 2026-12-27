@@ -1,0 +1,14 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.opportunity.form.main
+spec:
+  object: fedale.opportunity
+  kind: form
+  name: main
+  default: true
+  source: |
+    <div class="md-columns">
+      <fieldset><legend>{t:crm_opportunity}</legend>{name} {company} {owner} {source}</fieldset>
+      <fieldset><legend>{t:crm_progress}</legend>{stage} {lost_reason} {closed_at} {probability} {close_date}</fieldset>
+      <fieldset><legend>{t:crm_value}</legend>{amount} {currency}</fieldset>
+    </div>
