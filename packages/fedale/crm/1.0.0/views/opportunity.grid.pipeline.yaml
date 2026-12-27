@@ -1,0 +1,25 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.opportunity.grid.pipeline
+spec:
+  object: fedale.opportunity
+  kind: grid
+  name: pipeline
+  source: |
+    # The board: a lane per stage. A card moved to another lane changes its stage, with the rules of
+    # any other change (the workflow "CRM: opportunity rules").
+    columns:
+      - name
+      - company
+      - amount
+      - currency
+      - close_date
+      - owner
+      - { field: stage, renderer: badge, hidden: true, options: { tones: { new: neutral, screening: info, meeting: info, proposal: warning, won: success, lost: danger } } }
+    sort: { close_date: asc }
+    board:
+      group_by: stage
+      title: name
+      # One total per currency: amounts in different ones are never added.
+      total: { field: amount, by: currency }
+      default: true
