@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "571f3cb468be248720c96b4cc3f32c2a",
+    "content-hash": "e3efb69ed0b78b47789ccf037a46465f",
     "packages": [
         {
             "name": "dflydev/dot-access-data",
@@ -83,16 +83,16 @@
         },
         {
             "name": "fedale/metadata-driven-package-format",
-            "version": "v2.13.0",
+            "version": "v2.14.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/fedale/metadata-driven-package-format.git",
-                "reference": "ff0edce154fcb9301b492ddcb8726dc85bcf38e0"
+                "reference": "bd2af753ece6658d1d5724a560b684c02e90f7b4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/fedale/metadata-driven-package-format/zipball/ff0edce154fcb9301b492ddcb8726dc85bcf38e0",
-                "reference": "ff0edce154fcb9301b492ddcb8726dc85bcf38e0",
+                "url": "https://api.github.com/repos/fedale/metadata-driven-package-format/zipball/bd2af753ece6658d1d5724a560b684c02e90f7b4",
+                "reference": "bd2af753ece6658d1d5724a560b684c02e90f7b4",
                 "shasum": ""
             },
             "require": {
@@ -131,9 +131,9 @@
             ],
             "support": {
                 "issues": "https://github.com/fedale/metadata-driven-package-format/issues",
-                "source": "https://github.com/fedale/metadata-driven-package-format/tree/v2.13.0"
+                "source": "https://github.com/fedale/metadata-driven-package-format/tree/v2.14.0"
             },
-            "time": "2026-12-25T00:00:16+00:00"
+            "time": "2026-12-27T13:53:37+00:00"
         },
         {
             "name": "league/commonmark",

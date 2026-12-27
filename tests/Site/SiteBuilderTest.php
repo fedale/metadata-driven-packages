@@ -64,6 +64,18 @@ final class SiteBuilderTest extends TestCase
         self::assertStringContainsString('href="../../../archives/acme/shop-1.0.0.tar.gz"', $page);
     }
 
+    public function testAPageTellsTheSampleRecordsFromTheOthers(): void
+    {
+        self::assertStringNotContainsString('--with-samples', $this->build()['packages/acme/shop/index.html']);
+
+        $this->addSamples('packages/acme/shop/1.1.0');
+        $page = $this->build()['packages/acme/shop/index.html'];
+
+        self::assertMatchesRegularExpression('~<td>Categories</td>\s*<td>2</td>\s*<td>kept in line with new versions</td>~', $page);
+        self::assertMatchesRegularExpression('~<td>Categories</td>\s*<td>1</td>\s*<td>sample, only if you ask</td>~', $page);
+        self::assertStringContainsString('<code>--with-samples</code>', $page);
+    }
+
     public function testAPageShowsTheDashboardsNavigationWorkflowsAndRoles(): void
     {
         $this->addParts();
