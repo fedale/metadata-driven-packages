@@ -29,7 +29,7 @@ final readonly class PackagePage
      * @param list<array{version: string, yanked: bool, url: string, sha256: string, requires: array<string, string>}>                                                                $versions   newest first
      * @param list<array{name: string, label: string, plural: string, fields: list<array{name: string, label: string, type: string, required: bool, unique: bool, target: ?string}>}> $objects
      * @param list<array{name: string, label: string}>                                                                                                                                $forms
-     * @param list<array{object: string, records: int, managed: bool}>                                                                                                                $seeds
+     * @param list<array{object: string, records: int, managed: bool, sample: bool}>                                                                                                  $seeds
      * @param list<string>                                                                                                                                                            $locales    the languages its translations add
      * @param array<string, string>                                                                                                                                                   $requires   the packages its current version requires: name => constraint
      * @param list<string>                                                                                                                                                            $requiredBy the packages listed whose current version requires it
@@ -123,6 +123,7 @@ final readonly class PackagePage
                 'object' => $labels[$object] ?? $object,
                 'records' => \count($records->of($package, $document)),
                 'managed' => 'managed' === ($document->spec['mode'] ?? null),
+                'sample' => SeedRecords::isSample($document),
             ];
         }
 

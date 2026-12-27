@@ -198,6 +198,23 @@ final class PullRequestCheckTest extends TestCase
         self::assertSame([], $this->check($this->added($changed)));
     }
 
+    /**
+     * The sample records of format 2.14: checked as the others, and not compared.
+     */
+    public function testChecksTheSampleRecords(): void
+    {
+        $this->published[] = $this->addVersion('1.0.0');
+
+        $unnamed = $this->addSamples($this->addVersion('1.1.0'), '{ title: Lamps }');
+        $problems = $this->check($this->added($unnamed));
+        self::assertCount(1, $problems);
+        self::assertStringStartsWith('packages/acme/shop/1.1.0/seeds/category_sample.yaml: ', $problems[0]);
+        self::assertStringContainsString('_key', $problems[0]);
+
+        $minor = $this->addSamples($this->addVersion('1.2.0'));
+        self::assertSame([], $this->check($this->added($minor)));
+    }
+
     public function testARenameNeedsAMajorVersion(): void
     {
         $this->published[] = $this->addVersion('1.0.0');

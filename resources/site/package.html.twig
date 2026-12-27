@@ -161,12 +161,15 @@
         <tr>
             <td>{{ seed.object }}</td>
             <td>{{ seed.records|number_format }}</td>
-            <td>{{ seed.managed ? 'kept in line with new versions' : 'yours once installed' }}</td>
+            <td>{{ seed.sample ? 'sample, only if you ask' : (seed.managed ? 'kept in line with new versions' : 'yours once installed') }}</td>
         </tr>
     {% endfor %}
     </tbody>
 </table>
 </div>
+{% if page.seeds|filter(seed => seed.sample) is not empty %}
+<p>The sample records are examples to try the package with: an install leaves them out unless you ask for them, with <code>--with-samples</code> or the box on the install page.</p>
+{% endif %}
 {% endif %}
 
 <h2>Versions</h2>

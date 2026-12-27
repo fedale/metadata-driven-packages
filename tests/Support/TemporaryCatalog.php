@@ -76,6 +76,16 @@ trait TemporaryCatalog
         return $directory;
     }
 
+    /**
+     * Gives a version of acme/shop a sample seed: one category, beside those it needs.
+     */
+    private function addSamples(string $directory, string $record = '{ _key: lamps, title: Lamps }'): string
+    {
+        file_put_contents($this->root.'/'.$directory.'/seeds/category_sample.yaml', "format: metadata-driven/v2\nkind: Seed\nid: acme.seed.category_sample\nspec:\n  object: acme.category\n  mode: sample\n  records:\n    - $record\n");
+
+        return $directory;
+    }
+
     private function removeCatalog(): void
     {
         $entries = new \RecursiveIteratorIterator(new \RecursiveDirectoryIterator($this->root, \FilesystemIterator::SKIP_DOTS), \RecursiveIteratorIterator::CHILD_FIRST);

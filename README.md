@@ -74,6 +74,12 @@ A `README.md` at the root of the version is optional: the package's page shows i
 GitHub-flavored Markdown (raw HTML is shown as text, `javascript:`, `vbscript:`, `file:` and
 non-image `data:` links are dropped, 100 kB at most). It travels in the archive too.
 
+Records to try the package with go in seeds of their own, with `mode: sample`: an install writes
+them only if asked (`--with-samples`), and the package's page says so. The records the package
+needs to work stay in the other seeds, which can't refer to a sample. Invent the people and the
+companies in them, with addresses on `example.com`, never real ones, and say in the package's
+README that it needs metadata-driven 1.15.0 or later.
+
 The pull request must come from an owner of the vendor, and may only add version directories (and
 classify its packages, below):
 
