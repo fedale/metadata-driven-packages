@@ -1,0 +1,17 @@
+format: metadata-driven/v2
+kind: Workflow
+id: fedale.workflow.marketing_consent
+spec:
+  name: 'CRM: date of the marketing consent'
+  description: 'A consent granted or denied keeps the moment it was, unless the write gives one.'
+  definition:
+    trigger: { on: created_or_updated, object: fedale.person, when: before, fields: [marketing_consent] }
+    steps:
+      - { key: answered, type: filter, when: { field: $trigger.record.marketing_consent, op: in, value: [granted, denied] } }
+      - key: undated
+        type: filter
+        when:
+          any:
+            - { field: $trigger.record.marketing_consent_at, op: empty }
+            - { field: $trigger.changed, op: not_contains, value: marketing_consent_at }
+      - { key: now, type: set_values, values: { marketing_consent_at: '{{ $now }}' } }

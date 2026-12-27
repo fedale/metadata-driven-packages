@@ -1,0 +1,15 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.note
+spec:
+  object: fedale.note
+  mode: sample
+  records:
+    - { _key: how_nordlys_decides, title: How Nordlys decides, body: 'The board meets on the first Tuesday of the month. Anke presents, Piet is asked about the systems.', companies: [nordlys], people: [anke_voss, piet_lorenzen], opportunities: [nordlys_tracking] }
+    - { _key: tallgrass_terms_of_the_first_order, title: 'Tallgrass: terms of the first order', body: 'Forty seats, twelve months, paid yearly.', companies: [tallgrass], people: [caleb_whitlock], opportunities: [tallgrass_first, tallgrass_seats] }
+    - { _key: ventolera_the_two_sites, title: 'Ventolera: the two sites', body: 'The older site has no connection of its own: count the installation in.', companies: [ventolera], people: [iker_salas], opportunities: [ventolera_monitoring] }
+    - { _key: coppervale_two_sales_at_once, title: 'Coppervale: two sales at once', body: The pilot in the clinics and the supply portal have different budgets. Keep them apart., companies: [coppervale], people: [stephen_adler, monica_reyes], opportunities: [coppervale_pilot, coppervale_supply] }
+    - { _key: quillhaven_do_not_call, title: 'Quillhaven: do not call', body: Edith asked for no more contact. Leave them alone unless they write., companies: [quillhaven], people: [edith_marlowe], opportunities: [quillhaven_renewal] }
+    - { _key: who_installs_in_lyon, title: Who installs in Lyon, body: We lost the delivery planning for want of someone near them. Find a partner before the showroom offer., companies: [clairbois], people: [elodie_garnier, mathis_roche], opportunities: [clairbois_showroom, clairbois_transport] }
+    - { _key: pietrarosa_may_tell_the_story, title: Pietrarosa may tell the story, body: Chiara agrees to be named as a reference once the kilns are running., companies: [pietrarosa], people: [chiara_montanari], opportunities: [pietrarosa_kilns] }
+    - { _key: questions_everyone_asks, title: Questions everyone asks, body: 'How long the start takes, who trains the people, what happens to the data at the end of the contract.' }

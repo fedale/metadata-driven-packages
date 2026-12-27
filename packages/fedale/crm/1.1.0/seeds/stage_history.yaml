@@ -1,0 +1,89 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.stage_history
+spec:
+  object: fedale.stage_history
+  mode: sample
+  # The first line of an opportunity comes from no stage; the last one arrives at the stage it is in,
+  # at the moment it was closed for one won or lost.
+  records:
+    - { _key: altavetta_shop_1, opportunity: altavetta_shop, to_stage: new, changed_at: '-3 days 09:15', changed_by: marta }
+    - { _key: waterlinie_sensors_1, opportunity: waterlinie_sensors, to_stage: new, changed_at: '-2 days 09:15', changed_by: jonas }
+    - { _key: harborpine_fleet_1, opportunity: harborpine_fleet, to_stage: new, changed_at: '-5 days 09:15', changed_by: grace }
+    - { _key: fennimore_archive_1, opportunity: fennimore_archive, to_stage: new, changed_at: '-1 day 09:15', changed_by: tom }
+    - { _key: lumenfield_line_1, opportunity: lumenfield_line, to_stage: new, changed_at: '-16 days 09:15', changed_by: jonas }
+    - { _key: lumenfield_line_2, opportunity: lumenfield_line, from_stage: new, to_stage: screening, changed_at: '-9 days 11:30', changed_by: jonas }
+    - { _key: coppervale_pilot_1, opportunity: coppervale_pilot, to_stage: new, changed_at: '-21 days 09:15', changed_by: grace }
+    - { _key: coppervale_pilot_2, opportunity: coppervale_pilot, from_stage: new, to_stage: screening, changed_at: '-12 days 11:30', changed_by: grace }
+    - { _key: bramblewick_cold_1, opportunity: bramblewick_cold, to_stage: new, changed_at: '-14 days 09:15', changed_by: tom }
+    - { _key: bramblewick_cold_2, opportunity: bramblewick_cold, from_stage: new, to_stage: screening, changed_at: '-6 days 11:30', changed_by: tom }
+    - { _key: clairbois_showroom_1, opportunity: clairbois_showroom, to_stage: new, changed_at: '-19 days 09:15', changed_by: leila }
+    - { _key: clairbois_showroom_2, opportunity: clairbois_showroom, from_stage: new, to_stage: screening, changed_at: '-11 days 11:30', changed_by: leila }
+    - { _key: ventolera_monitoring_1, opportunity: ventolera_monitoring, to_stage: new, changed_at: '-44 days 09:15', changed_by: diego }
+    - { _key: ventolera_monitoring_2, opportunity: ventolera_monitoring, from_stage: new, to_stage: screening, changed_at: '-35 days 11:30', changed_by: diego }
+    - { _key: ventolera_monitoring_3, opportunity: ventolera_monitoring, from_stage: screening, to_stage: meeting, changed_at: '-18 days 14:45', changed_by: diego }
+    - { _key: tallgrass_seats_1, opportunity: tallgrass_seats, to_stage: new, changed_at: '-30 days 09:15', changed_by: grace }
+    - { _key: tallgrass_seats_2, opportunity: tallgrass_seats, from_stage: new, to_stage: screening, changed_at: '-24 days 11:30', changed_by: grace }
+    - { _key: tallgrass_seats_3, opportunity: tallgrass_seats, from_stage: screening, to_stage: meeting, changed_at: '-8 days 14:45', changed_by: grace }
+    - { _key: fennimore_rollout_1, opportunity: fennimore_rollout, to_stage: new, changed_at: '-38 days 09:15', changed_by: tom }
+    - { _key: fennimore_rollout_2, opportunity: fennimore_rollout, from_stage: new, to_stage: screening, changed_at: '-29 days 11:30', changed_by: tom }
+    - { _key: fennimore_rollout_3, opportunity: fennimore_rollout, from_stage: screening, to_stage: meeting, changed_at: '-13 days 14:45', changed_by: tom }
+    - { _key: edelgrat_calibration_1, opportunity: edelgrat_calibration, to_stage: new, changed_at: '-26 days 09:15', changed_by: leila }
+    - { _key: edelgrat_calibration_2, opportunity: edelgrat_calibration, from_stage: new, to_stage: screening, changed_at: '-20 days 11:30', changed_by: leila }
+    - { _key: edelgrat_calibration_3, opportunity: edelgrat_calibration, from_stage: screening, to_stage: meeting, changed_at: '-7 days 14:45', changed_by: leila }
+    - { _key: nordlys_tracking_1, opportunity: nordlys_tracking, to_stage: new, changed_at: '-62 days 09:15', changed_by: jonas }
+    - { _key: nordlys_tracking_2, opportunity: nordlys_tracking, from_stage: new, to_stage: screening, changed_at: '-55 days 11:30', changed_by: jonas }
+    - { _key: nordlys_tracking_3, opportunity: nordlys_tracking, from_stage: screening, to_stage: meeting, changed_at: '-37 days 14:45', changed_by: jonas }
+    - { _key: nordlys_tracking_4, opportunity: nordlys_tracking, from_stage: meeting, to_stage: proposal, changed_at: '-10 days 16:20', changed_by: jonas }
+    - { _key: solmarina_booking_1, opportunity: solmarina_booking, to_stage: new, changed_at: '-58 days 09:15', changed_by: diego }
+    - { _key: solmarina_booking_2, opportunity: solmarina_booking, from_stage: new, to_stage: screening, changed_at: '-49 days 11:30', changed_by: diego }
+    - { _key: solmarina_booking_3, opportunity: solmarina_booking, from_stage: screening, to_stage: meeting, changed_at: '-33 days 14:45', changed_by: diego }
+    - { _key: solmarina_booking_4, opportunity: solmarina_booking, from_stage: meeting, to_stage: proposal, changed_at: '-15 days 16:20', changed_by: diego }
+    - { _key: coppervale_supply_1, opportunity: coppervale_supply, to_stage: new, changed_at: '-81 days 09:15', changed_by: grace }
+    - { _key: coppervale_supply_2, opportunity: coppervale_supply, from_stage: new, to_stage: screening, changed_at: '-70 days 11:30', changed_by: grace }
+    - { _key: coppervale_supply_3, opportunity: coppervale_supply, from_stage: screening, to_stage: meeting, changed_at: '-46 days 14:45', changed_by: grace }
+    - { _key: coppervale_supply_4, opportunity: coppervale_supply, from_stage: meeting, to_stage: proposal, changed_at: '-17 days 16:20', changed_by: grace }
+    - { _key: bramblewick_labels_1, opportunity: bramblewick_labels, to_stage: new, changed_at: '-47 days 09:15', changed_by: tom }
+    - { _key: bramblewick_labels_2, opportunity: bramblewick_labels, from_stage: new, to_stage: screening, changed_at: '-41 days 11:30', changed_by: tom }
+    - { _key: bramblewick_labels_3, opportunity: bramblewick_labels, from_stage: screening, to_stage: meeting, changed_at: '-28 days 14:45', changed_by: tom }
+    - { _key: bramblewick_labels_4, opportunity: bramblewick_labels, from_stage: meeting, to_stage: proposal, changed_at: '-19 days 16:20', changed_by: tom }
+    - { _key: pietrarosa_kilns_1, opportunity: pietrarosa_kilns, to_stage: new, changed_at: '-96 days 09:15', changed_by: marta }
+    - { _key: pietrarosa_kilns_2, opportunity: pietrarosa_kilns, from_stage: new, to_stage: screening, changed_at: '-88 days 11:30', changed_by: marta }
+    - { _key: pietrarosa_kilns_3, opportunity: pietrarosa_kilns, from_stage: screening, to_stage: meeting, changed_at: '-70 days 14:45', changed_by: marta }
+    - { _key: pietrarosa_kilns_4, opportunity: pietrarosa_kilns, from_stage: meeting, to_stage: proposal, changed_at: '-31 days 16:20', changed_by: marta }
+    - { _key: pietrarosa_kilns_5, opportunity: pietrarosa_kilns, from_stage: proposal, to_stage: won, changed_at: '-2 days 17:05', changed_by: marta }
+    - { _key: nordlys_warehouse_1, opportunity: nordlys_warehouse, to_stage: new, changed_at: '-190 days 09:15', changed_by: jonas }
+    - { _key: nordlys_warehouse_2, opportunity: nordlys_warehouse, from_stage: new, to_stage: screening, changed_at: '-181 days 11:30', changed_by: jonas }
+    - { _key: nordlys_warehouse_3, opportunity: nordlys_warehouse, from_stage: screening, to_stage: meeting, changed_at: '-160 days 14:45', changed_by: jonas }
+    - { _key: nordlys_warehouse_4, opportunity: nordlys_warehouse, from_stage: meeting, to_stage: proposal, changed_at: '-132 days 16:20', changed_by: jonas }
+    - { _key: nordlys_warehouse_5, opportunity: nordlys_warehouse, from_stage: proposal, to_stage: won, changed_at: '-105 days 17:05', changed_by: jonas }
+    - { _key: tallgrass_first_1, opportunity: tallgrass_first, to_stage: new, changed_at: '-74 days 09:15', changed_by: grace }
+    - { _key: tallgrass_first_2, opportunity: tallgrass_first, from_stage: new, to_stage: screening, changed_at: '-66 days 11:30', changed_by: grace }
+    - { _key: tallgrass_first_3, opportunity: tallgrass_first, from_stage: screening, to_stage: meeting, changed_at: '-51 days 14:45', changed_by: grace }
+    - { _key: tallgrass_first_4, opportunity: tallgrass_first, from_stage: meeting, to_stage: proposal, changed_at: '-27 days 16:20', changed_by: grace }
+    - { _key: tallgrass_first_5, opportunity: tallgrass_first, from_stage: proposal, to_stage: won, changed_at: '-1 day 17:05', changed_by: grace }
+    - { _key: bramblewick_orders_1, opportunity: bramblewick_orders, to_stage: new, changed_at: '-88 days 09:15', changed_by: tom }
+    - { _key: bramblewick_orders_2, opportunity: bramblewick_orders, from_stage: new, to_stage: screening, changed_at: '-79 days 11:30', changed_by: tom }
+    - { _key: bramblewick_orders_3, opportunity: bramblewick_orders, from_stage: screening, to_stage: meeting, changed_at: '-60 days 14:45', changed_by: tom }
+    - { _key: bramblewick_orders_4, opportunity: bramblewick_orders, from_stage: meeting, to_stage: proposal, changed_at: '-34 days 16:20', changed_by: tom }
+    - { _key: bramblewick_orders_5, opportunity: bramblewick_orders, from_stage: proposal, to_stage: won, changed_at: '-3 days 17:05', changed_by: tom }
+    - { _key: solmarina_front_1, opportunity: solmarina_front, to_stage: new, changed_at: '-260 days 09:15', changed_by: diego }
+    - { _key: solmarina_front_2, opportunity: solmarina_front, from_stage: new, to_stage: screening, changed_at: '-250 days 11:30', changed_by: diego }
+    - { _key: solmarina_front_3, opportunity: solmarina_front, from_stage: screening, to_stage: meeting, changed_at: '-226 days 14:45', changed_by: diego }
+    - { _key: solmarina_front_4, opportunity: solmarina_front, from_stage: meeting, to_stage: proposal, changed_at: '-198 days 16:20', changed_by: diego }
+    - { _key: solmarina_front_5, opportunity: solmarina_front, from_stage: proposal, to_stage: won, changed_at: '-170 days 17:05', changed_by: diego }
+    - { _key: quillhaven_renewal_1, opportunity: quillhaven_renewal, to_stage: new, changed_at: '-68 days 09:15', changed_by: tom }
+    - { _key: quillhaven_renewal_2, opportunity: quillhaven_renewal, from_stage: new, to_stage: screening, changed_at: '-59 days 11:30', changed_by: tom }
+    - { _key: quillhaven_renewal_3, opportunity: quillhaven_renewal, from_stage: screening, to_stage: lost, changed_at: '-29 days 14:45', changed_by: tom }
+    - { _key: clairbois_transport_1, opportunity: clairbois_transport, to_stage: new, changed_at: '-85 days 09:15', changed_by: leila }
+    - { _key: clairbois_transport_2, opportunity: clairbois_transport, from_stage: new, to_stage: screening, changed_at: '-77 days 11:30', changed_by: leila }
+    - { _key: clairbois_transport_3, opportunity: clairbois_transport, from_stage: screening, to_stage: meeting, changed_at: '-54 days 14:45', changed_by: leila }
+    - { _key: clairbois_transport_4, opportunity: clairbois_transport, from_stage: meeting, to_stage: proposal, changed_at: '-36 days 16:20', changed_by: leila }
+    - { _key: clairbois_transport_5, opportunity: clairbois_transport, from_stage: proposal, to_stage: lost, changed_at: '-11 days 17:05', changed_by: leila }
+    - { _key: harborpine_yard_1, opportunity: harborpine_yard, to_stage: new, changed_at: '-120 days 09:15', changed_by: grace }
+    - { _key: harborpine_yard_2, opportunity: harborpine_yard, from_stage: new, to_stage: screening, changed_at: '-110 days 11:30', changed_by: grace }
+    - { _key: harborpine_yard_3, opportunity: harborpine_yard, from_stage: screening, to_stage: lost, changed_at: '-73 days 14:45', changed_by: grace }
+    - { _key: lumenfield_parts_1, opportunity: lumenfield_parts, to_stage: new, changed_at: '-101 days 09:15', changed_by: jonas }
+    - { _key: lumenfield_parts_2, opportunity: lumenfield_parts, from_stage: new, to_stage: screening, changed_at: '-92 days 11:30', changed_by: jonas }
+    - { _key: lumenfield_parts_3, opportunity: lumenfield_parts, from_stage: screening, to_stage: meeting, changed_at: '-64 days 14:45', changed_by: jonas }
+    - { _key: lumenfield_parts_4, opportunity: lumenfield_parts, from_stage: meeting, to_stage: lost, changed_at: '-21 days 16:20', changed_by: jonas }

@@ -1,0 +1,25 @@
+format: metadata-driven/v2
+kind: Workflow
+id: fedale.workflow.duplicate_person
+spec:
+  name: 'CRM: possible duplicate person'
+  description: 'Tells whoever saved a person that another one has the same email. The record is saved all the same.'
+  definition:
+    trigger: { on: created_or_updated, object: fedale.person, when: after, fields: [email] }
+    steps:
+      - { key: given, type: filter, when: { all: [{ field: $trigger.record.email_key, op: not_empty }, { field: $user.email, op: contains, value: '@' }] } }
+      - key: same
+        type: search_records
+        object: fedale.person
+        where:
+          - { field: email_key, op: eq, value: '{{ $trigger.record.email_key }}' }
+          - { field: id, op: neq, value: '{{ $trigger.record.id }}' }
+        limit: 1
+        act_as: ROLE_CRM_AUTOMATION
+      - { key: found, type: filter, when: { field: same.count, op: gt, value: 0 } }
+      - key: tell
+        type: notify
+        to: [{ member: '{{ $user.email }}' }]
+        title: 'Possible duplicate: {{ $trigger.record.full_name }}'
+        text: '{{ same.first.full_name }} has the same email: {{ $trigger.record.email_key }}.'
+        link: { object: fedale.person, id: '{{ same.first.id }}' }

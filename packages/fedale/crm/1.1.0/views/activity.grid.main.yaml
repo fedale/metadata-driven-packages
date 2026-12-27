@@ -1,0 +1,11 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.activity.grid.main
+spec:
+  object: fedale.activity
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns: [occurred_at, type, subject, companies, people, opportunities, user]
+    sort: { occurred_at: desc }

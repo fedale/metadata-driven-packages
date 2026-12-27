@@ -1,0 +1,13 @@
+format: metadata-driven/v2
+kind: Role
+id: fedale.role.crm_manager
+spec:
+  name: ROLE_CRM_MANAGER
+  label: CRM manager
+  description: 'A CRM user who also keeps the members and deletes companies, people and opportunities.'
+  records:
+    - { object: fedale.member, actions: [read, create, update, delete] }
+    - { object: fedale.company, actions: [delete] }
+    - { object: fedale.person, actions: [delete] }
+    - { object: fedale.opportunity, actions: [delete] }
+  includes: [fedale.role.crm_user]

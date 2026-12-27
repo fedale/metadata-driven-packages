@@ -1,0 +1,30 @@
+format: metadata-driven/v2
+kind: Dashboard
+id: fedale.dashboard.crm_my_work
+spec:
+  name: crm_my_work
+  definition:
+    label: My work
+    description: 'The opportunities and the tasks of whoever reads it, by the email of their account.'
+    roles: [fedale.role.crm_user, fedale.role.crm_manager]
+    tiles:
+      - type: records
+        label: My opportunities
+        object: fedale.opportunity
+        fields: [name, company, stage, amount, currency, close_date]
+        filters:
+          - { field: owner.login, value: $CURRENT_USER.email }
+          - { field: stage, operator: in, value: [new, screening, meeting, proposal] }
+        sort: close_date
+        width: 12
+        limit: 50
+      - type: records
+        label: My tasks
+        object: fedale.task
+        fields: [title, status, due_at]
+        filters:
+          - { field: assignee.login, value: $CURRENT_USER.email }
+          - { field: status, operator: neq, value: done }
+        sort: due_at
+        width: 12
+        limit: 50

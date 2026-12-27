@@ -1,0 +1,23 @@
+format: metadata-driven/v2
+kind: Seed
+id: fedale.seed.company
+spec:
+  object: fedale.company
+  mode: sample
+  # Invented, as everything here. The domains end in .example, which no one can register.
+  records:
+    - { _key: nordlys, name: Nordlys Freight, status: customer, owner: jonas, domain: nordlys.example, industry: Logistics, annual_revenue: 18500000, revenue_currency: EUR, street: Speicherweg 14, city: Hamburg, postcode: '20457', country: DE }
+    - { _key: pietrarosa, name: Pietrarosa Ceramics, status: customer, owner: marta, domain: pietrarosa.example, industry: Manufacturing, annual_revenue: 7200000, revenue_currency: EUR, street: Via delle Fornaci 21, city: Faenza, postcode: '48018', state: RA, country: IT }
+    - { _key: bramblewick, name: Bramblewick Foods, status: customer, owner: tom, domain: bramblewick.example, industry: Food and drink, annual_revenue: 12400000, revenue_currency: GBP, street: '8 Millrace Lane', city: Leeds, postcode: LS1 4AB, country: GB }
+    - { _key: tallgrass, name: Tallgrass Analytics, status: customer, owner: grace, domain: tallgrass.example, industry: Software, annual_revenue: 9800000, revenue_currency: USD, street: '410 Prairie Avenue', city: Austin, postcode: '78701', state: TX, country: US }
+    - { _key: solmarina, name: Solmarina Hotels, status: customer, owner: diego, domain: solmarina.example, industry: Hospitality, annual_revenue: 22000000, revenue_currency: EUR, street: Paseo del Faro 3, city: Valencia, postcode: '46011', country: ES }
+    - { _key: quillhaven, name: Quillhaven Press, status: former_customer, owner: tom, domain: quillhaven.example, industry: Publishing, annual_revenue: 3100000, revenue_currency: GBP, street: '27 Inkwell Row', city: Bristol, postcode: BS1 5TR, country: GB }
+    - { _key: ventolera, name: Ventolera Energy, status: prospect, owner: diego, domain: ventolera.example, industry: Energy, annual_revenue: 41000000, revenue_currency: EUR, street: Calle del Molino 88, city: Zaragoza, postcode: '50003', country: ES }
+    - { _key: altavetta, name: Altavetta Outdoor, status: prospect, owner: marta, domain: altavetta.example, industry: Retail, annual_revenue: 5600000, revenue_currency: EUR, street: Via dei Larici 5, city: Trento, postcode: '38122', state: TN, country: IT }
+    - { _key: coppervale, name: Coppervale Medical, status: prospect, owner: grace, domain: coppervale.example, industry: Healthcare, annual_revenue: 36000000, revenue_currency: USD, street: '1200 Foundry Street', city: Denver, postcode: '80202', state: CO, country: US }
+    - { _key: lumenfield, name: Lumenfield Robotics, status: prospect, owner: jonas, domain: lumenfield.example, industry: Manufacturing, annual_revenue: 15300000, revenue_currency: EUR, street: Funkenallee 9, city: Leipzig, postcode: '04109', country: DE }
+    - { _key: harborpine, name: Harborpine Marine, status: prospect, owner: grace, domain: harborpine.example, industry: Shipbuilding, annual_revenue: 8700000, revenue_currency: USD, street: '55 Drydock Road', city: Portland, postcode: '04101', state: ME, country: US }
+    - { _key: fennimore, name: Fennimore & Slate, status: prospect, owner: tom, domain: fennimore.example, industry: Architecture, annual_revenue: 2400000, revenue_currency: GBP, street: '16 Lantern Court', city: Edinburgh, postcode: EH3 6QN, country: GB }
+    - { _key: clairbois, name: Clairbois Mobilier, status: prospect, owner: leila, domain: clairbois.example, industry: Furniture, annual_revenue: 6900000, revenue_currency: EUR, street: '12 rue des Copeaux', city: Lyon, postcode: '69002', country: FR }
+    - { _key: edelgrat, name: Edelgrat Instruments, status: prospect, owner: leila, domain: edelgrat.example, industry: Precision instruments, annual_revenue: 11200000, revenue_currency: CHF, street: Uhrmacherweg 7, city: Zurich, postcode: '8005', state: ZH, country: CH }
+    - { _key: waterlinie, name: Waterlinie Tuinbouw, status: prospect, owner: jonas, domain: waterlinie.example, industry: Agriculture, annual_revenue: 4300000, revenue_currency: EUR, street: Kassenlaan 31, city: Delft, postcode: '2628 AB', country: NL }

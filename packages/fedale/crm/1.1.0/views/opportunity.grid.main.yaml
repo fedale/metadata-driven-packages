@@ -1,0 +1,22 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.opportunity.grid.main
+spec:
+  object: fedale.opportunity
+  kind: grid
+  name: main
+  default: true
+  source: |
+    columns:
+      - name
+      - company
+      - { field: stage, renderer: badge, options: { tones: { new: neutral, screening: info, meeting: info, proposal: warning, won: success, lost: danger } } }
+      - amount
+      - currency
+      - probability
+      - close_date
+      - owner
+      - { field: source, hidden: true }
+      - { field: closed_at, hidden: true }
+      - { field: lost_reason, hidden: true }
+    sort: { close_date: asc }

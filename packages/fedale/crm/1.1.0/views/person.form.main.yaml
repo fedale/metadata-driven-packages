@@ -1,0 +1,14 @@
+format: metadata-driven/v2
+kind: View
+id: fedale.person.form.main
+spec:
+  object: fedale.person
+  kind: form
+  name: main
+  default: true
+  source: |
+    <div class="md-columns">
+      <fieldset><legend>{t:crm_person}</legend>{first_name} {last_name} {full_name} {company} {job_title} {owner} {avatar}</fieldset>
+      <fieldset><legend>{t:crm_reach}</legend>{email} {email_key} {phone} {linkedin}</fieldset>
+    </div>
+    <fieldset><legend>{t:crm_consent}</legend>{do_not_contact} {marketing_consent} {marketing_consent_at} {marketing_consent_source} {contactable}</fieldset>

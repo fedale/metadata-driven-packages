@@ -1,0 +1,42 @@
+format: metadata-driven/v2
+kind: Object
+id: fedale.opportunity_contact
+spec:
+  name: opportunity_contact
+  label: Opportunity contact
+  plural: Opportunity contacts
+  label_field: fedale.opportunity_contact.summary
+  unique_together:
+    - [fedale.opportunity_contact.opportunity, fedale.opportunity_contact.person]
+  fields:
+    - id: fedale.opportunity_contact.opportunity
+      name: opportunity
+      type: relation
+      label: Opportunity
+      required: true
+      settings: { target: fedale.opportunity, onDelete: cascade, inverseName: contacts, inverseLabel: Contacts }
+    - id: fedale.opportunity_contact.person
+      name: person
+      type: relation
+      label: Person
+      required: true
+      settings: { target: fedale.person, onDelete: cascade, inverseName: opportunity_contacts, inverseLabel: Roles in opportunities }
+    - id: fedale.opportunity_contact.role
+      name: role
+      type: select
+      label: Role
+      settings:
+        options:
+          - { value: decision_maker, label: Decision maker }
+          - { value: influencer, label: Influencer }
+          - { value: technical, label: Technical }
+          - { value: procurement, label: Procurement }
+          - { value: user, label: User }
+          - { value: other, label: Other }
+    - { id: fedale.opportunity_contact.is_primary, name: is_primary, type: boolean, label: Primary, settings: { default: false } }
+    # What names a contact in the lists of related records: a formula cannot read the person's name.
+    - id: fedale.opportunity_contact.summary
+      name: summary
+      type: formula
+      label: Summary
+      settings: { expression: 'coalesce({role}, "-") & if({is_primary}, " *", "")', returns: text }
